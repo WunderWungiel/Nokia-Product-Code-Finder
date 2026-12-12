@@ -92,7 +92,8 @@ def create_app(data_dir: str | os.PathLike | None = None) -> Flask:
             app.config["DATA_DIR"],
             device.filename,
             mimetype="text/plain",
-            as_attachment=False,
+            as_attachment=True,
+            download_name=f"{device.type_code}.txt",
         )
 
     @app.route("/devices")

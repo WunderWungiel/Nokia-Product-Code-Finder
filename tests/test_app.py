@@ -94,6 +94,7 @@ class TestApp(unittest.TestCase):
         r = self.client.get("/device/RM-807.txt")
         self.assertEqual(r.status_code, 200)
         self.assertTrue(r.content_type.startswith("text/plain"))
+        self.assertIn("attachment", r.headers["Content-Disposition"])
         self.assertIn(b"059K394: black", r.data)
 
     def test_devices_and_healthz(self):

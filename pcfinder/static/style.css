@@ -67,3 +67,17 @@ td.code {
     font-size: small;
     text-align: center;
 }
+
+#header h1 a,
+#header h1 a:hover {
+    text-decoration: none;
+    color: #fff;
+}
+
+#form {
+    text-align: center;
+}
+
+.center {
+    text-align: center;
+}
