@@ -1,0 +1,7 @@
+*
+!requirements.txt
+!gunicorn.conf.py
+!pcfinder/
+!data/devices/
+**/__pycache__
+**/*.py[cod]
