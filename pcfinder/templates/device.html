@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{{ device.name }} ({{ device.type_code }}) &ndash; {% endblock %}
+{% block content %}
+<p><a href="{{ url_for('index') }}">Search</a> &middot; <a href="{{ url_for('device_txt', type_code=device.type_code) }}">Download .txt</a></p>
+<h2>{{ device.name }} ({{ device.type_code }})</h2>
+<div id="form">
+<form action="{{ url_for('device', type_code=device.type_code) }}" method="get">
+<input type="text" name="filter" maxlength="64" value="{{ filter }}" placeholder="Filter codes">
+<button type="submit">Filter</button>
+</form>
+</div>
+<p>{% if filter %}{{ shown }} of {{ total }} codes{% else %}{{ total }} codes{% endif %}</p>
+{% for title, entries in sections %}
+  {% if title %}<h3>{{ title }}</h3>{% endif %}
+<table>
+<tr><th>Code</th><th>Description</th></tr>
+  {% for entry in entries %}
+<tr id="{{ entry.code }}"><td class="code">{{ entry.code }}</td><td>{{ entry.description }}</td></tr>
+  {% endfor %}
+</table>
+{% endfor %}
+{% endblock %}

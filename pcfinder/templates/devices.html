@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}All devices &ndash; {% endblock %}
+{% block content %}
+<h2>All devices</h2>
+<table>
+<tr><th>Device</th><th>Type</th><th>TXT</th></tr>
+{% for device in catalog.devices %}
+<tr><td><a href="{{ url_for('device', type_code=device.type_code) }}">{{ device.name }}</a></td><td>{{ device.type_code }}</td><td><a href="{{ url_for('device_txt', type_code=device.type_code) }}">.txt</a></td></tr>
+{% endfor %}
+</table>
+{% endblock %}
