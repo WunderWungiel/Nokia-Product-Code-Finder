@@ -10,10 +10,10 @@
 {% if results %}
   {% if results.kind == "code" %}
     {% if results.codes %}
-<h2>Product code {{ results.query.upper() }}</h2>
+<h2>Product code {{ results.query }}</h2>
 <ul>
-      {% for device, entry in results.codes %}
-<li><a href="{{ url_for('device', type_code=device.type_code) }}#{{ entry.code }}">{{ entry.code }}</a> &ndash; {{ device.name }} ({{ device.type_code }}){% if entry.description %}: {{ entry.description }}{% endif %}</li>
+      {% for device, descriptions in results.codes %}
+<li><a href="{{ url_for('device', type_code=device.type_code) }}#{{ results.query }}">{{ results.query }}</a> &ndash; {{ device.name }} ({{ device.type_code }}){% if descriptions %}: {{ descriptions|join("; ") }}{% endif %}</li>
       {% endfor %}
 </ul>
     {% else %}

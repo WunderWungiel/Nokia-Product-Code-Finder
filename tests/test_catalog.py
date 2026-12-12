@@ -36,7 +36,9 @@ class TestCatalog(unittest.TestCase):
         self.assertEqual(catalog.get("rm-807").name, "Nokia 808 PureView")
         self.assertIsNone(catalog.get("RM-1"))
         self.assertIn("–", catalog.get("RM-707").sections[0].entries[0].description)
-        self.assertEqual(sorted(d.type_code for d, _ in catalog.find_code("059k394")), ["RM-707", "RM-807"])
+        # find_code returns every line, so a code listed three times in RM-707 comes back three times
+        self.assertEqual(sorted(d.type_code for d, _ in catalog.find_code("059k394")),
+                         ["RM-707", "RM-707", "RM-707", "RM-807"])
 
     def test_load_logs_skipped_file(self):
         with self.assertLogs("pcfinder.catalog", "WARNING") as logs:

@@ -34,11 +34,41 @@ class TestApp(unittest.TestCase):
         self.assertIn(b"/device/RM-807#059K394", r.data)
         self.assertIn(b"/device/RM-707#059K394", r.data)
 
+    def test_code_lookup_lists_each_device_once(self):
+        r = self.client.get("/", query_string={"q": "059K394"})
+        self.assertEqual(r.data.count(b"/device/RM-707#059K394"), 1)
+        self.assertIn(b"shared code; shared code, second listing", r.data)
+
+    def test_repeated_code_has_one_anchor(self):
+        r = self.client.get("/device/RM-707")
+        self.assertEqual(r.data.count(b'id="059K394"'), 1)
+        self.assertEqual(r.data.count(b'>059K394<'), 3)                          # every line still shown
+        r = self.client.get("/device/RM-707", query_string={"filter": "second"})
+        self.assertEqual(r.data.count(b'id="059K394"'), 1)                     # first visible copy gets it
+
+    def test_type_with_underscore_or_en_dash_redirects(self):
+        for q in ["RM_696", "RM–696"]:
+            r = self.client.get("/", query_string={"q": q})
+            self.assertEqual((r.status_code, r.location), (302, "/device/RM-696"), q)
+
     def test_no_results_and_escaping(self):
         r = self.client.get("/", query_string={"q": "<script>x</script>"})
         self.assertEqual(r.status_code, 200)
         self.assertNotIn(b"<script>x", r.data)
         self.assertIn(b"&lt;script&gt;", r.data)
+
+    def test_blank_query_shows_plain_form(self):
+        r = self.client.get("/", query_string={"q": "   "})
+        self.assertEqual(r.status_code, 200)
+        self.assertIn(b'name="q"', r.data)
+        self.assertNotIn(b"No devices match", r.data)
+
+    def test_layout_uses_divs_for_old_browsers(self):
+        r = self.client.get("/")
+        for tag in (b"<header", b"<main", b"<footer"):
+            self.assertNotIn(tag, r.data)
+        self.assertIn(b'id="header"', r.data)
+        self.assertIn(b'id="footer"', r.data)
 
     def test_device_page(self):
         r = self.client.get("/device/RM-696")

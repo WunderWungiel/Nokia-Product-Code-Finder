@@ -35,7 +35,7 @@ def create_app(data_dir: str | os.PathLike | None = None) -> Flask:
     @app.route("/")
     def index():
         q = request.args.get("q", "")
-        if not q:
+        if not q.strip():
             return render_template("index.html", q="", results=None)
 
         results = search(catalog, q)
@@ -56,6 +56,7 @@ def create_app(data_dir: str | os.PathLike | None = None) -> Flask:
         needle = filter_text.lower()
         sections = []
         shown = 0
+        anchored: set[str] = set()   # a code can be listed more than once; only its first visible row gets the id
         for section in device.sections:
             if needle:
                 entries = [
@@ -65,7 +66,11 @@ def create_app(data_dir: str | os.PathLike | None = None) -> Flask:
             else:
                 entries = list(section.entries)
             if entries:
-                sections.append((section.title, entries))
+                rows = []
+                for entry in entries:
+                    rows.append((entry, entry.code not in anchored))
+                    anchored.add(entry.code)
+                sections.append((section.title, rows))
                 shown += len(entries)
 
         return render_template(

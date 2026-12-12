@@ -10,12 +10,12 @@
 </form>
 </div>
 <p>{% if filter %}{{ shown }} of {{ total }} codes{% else %}{{ total }} codes{% endif %}</p>
-{% for title, entries in sections %}
+{% for title, rows in sections %}
   {% if title %}<h3>{{ title }}</h3>{% endif %}
 <table>
 <tr><th>Code</th><th>Description</th></tr>
-  {% for entry in entries %}
-<tr id="{{ entry.code }}"><td class="code">{{ entry.code }}</td><td>{{ entry.description }}</td></tr>
+  {% for entry, anchor in rows %}
+<tr{% if anchor %} id="{{ entry.code }}"{% endif %}><td class="code">{{ entry.code }}</td><td>{{ entry.description }}</td></tr>
   {% endfor %}
 </table>
 {% endfor %}

@@ -15,15 +15,15 @@ a:active {
     color: lightblue;
 }
 
-header {
+#header {
     text-align: center;
 }
 
-header h1 {
+#header h1 {
     margin-bottom: 0;
 }
 
-header p {
+#header p {
     margin-top: 0;
 }
 
@@ -62,7 +62,7 @@ td.code {
     font-size: small;
 }
 
-footer {
+#footer {
     margin-top: 2em;
     font-size: small;
     text-align: center;

@@ -8,17 +8,17 @@
 <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-<header>
+<div id="header">
 <h1><a href="{{ url_for('index') }}">Nokia Product Code Finder</a></h1>
 <p>By Wunder Wungiel</p>
-</header>
-<main>
+</div>
+<div id="content">
 {% block content %}{% endblock %}
-</main>
-<footer>
+</div>
+<div id="footer">
 <p>With this site, you can find product codes of your Nokia phone.</p>
 <p><a href="{{ url_for('devices') }}">All devices</a> ({{ catalog.devices|length }} devices)</p>
 <p>Join <a href="https://t.me/symbian_world">Symbian World</a> group for best Symbian support and content!</p>
-</footer>
+</div>
 </body>
 </html>

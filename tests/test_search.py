@@ -17,7 +17,7 @@ class TestSearch(unittest.TestCase):
         cls.catalog = Catalog.load(FIXTURES)
 
     def test_type_forms(self):
-        for q in ["RM-696", "rm696", "RM 696", " Rm-696 ", "nokia rm-696"]:
+        for q in ["RM-696", "rm696", "RM 696", " Rm-696 ", "nokia rm-696", "RM_696", "RM–696", "rm – 696"]:
             r = search(self.catalog, q)
             self.assertEqual((r.kind, types(r)), ("type", ["RM-696"]), q)
         self.assertEqual(types(search(self.catalog, "RM-99999")), [])
@@ -26,6 +26,12 @@ class TestSearch(unittest.TestCase):
         r = search(self.catalog, "059k394")
         self.assertEqual(r.kind, "code")
         self.assertEqual(sorted(d.type_code for d, _ in r.codes), ["RM-707", "RM-807"])
+
+    def test_code_lookup_groups_repeats_per_device(self):
+        r = search(self.catalog, "059K394")
+        self.assertEqual([d.type_code for d, _ in r.codes], ["RM-807", "RM-707"])    # catalog order
+        rm707 = dict(r.codes)[self.catalog.get("RM-707")]
+        self.assertEqual(rm707, ("shared code", "shared code, second listing"))   # unique, in file order
 
     def test_family_match_excludes_longer_numbers(self):
         self.assertEqual(types(search(self.catalog, "N9")), ["RM-696"])          # not N900
@@ -40,6 +46,15 @@ class TestSearch(unittest.TestCase):
         self.assertEqual(types(search(self.catalog, "pureview")), ["RM-807"])
         self.assertEqual(types(search(self.catalog, "109")), ["RM-907"])
         self.assertEqual(types(search(self.catalog, "C1-02i")), ["RM-907"])
+
+    def test_hyphen_separates_model_numbers(self):
+        self.assertEqual(types(search(self.catalog, "N900")), ["RX-51"])          # not N9-00
+        self.assertEqual(types(search(self.catalog, "Nokia N900")), ["RX-51"])
+        self.assertEqual(types(search(self.catalog, "N9-00")), ["RM-696"])        # not N900
+
+    def test_loose_fallback_without_hyphens(self):
+        self.assertEqual(types(search(self.catalog, "c102i")), ["RM-907"])
+        self.assertEqual(types(search(self.catalog, "Lumia-920")), ["RM-821", "RM-867"])
 
     def test_degenerate_queries(self):
         self.assertEqual(search(self.catalog, "").kind, "empty")
