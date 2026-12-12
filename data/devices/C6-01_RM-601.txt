@@ -1,0 +1,38 @@
+059C1C4 RM-601 apac1 silver
+059C1C5 RM-601 apac1 black
+059C3C8 RM-601 cambodia silver
+059C3C9 RM-601 indonesia silver
+059C3D0 RM-601 australia silver
+059C3D1 RM-601 new zealand silver
+059C3D2 RM-601 bangladesh silver
+059C3D3 RM-601 emerging asia silver
+059C3D4 RM-601 thai silver
+059C3D5 RM-601 vietnam silver
+059C3F9 RM-601 philippines silver
+059C3G0 RM-601 cambodia black
+059C3G1 RM-601 indonesia black
+059C3G2 RM-601 philippines black
+059C3G3 RM-601 australia black
+059C3G4 RM-601 new zealand black
+059C3G5 RM-601 bangladesh black
+059C3G6 RM-601 emerging asia black
+059C3G7 RM-601 thai black
+059C3G8 RM-601 vietnam black
+059C5Z7 RM-601 sri lanka silver
+059C5Z8 RM-601 sri lanka black
+059C7Q7 RM-601 singapore silver
+059C7Q8 RM-601 singapore black
+059C1C0 RM-601 china silver
+059C1C1 RM-601 china black
+059C3N5 RM-601 china unicom
+059C3N7 RM-601 taiwan silver
+059C3N8 RM-601 hong kong silver
+059C3N9 RM-601 china unicom
+059C3P0 RM-601 taiwan black
+059C3P3 RM-601 hong kong black
+059C3P6 RM-601 nam silver
+059C3P8 RM-601 lta silver
+059C3P9 RM-601 nam black
+059C3Q1 RM-601 lta black
+059C3W3 RM-601 canada silver
+059C3W4 RM-601 canada black

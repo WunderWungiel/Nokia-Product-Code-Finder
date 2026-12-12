@@ -1,0 +1,13 @@
+0583017: 6730 RM-547 Vodafone IT IT Free Navi Black V3
+0583018: 6730 RM-547 Vodafone Portugal PT V2 - Free Navi Black
+0583020: 6730 RM-547 Vodafone NL NL Free Navi Black V4 GV GV
+0583024: 6730 RM-547 Vodafone Hungary HU Midnight Black V1 - MR
+0583027: 6730 RM-547 VF VipNet B
+0583156: 6730 RM-547 Vodafone IT IT Free Navi White V3_COLOR
+0583157: 6730 RM-547 Vodafone Portugal PT V2 - Free Navi White GV_COLOR GV
+0583973: 6730 RM-547 Si.mobil d.d. SI Free Navi Black GV V2 GV
+0584074: 6730 RM-547 Vipmobile RS RS Free Navi White GV V2 GV
+0591696: 6730 RM-547 Vodafone Spain ES Oficina Vf Free Navi Black V2
+0591767: 6730 RM-547 VF VipNet W
+0591980: 6730 RM-547 Si.mobil d.d. SI Free Navi Black GV V2 GV
+059G124: 6730 RM-547 Vodafone IT IT Free Navi Green V3_COLOR

@@ -1,0 +1,150 @@
+059G541: X7-00 RM-707 cis_dark_steel
+059G544: X7-00 RM-707 cis_belarus_dark_steel
+059G545: X7-00 RM-707 balkans_dark_steel
+059G546: X7-00 RM-707 balkans_serbia_dark_steel
+059G549: X7-00 RM-707 cis_kazakhstan_dark_steel
+059G551: X7-00 RM-707 russian_ukraine_dark_steel
+059G552: X7-00 RM-707 russian_dark_steel
+059G554: X7-00 RM-707 euro2_turkey_dark_steel
+059G555: X7-00 RM-707 hispania_dark_steel
+059G556: X7-00 RM-707 russian_moldova_dark_steel
+059G557: X7-00 RM-707 israel_dark_steel
+059G581: X7-00 RM-707 cis_light_steel
+059G582: X7-00 RM-707 cis_belarus_light_steel
+059G583: X7-00 RM-707 balkans_light_steel
+059G585: X7-00 RM-707 balkans_serbia_light_steel
+059G586: X7-00 RM-707 cis_kazakhstan_light_steel
+059G587: X7-00 RM-707 russian_ukraine_light_steel
+059G588: X7-00 RM-707 russian_light_steel
+059G590: X7-00 RM-707 euro2_turkey_light_steel
+059G591: X7-00 RM-707 hispania_light_steel
+059G592: X7-00 RM-707 russian_moldova_light_steel
+059G593: X7-00 RM-707 israel_light_steel
+059G5P6: X7-00 RM-707 euro2_dark_steel
+059G5P7: X7-00 RM-707 russian_bulgaria_romania_dark_steel
+059G5P8: X7-00 RM-707 euro1_alps_dark_steel
+059G5P9: X7-00 RM-707 euro2_germany_dark_steel
+059G5Q0: X7-00 RM-707 euro1_france_dark_steel
+059G5Q1: X7-00 RM-707 euro1_uk_ireland_dark_steel
+059G5Q2: X7-00 RM-707 euro2_light_steel
+059G5Q3: X7-00 RM-707 russian_bulgaria_romania_light_steel
+059G5Q4: X7-00 RM-707 euro1_alps_light_steel
+059G5Q5: X7-00 RM-707 euro2_germany_light_steel
+059G5Q6: X7-00 RM-707 euro1_france_light_steel
+059G5Q7: X7-00 RM-707 euro1_uk_ireland_light_steel
+059G5Q8: X7-00 RM-707 scandinavia_dark_steel
+059G5Q9: X7-00 RM-707 scandinavia_light_steel
+059G5R0: X7-00 RM-707 baltian_dark_steel
+059G5R1: X7-00 RM-707 baltian_light_steel
+059G5R2: X7-00 RM-707 euro3_dark_steel
+059G5R3: X7-00 RM-707 euro3_light_steel
+059G709: X7-00 RM-707 global_dark_steel_swap
+059G714: X7-00 RM-707 za_dark_steel_swap
+059G715: X7-00 RM-707 global_light_steel_swap
+059G716: X7-00 RM-707 za_light_steel_swap
+059G7G9: X7-00 RM-707 light_swap_eng_global
+059G8P5: X7-00 RM-707 euro1 malta dark steel
+059G8P6: X7-00 RM-707 euro1 italy dark steel
+059G8P7: X7-00 RM-707 russian hungary dark steel
+059G8P8: X7-00 RM-707 euro1 malta light steel
+059G8P9: X7-00 RM-707 euro1 italy light steel
+059G8Q0: X7-00 RM-707 russian_hungary_light_steel
+059G543: X7-00 RM-707 mea3_dark_steel
+059G559: X7-00 RM-707 mea14_dark_steel
+059G561: X7-00 RM-707 mea1_dark_steel
+059G575: X7-00 RM-707 mea11_dark_steel
+059G580: X7-00 RM-707 mea2_dark_steel
+059G589: X7-00 RM-707 mea9_dark_steel
+059G5B3: X7-00 RM-707 mea12_dark_steel
+059G5B4: X7-00 RM-707 mea13_dark_steel
+059G5B5: X7-00 RM-707 mea6_dark_steel
+059G5B6: X7-00 RM-707 mea10_dark_steel
+059G5B7: X7-00 RM-707 mea3_light_steel
+059G5B9: X7-00 RM-707 mea14_light_steel
+059G5C0: X7-00 RM-707 mea1_light_steel
+059G5C1: X7-00 RM-707 mea11_light_steel
+059G5C2: X7-00 RM-707 mea2_light_steel
+059G5C4: X7-00 RM-707 mea9_light_steel
+059G5C5: X7-00 RM-707 mea12_light_steel
+059G5C6: X7-00 RM-707 mea13_light_steel
+059G5C7: X7-00 RM-707 mea6_light_steel
+059G5C8: X7-00 RM-707 mea10_light_steel
+059G867: X7-00 RM-707 mea7_dark_steel
+059G868: X7-00 RM-707 mea7_light_steel
+059G869: X7-00 RM-707 mea15_dark_steel
+059G870: X7-00 RM-707 mea15_light_steel
+059G871: X7-00 RM-707 mea16_dark_steel
+059G872: X7-00 RM-707 mea16_light_steel
+059G873: X7-00 RM-707 mea17_dark_steel
+059G874: X7-00 RM-707 mea17_light_steel
+059G534: X7-00 RM-707 india_dark_steel
+059G535: X7-00 RM-707 india_light_steel
+059G537: X7-00 RM-707 apac_2_australia_dark_steel
+059G538: X7-00 RM-707 apac_2_bangladesh_dark_steel
+059G540: X7-00 RM-707 apac_2_malaysia_dark_steel
+059G542: X7-00 RM-707 apac_2_indonesia_dark_steel
+059G553: X7-00 RM-707 apac_1_cambodia_dark_steel
+059G558: X7-00 RM-707 apac_2_philippines_dark_steel
+059G560: X7-00 RM-707 apac_2_new_zealand_dark_steel
+059G562: X7-00 RM-707 apac_1_singapore_dark_steel
+059G563: X7-00 RM-707 apac_2_sri_lanka_dark_steel
+059G564: X7-00 RM-707 thailand_dark_steel
+059G565: X7-00 RM-707 vietnam_dark_steel
+059G566: X7-00 RM-707 apac_2_nepal_dark_steel
+059G567: X7-00 RM-707 apac_2_australia_light_steel
+059G568: X7-00 RM-707 apac_2_bangladesh_light_steel
+059G569: X7-00 RM-707 apac_2_malaysia_light_steel
+059G570: X7-00 RM-707 apac_2_indonesia_light_steel
+059G571: X7-00 RM-707 apac_1_cambodia_light_steel
+059G572: X7-00 RM-707 apac_2_philippines_light_steel
+059G573: X7-00 RM-707 apac_2_new_zealand_light_steel
+059G574: X7-00 RM-707 apac_1_singapore_light_steel
+059G576: X7-00 RM-707 apac_2_sri_lanka_light_steel
+059G577: X7-00 RM-707 thailand_light_steel
+059G578: X7-00 RM-707 vietnam_light_steel
+059G579: X7-00 RM-707 apac_2_nepal_light_steel
+059G594: X7-00 RM-707 taiwan_dark_steel
+059G595: X7-00 RM-707 taiwan_light_steel
+059G596: X7-00 RM-707 hong_kong_dark_steel
+059G598: X7-00 RM-707 hong_kong_light_steel
+059G5B1: X7-00 RM-707 china_prc_dark_steel
+059G5B2: X7-00 RM-707 china_prc_light_steel
+059G7H2: X7-00 RM-707 light_swap_eng_ph
+059G7H4: X7-00 RM-707 light_swap_eng_bd
+059G7H5: X7-00 RM-707 light_swap_eng_china
+059G599: X7-00 RM-707 nam_dark_steel
+059G5B0: X7-00 RM-707 nam_light_steel
+
+Operators:
+
+059H3L9: X7-00 RM-707 Yoigo ES ES Dark Steel V1
+059H4C1: X7-00 RM-707 Vodafone D2 DE_black
+059H6M9: X7-00 RM-707 Vodafone Spain ES Dark Stee
+059H6R6: X7-00 RM-707 Vodafone GR GR Dark Steel V1
+059H810: X7-00 RM 707 Vodafone IT dark steel
+059H8C2: X7-00 RM-707 Country Variant Hongkong HK Dark Steel v1
+059H8C3: X7-00 RM-707 Country Variant Hongkong HK Light Steel v1_COLOR
+059J0D6: X7-00 RM-707 3 AT AT Dark Steel
+059J0D7: X7-00 RM-707 3 DK DK Dark Steel
+059J0D8: X7-00 RM-707 3 HK HK Dark Steel 16GB
+059J0F0: X7-00 RM-707 3 HK HK Light Steel 16GB
+059J140: X7-00 RM 707 Swisscom_CH_Dark_Steel
+059J2X9: X7-00 RM-707 Country Variant Taiwan TW Dark_V1
+059J2Z1: X7-00 RM-707 Country Variant Taiwan TW Light_V1_COLOR
+059J626: X7-00 RM-707 CV IT dark steel
+059J6G0: X7-00 RM-707 CV IT light steel
+059J6G7: X7-00 RM-707 CV_CH_Dark_Steel
+059J6K6: X7-00 RM-707 Country Variant United Kingdom GB V1 Light Steel_CO
+059J6K7: X7-00 RM-707 Country Variant United Kingdom GB V1 Dark Steel
+059J6N1: X7-00 RM-707 O2_DE_Dark_Steel
+059J8D4: X7-00 RM-707 CV_DE_light_steel
+059J8D5: X7-00 RM-707 CV_DE_dark_steel
+059J8Z0: X7-00 RM-707 3DK_DK_Light_Steel
+059J927: X7-00 RM-707 T_Mobile_Germany_DE_DS_v1
+059J929: X7-00 RM-707 CV_CH_Light_Steel
+059J9Z2: X7-00 RM-707 PRC Country Variant CN Dark V1
+059K180: X7-00 RM-707 CV_FR_Light_Steel_V1
+059K191: X7-00 RM-707 Swisscom_CH_Light_Steel
+059K1B7: X7-00 RM-707 CV_FR_Dark_Steel V1_COLOR
+059K226: X7-00 RM-707 CV_FI_Dark_Steel_V1
+059K228: X7-00 RM-707 CV_FI_Light_Steel_V1_COLOR

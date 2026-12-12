@@ -1,0 +1,18 @@
+0552031 RM-342 N78-3 NAM 850 Cocoa Brown
+0557638 RM-342 N78-3 Brazil No FMTx Cocoa Brown
+0564481 RM-342 N78-3 Argentina No FMTx Cocoa Brown
+0566388 RM-342 N78-3 LTA 850 Cocoa Brown
+
+Operators:
+
+0565615 RM-342 N78-3 US CV CB
+0566008 RM-342 N78-3 Brazil CV CB
+0566014 RM-342 N78-3 Movistar Venezuela RM-342 CB
+0566116 RM-342 N78-3 Australia Telstra Cocoa Brown
+0566335 RM-342 N78-3 Conecel Ecuador CB
+0566338 RM-342 N78-3 Comcel Colombia CB
+0566943 RM-342 N78-3 Claro Chile RM-342 CB
+0567776 RM-342 N78-3 Movistar Colombia CB
+0570641 RM-342 N78-3 Movistar Chile CB
+0570833 RM-342 N78-3 Movistar Argentina CB
+0571015 RM-342 N78-3 Digitel Venezuela CB

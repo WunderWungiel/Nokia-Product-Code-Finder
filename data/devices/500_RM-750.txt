@@ -1,0 +1,173 @@
+059G718: euro1_fr_black_black
+059G719: euro1_alps_black_black
+059G720: euro1_it_black_black
+059G721: euro1_mt_black_black
+059G722: euro1_uk_black_black
+059G723: euro1_ie_black_black
+059G724: euro1_pt_black_black
+059G725: euro2_tr_black_black
+059G726: euro2_de_black_black
+059G727: euro2_benelux_black_black
+059G728: scandinavia_black_black
+059G729: baltian_black_black
+059G730: russian_md_black_black
+059G731: russian_ua_black_black
+059G732: russian_ru_by_black_black
+059G733: russian_cis_black_black
+059G735: russian_hu_black_black
+059G736: russian_kz_black_black
+059G737: euro3_black_black
+059G739: balkans_black_black
+059G740: hebrew_black_black
+059G742: hispania_black_black
+059G795: apac1_sg_black_black
+059G796: apac1_my_black_black
+059G797: apac1_kh_black_black
+059G798: apac1_id_black_black
+059G799: apac2_bd_black_black
+059G7B0: apac2_lk_black_black
+059G7B1: apac2_np_black_black
+059G7B2: apac2_au_black_black
+059G7B3: apac2_nz_black_black
+059G7B4: apac2_ph_black_black
+059G7B5: vietnam_black_black
+059G7B6: thai_black_black
+059G7B8: india_black_black
+059G7B9: hong_kong_black_black
+059G7C1: taiwan_black_black
+059G7C2: china_prc_black_black
+059G9X0: euro1_fr_white_silver
+059G9X4: euro1_alps_white_silver
+059G9X6: euro1_it_white_silver
+059G9X8: euro1_mt_white_silver
+059G9X9: euro1_uk_white_silver
+059G9Z3: euro1_ie_white_silver
+059G9Z5: euro1_pt_white_silver
+059G9Z7: euro2_tr_white_silver
+059H000: euro2_de_white_silver
+059H002: euro2_benelux_white_silver
+059H005: scandinavia_white_silver
+059H006: baltian_white_silver
+059H007: russian_md_white_silver
+059H009: russian_ua_white_silver
+059H011: russian_ru_by_white_silver
+059H012: russian_cis_white_silver
+059H015: russian_hu_white_silver
+059H017: russian_kz_white_silver
+059H018: euro3_white_silver
+059H019: balkans_white_silver
+059H020: hebrew_white_silver
+059H021: hispania_white_silver
+059H083: apac1_sg_white_silver
+059H084: apac1_my_white_silver
+059H085: apac1_kh_white_silver
+059H086: apac1_id_white_silver
+059H087: apac2_bd_white_silver
+059H089: apac2_lk_white_silver
+059H090: apac2_np_white_silver
+059H091: apac2_au_white_silver
+059H092: apac2_nz_white_silver
+059H093: apac2_ph_white_silver
+059H094: vietnam_white_silver
+059H096: india_white_silver
+059H097: hong_kong_white_silver
+059H098: taiwan_white_silver
+059H099: china_prc_white_silver
+059J8S6: mea1_black_black
+059J8S7: mea2_black_black
+059J8S8: mea3_black_black
+059J8S9: mea4_black_black
+059J8T0: mea5_black_black
+059J8T1: mea6_black_black
+059J8T2: mea7_black_black
+059J8T3: mea8_black_black
+059J8T4: mea9_black_black
+059J8T5: mea10_black_black
+059J8T7: mea12_black_black
+059J8T8: mea13_black_black
+059J8T9: mea14_black_black
+059J8V0: mea15_black_black
+059J8V1: mea16_black_black
+059J8V2: mea17_black_black
+059J8V3: mea1_white_silver
+059J8V4: mea2_white_silver
+059J8V5: mea3_white_silver
+059J8V6: mea4_white_silver
+059J8V7: mea5_white_silver
+059J8V8: mea6_white_silver
+059J8V9: mea7_white_silver
+059J8W0: mea8_white_silver
+059J8W1: mea9_white_silver
+059J8W2: mea10_white_silver
+059J8W4: mea12_white_silver
+059J8W5: mea13_white_silver
+059J8W6: mea14_white_silver
+059J8W7: mea15_white_silver
+059J8W8: mea16_white_silver
+059J8W9: mea17_white_silver
+059J994: mea7af_black_black
+059J995: mea7af_white_silver
+059K2W0: swap_eng_black_azure
+
+Nokia 500 RM-750 operators and country-specific product codes:
+
+059K5M3: Nokia 500 RM-750 Vodafone D2 Germany DE black/purple postpaid V
+059K5N1: Nokia 500 RM-750 Vodafone GR GR Black V1
+059K866: Nokia 500 RM-750 Movistar Spain ES Black V1
+059K884: Nokia 500 RM-750 Vodafone Spain ES Black
+059K9X1: Nokia 500 RM-750 NRJ Mobile FR Black/Black_V1
+059L090: Nokia 500 RM-750 Play Mobile PL (black) V1
+059L0C5: Nokia 500 RM-750 Polkomtel SA PL (black) v1
+059L0H7: Nokia 500 RM-750 MTN ZA Black/Red/Blue V1
+059L0M2: Nokia 500 RM-750 PRC_Country_Variant_CN_Black_v1
+059L108: Nokia 500 RM-750 Country Variant Indonesia ID N500_ID_OMU_Black
+059L109: Nokia 500 RM-750 Country Variant Indonesia ID N500_ID_OMU_White
+059L139: Nokia 500 RM-750 Country Variant Italy IT BLACK/BLACK V2
+059L149: Nokia 500 RM-750 Vodafone Hungary HU B. Black, Red, Purple
+059L3G5: Nokia 500 RM-750 Country Variant Switzerland CH Black V1
+059L3L2: Nokia 500 RM-750 Vodacom ZA Black-Purple-Red
+059L3L5: Nokia 500 RM-750 WIND Mobile CA Black v1
+059L3X7: Nokia 500 RM-750 Telenor Hungary HU Black +2 V1
+059L466: Nokia 500 RM-750 TMN (Telecomunicacoes Moveis Nacionais S.A.*) P
+059L485: Nokia 500 RM-750 Mobilkom_AT_Black
+059L4F8: Nokia 500 RM-750 Vodafone Romania RO Nokia 500 Black+R+P
+059L4F9: Nokia 500 RM-750 T-Mobile Hungary HU B.Black +Red,Blue V1
+059L4K0: Nokia 500 RM-750 Country Variant Taiwan TW Black_V1.0
+059L549: Nokia 500 RM-750 Country Variant Germany DE black CV v1
+059L550: Nokia 500 RM-750 Mobilicity Wireless CA Black Black V1
+059L563: Nokia 500 RM-750 o2 Germany DE Black_Postpaid_V1
+059L593: Nokia 500 RM-750 PTK Centertel (Orange PL) PL (black) V1
+059L5H0: Nokia 500 RM-750 T-Mobile SK SK B.Black +2 V1
+059L5W9: Nokia 500 RM-750 Country_Variant_Thailand_TH_White_V1_COLOR
+059L5X0: Nokia 500 RM-750 Country_Variant_Thailand_TH_Black_V1
+059L611: Nokia 500 RM-750 Videotron_for_AWS_CA_Black_Black_V1
+059L6B4: Nokia 500 RM-750 PRC_Country_Variant_CN_Black_ValuePack
+059L6L8: Nokia 500 RM-750 Telcel MX MX White V1_COLOR
+059L6T5: Nokia 500 RM-750 Polska Telefonia Cyfrowa Era PL TMO PL (Black)
+059L6V4: Nokia 500 RM-750 Country Variant Argentina AR Black_DeepSKD_v1
+059L6W4: Nokia 500 RM-750 T-Mobile Macedonia MK Black/Black V1
+059L6Z0: Nokia 500 RM-750 Cosmote GR Black V1
+059L6Z2: Nokia 500 RM-750 T-Mobile NL NL Black/black v1
+059L6Z3: Nokia 500 RM-750 Telcel MX MX Black V1
+059L728: Nokia 500 RM-750 PRC_Country_Variant_CN_White_Dark_Silver_Std_Pa
+059L729: Nokia 500 RM-750 PRC_Country_Variant_CN_WHT_SILVER_ValuePack
+059L740: Nokia 500 RM-750 T-Mobile CZ CZ B.Black +A/R V1
+059L7F8: Nokia 500 RM-750 Country Variant Croatia HR Back v1
+059L7H4: Nokia 500 RM-750 GLOBUL (Cosmo Bulgaria Mobile EAD) BG Black/Bl
+059L7L8: Nokia 500 RM-750 PTK Centertel (Orange PL) PL (white) V1_COLOR
+059L813: Nokia 500 RM-750 Vodafone D2 Germany DE black/purple prepaid V1
+059L847: Nokia 500 RM-750 Wind IT IT black V2
+059L873: Nokia 500 RM-750 DNA Finland FI Sim-lukittu_Black-Black_V1
+059L8G4: Nokia 500 RM-750 Bouygues Telecom France FR Black V2
+059L8K9: Nokia 500 RM-750 Play Mobile PL (white) V1_COLOR
+059L8L5: Nokia 500 RM-750 T-Mobile SK SK B.Black +2 V2
+059L8N4: Nokia 500 RM-750 Cosmote GR White V1_COLOR
+059L8N9: Nokia 500 RM-750 CYTA_MOBILE_CY_Black_V1
+059L8P2: Nokia 500 RM-750 GLOBUL (Cosmo Bulgaria Mobile EAD) BG White/Si
+059L8P3: Nokia 500 RM-750 Claro Caribe DO Black/Black V1
+059L905: Nokia 500 RM-750 Proximus BE Black v1
+059L978: Nokia 500 RM-750 Claro Costa Rica CR Black/Black V1
+059L9G5: Nokia 500 RM-750 T-Mobile Germany DE black/black -StreetGig- v1
+059L9P6: Nokia 500 RM-750 PTC T-Mobile PL PL TMO PL (White) v1_COLOR
+059M163: Nokia 500 RM-750 DNA_Finland_FI_Sim_lukittu_White_Silver_V1_COLO
+059M668: Nokia 500 RM-750 Country_Variant_Germany_DE_White_Silver_CV_v1_C

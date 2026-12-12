@@ -1,0 +1,235 @@
+059N9H5: Nokia 610 RM-835 Vodafone D2 Germany DE Black v1
+059P055: Nokia 610 RM-835 Vodafone UK GB Contract Black V1
+059P283: Nokia 610 RM-835 Country Variant United Kingdom v1 Retail Black
+059P2F8: Nokia 610 RM-835 Vodafone Ireland IE Black V1
+059P2G0: Nokia 610 RM-835 Vodafone Spain ES Black V1
+059P2G1: Nokia 610 RM-835 Vodafone GR GR Black V1
+059P2G3: Nokia 610 RM-835 Vodafone IT IT Black V1
+059P2N6: Nokia 610 RM-835 Vodafone CZ CZ Black V1
+059P2N8: Nokia 610 RM-835 Vodafone Portugal PT Black V1
+059P2P0: Nokia 610 RM-835 Vodafone NL NL Black V1
+059P2Q7: Nokia 610 RM-835 Swisscom CH Black_v1
+059P2R0: Nokia 610 RM-835 Country Variant Denmark DK Black_V1(var217213)
+059P2R3: Nokia 610 RM-835 Orange Switzerland CH Black_v1
+059P2S1: Nokia 610 RM-835 Country Variant Belgium BE v1 Black
+059P310: Nokia 610 RM-835 MobileOne Singapore SG Black V1
+059P312: Nokia 610 RM-835 MobileOne Singapore SG Magenta V1_COLOR
+059P313: Nokia 610 RM-835 MobileOne Singapore SG Cyan V1_COLOR
+059P314: Nokia 610 RM-835 MobileOne Singapore SG White V1_COLOR
+059P315: Nokia 610 RM-835 Country Variant Russia RU BLACK V1
+059P316: Nokia 610 RM-835 StarHub Singapore SG Black V1
+059P317: Nokia 610 RM-835 StarHub Singapore SG Magenta V1_COLOR
+059P318: Nokia 610 RM-835 StarHub Singapore SG Cyan V1_COLOR
+059P319: Nokia 610 RM-835 StarHub Singapore SG White V1_COLOR
+059P322: Nokia 610 RM-835 SingTel Singapore SG Black
+059P323: Nokia 610 RM-835 SingTel Singapore SG Magenta V1_COLOR
+059P324: Nokia 610 RM-835 SingTel Singapore SG Cyan V1_COLOR
+059P325: Nokia 610 RM-835 SingTel Singapore SG White V1_COLOR
+059P329: Nokia 610 RM-835 Country Variant Singapore SG Black
+059P331: Nokia 610 RM-835 Country Variant Singapore SG Magenta V1_COLOR
+059P332: Nokia 610 RM-835 Country Variant Singapore SG Cyan V1_COLOR
+059P334: Nokia 610 RM-835 Country Variant Singapore SG White V1_COLOR
+059P335: Nokia 610 RM-835 Country Variant Singapore SG Retail Mode Black
+059P336: Nokia 610 RM-835 Country Variant Singapore SG Retail Mode White
+059P337: Nokia 610 RM-835 Country Variant Malaysia MY Black V1
+059P338: Nokia 610 RM-835 Country Variant Malaysia MY Magenta V1_COLOR
+059P339: Nokia 610 RM-835 Country Variant Malaysia MY Cyan V1_COLOR
+059P341: Nokia 610 RM-835 Country Variant Malaysia MY White V1_COLOR
+059P342: Nokia 610 RM-835 Country Variant Malaysia MY Retail Mode Black
+059P343: Nokia 610 RM-835 Country Variant Malaysia MY Retail Mode White
+059P346: Nokia 610 RM-835 Mobilkom Austria AT Black V1
+059P349: Nokia 610 RM-835 Country Variant Austria AT Black V1
+059P363: Nokia 610 RM-835 Country Variant Indonesia ID Black V1
+059P364: Nokia 610 RM-835 Country Variant Indonesia ID White V1_COLOR
+059P366: Nokia 610 RM-835 Country Variant Indonesia ID Magenta V1_COLOR
+059P367: Nokia 610 RM-835 Country Variant Indonesia ID Cyan V1_COLOR
+059P368: Nokia 610 RM-835 Country Variant Indonesia ID Retail Mode-White
+059P369: Nokia 610 RM-835 Country Variant Indonesia ID Retail Mode-Black
+059P398: Nokia 610 RM-835 Vodafone Hungary HU Black V1
+059P3T5: Nokia 610 RM-835 Country Variant Belgium BE v1 White_COLOR
+059P3T8: Nokia 610 RM-835 Country Variant Belgium BE v1 Magenta_COLOR
+059P3T9: Nokia 610 RM-835 Country Variant Belgium BE v1 Cyan_COLOR
+059P3V1: Nokia 610 RM-835 Country Variant Ukraine UA BLACK v1
+059P3W2: Nokia 610 RM-835 Swisscom CH White_v1_COLOR
+059P406: Nokia 610 RM-835 Country Variant Ukraine UA CYAN v1_COLOR
+059P407: Nokia 610 RM-835 Country Variant Ukraine UA WHITE v1_COLOR
+059P410: Nokia 610 RM-835 Country Variant Thailand TH Black v1
+059P442: Nokia 610 RM-835 Country Variant Vietnam VN Black v2
+059P443: Nokia 610 RM-835 Country Variant Vietnam VN Cyan v2_COLOR
+059P444: Nokia 610 RM-835 Country Variant Vietnam VN White v2_COLOR
+059P446: Nokia 610 RM-835 Country Variant Vietnam VN Magenta v2_COLOR
+059P449: Nokia 610 RM-835 Country Variant Switzerland CH Black_v1
+059P450: Nokia 610 RM-835 Country Variant Switzerland CH White_v1_COLOR
+059P451: Nokia 610 RM-835 Country Variant Switzerland CH Cyan_v1_COLOR
+059P469: Nokia 610 RM-835 Country Variant Russia RU CYAN V1_COLOR
+059P470: Nokia 610 RM-835 Country Variant Russia RU MAGENTA V1_COLOR
+059P471: Nokia 610 RM-835 Country Variant Italy IT Black_v1
+059P472: Nokia 610 RM-835 Country Variant Italy IT White_v1
+059P477: Nokia 610 RM-835 Country Variant Russia RU WHITE V1_COLOR
+059P482: Nokia 610 RM-835 Smart Communications - Philippines PH BLACK v2
+059P482: Nokia 610 RM-835 Smart Communications - Philippines PH BLACK v3
+059P4B3: Nokia 610 RM-835 TIM IT IT Black_v1
+059P4B7: Nokia 610 RM-835 Wind IT IT Black_v1
+059P4C5: Nokia 610 RM-835 Orange Switzerland CH White_v1_COLOR
+059P4C6: Nokia 610 RM-835 Cosmote GR Black_v1
+059P4D5: Nokia 610 RM-835 Country Variant Poland (White)V1_Color
+059P4D7: Nokia 610 RM-835 Country Variant Poland PL (Black) V1
+059P4D8: Nokia 610 RM-835 Country Variant Poland(Magenta) V1_Color
+059P4F1: Nokia 610 RM-835 Country Variant Italy IT Magenta_v1_COLOR
+059P4F2: Nokia 610 RM-835 Country Variant Italy IT Cyan_v1_COLOR
+059P4F3: Nokia 610 RM-835 Country Variant Poland (Cyan) V1_Color
+059P4F6: Nokia 610 RM-835 Polkomtel SA PL (Black) V1
+059P4F8: Nokia 610 RM-835 Play Mobile PL (Black) V1
+059P4F9: Nokia 610 RM-835 Play Mobile PL (White) V1_COLOR
+059P4G0: Nokia 610 RM-835 Play Mobile PL (Cyan) V1_COLOR
+059P4H3: Nokia 610 RM-835 Country Variant France FR Black V2
+059P4H4: Nokia 610 RM-835 Country Variant France FR White v2
+059P4H6: Nokia 610 RM-835 Country Variant Hongkong HK BLACK_v2
+059P4H7: Nokia 610 RM-835 Country Variant France FR Cyan v2
+059P4H8: Nokia 610 RM-835 Country Variant Hongkong HK WHITE_v2_COLOR
+059P4H9: Nokia 610 RM-835 Country Variant Hongkong HK MAGENTA_v2_COLOR
+059P4J2: Nokia 610 RM-835 Country Variant Hongkong HK CYAN_v2_COLOR
+059P4J8: Nokia 610 RM-835 3HK HK 3HK_BLACK_v2
+059P4J9: Nokia 610 RM-835 Country Variant Netherlands NL White v1_COLOR
+059P4K0: Nokia 610 RM-835 3HK HK 3HK_WHITE_v2_COLOR
+059P4K4: Nokia 610 RM-835 3HK HK 3HK_MAGENTA_v2_COLOR
+059P4K7: Nokia 610 RM-835 3HK HK 3HK_CYAN_v2_COLOR
+059P4P8: Nokia 610 RM-835 Polkomtel SA PL (White) V1_COLOR
+059P4X3: Nokia 610 RM-835 Country Variant Netherlands NL Cyan v1_COLOR
+059P504: Nokia 610 RM-835 Country Variant Taiwan TW CV White V2
+059P505: Nokia 610 RM-835 Country Variant Taiwan TW CV Black V2_COLOR
+059P506: Nokia 610 RM-835 Country Variant Taiwan TW CV Magenta V2_COLOR
+059P507: Nokia 610 RM-835 Country Variant Taiwan TW CV Cyan V2_COLOR
+059P521: Nokia 610 RM-835 Sun Cellular - Philippines PH BLACK v2
+059P525: Nokia 610 RM-835 Country Variant Philippines PH MAGENTA v2_COLOR
+059P526: Nokia 610 RM-835 Globe Telecom - Philippines PH WHITE v2_COLOR
+059P527: Nokia 610 RM-835 Country Variant Philippines PH CYAN v2_COLOR
+059P528: Nokia 610 RM-835 Country Variant Philippines PH WHITE v2_COLOR
+059P529: Nokia 610 RM-835 Country Variant Philippines PH BLACK v2
+059P531: Nokia 610 RM-835 Globe Telecom - Philippines PH BLACK v2
+059P532: Nokia 610 RM-835 3 IT IT Black_v1
+059P533: Nokia 610 RM-835 Country Variant Czech Republic CZ Black V1
+059P546: Nokia 610 RM-835 Country Variant Denmark DK White_V1_COLOR
+059P547: Nokia 610 RM-835 Country Variant Denmark DK Cyan_V1_COLOR
+059P548: Nokia 610 RM-835 Polkomtel SA PL (Cyan) V1_COLOR
+059P554: Nokia 610 RM-835 Wind IT IT White_v1_COLOR
+059P555: Nokia 610 RM-835 TIM IT IT White_v2_COLOR
+059P557: Nokia 610 RM-835 TIM IT IT Cyan_v1_COLOR
+059P560: Nokia 610 RM-835 Country Variant Thailand TH White v1_COLOR
+059P561: Nokia 610 RM-835 Country Variant Thailand TH Cyan v1_COLOR
+059P562: Nokia 610 RM-835 Country Variant Thailand TH Magenta v1_COLOR
+059P566: Nokia 610 RM-835 T-Mobile Hungary HU Black V1
+059P567: Nokia 610 RM-835 Proximus BE Black v1
+059P568: Nokia 610 RM-835 Country Variant Finland FI BLACK_V1
+059P569: Nokia 610 RM-835 Country Variant Finland FI WHITE_V1_COLOR
+059P571: Nokia 610 RM-835 Country Variant Finland FI MAGENTA_V1_COLOR
+059P572: Nokia 610 RM-835 Country Variant Finland FI CYAN_V1_COLOR
+059P582: Nokia 610 RM-835 Country Variant Australia AU Black V1
+059P591: Nokia 610 RM-835 Country Variant Austria AT White V1_COLOR
+059P5B7: Nokia 610 RM-835 Country Variant Greece GR black_v1
+059P5C7: Nokia 610 RM-835 Country Variant Sweden SE Black
+059P5D1: Nokia 610 RM-835 Country Variant Norway NO Black
+059P5G3: Nokia 610 RM-835 Vodafone New Zealand NZ Black V1
+059P5H2: Nokia 610 RM-835 Telefonica O2 CZ CZ Black V1
+059P5H6: Nokia 610 RM-835 Country Variant Denmark DK RETAIL_MODE_Black_V
+059P5H7: Nokia 610 RM-835 TDC DK DK Black_V1
+059P5H9: Nokia 610 RM-835 Telenor DK DK Black_V1
+059P5J0: Nokia 610 RM-835 Vodafone Hungary HU White V1_COLOR
+059P5J1: Nokia 610 RM-835 Country Variant France FR Retail Mode Black V1
+059P5J9: Nokia 610 RM-835 Country Variant Denmark DK Magenta_V1_COLOR
+059P5K4: Nokia 610 RM-835 Country Variant Netherlands NL Magenta v1_COLO
+059P5K5: Nokia 610 RM-835 Country Variant Netherlands NL Retail White
+059P5K6: Nokia 610 RM-835 Country Variant Netherlands NL Retail Black v1
+059P5K7: Nokia 610 RM-835 Country Variant Denmark DK Cyan_RETAIL_MODE_V1
+059P5K8: Nokia 610 RM-835 Country Variant Denmark DK White_RETAIL_MODE_V
+059P5K9: Nokia 610 RM-835 Country Variant Denmark DK Magenta_RETAIL_MODE
+059P5L1: Nokia 610 RM-835 TDC DK DK Magenta_V1_COLOR
+059P5L2: Nokia 610 RM-835 Telenor DK DK White_V1_COLOR
+059P5L5: Nokia 610 RM-835 Vodafone GR GR White V1_COLOR
+059P5M8: Nokia 610 RM-835 Country Variant Greece GR white_v1_COLOR
+059P5M9: Nokia 610 RM-835 Country Variant Kazakhstan KZ BLACK V1
+059P5N1: Nokia 610 RM-835 Country Variant Kazakhstan KZ WHITE V1_COLOR
+059P5N4: Nokia 610 RM-835 Country Variant Spain ES White V1
+059P5P1: Nokia 610 RM-835 Cosmote GR White v1_COLOR
+059P5R0: Nokia 610 RM-835 O2 Ireland IE Black V1
+059P5R6: Nokia 610 RM-835 Telefonica O2 CZ CZ White V1_COLOR
+059P5R7: Nokia 610 RM-835 Country Variant Czech Republic CZ White V1_COLO
+059P5R9: Nokia 610 RM-835 Country Variant Czech Republic CZ Cyan V1_COLOR
+059P5S0: Nokia 610 RM-835 Meteor Mobile IE Black V1
+059P5S7: Nokia 610 RM-835 Country Variant Kazakhstan KZ CYAN V1_COLOR
+059P626: Nokia 610 RM-835 TDC DK DK White_V1_COLOR
+059P628: Nokia 610 RM-835 Orange AT AT Black V1
+059P661: Nokia 610 RM-835 Country Variant South Africa ZA Black V2
+059P670: Nokia 610 RM-835 Country Variant South Africa ZA White V2_COLOR
+059P672: Nokia 610 RM-835 MTN ZA Black V1
+059P679: Nokia 610 RM-835 Country Variant Portugal PT Black - V1
+059P688: Nokia 610 RM-835 Country Variant Ukraine UA MAGENTA v1_COLOR
+059P689: Nokia 610 RM-835 3 SE SE Black v1
+059P6B1: Nokia 610 RM-835 Country Variant Sweden SE White v1_COLOR
+059P6C1: Nokia 610 RM-835 Country Variant Greece GR cyan_v1_COLOR
+059P6C2: Nokia 610 RM-835 Country Variant Greece GR magenta_v1_COLOR
+059P6C7: Nokia 610 RM-835 3 SE SE Magenta v1_COLOR
+059P6F7: Nokia 610 RM-835 T-Mobile Hungary HU White V1_COLOR
+059P6F8: Nokia 610 RM-835 T-Mobile Hungary HU Magenta V1_COLOR
+059P6K1: Nokia 610 RM-835 Vodafone IT IT White V1_COLOR
+059P6K2: Nokia 610 RM-835 Vodafone Portugal PT White V1_ COLOR
+059P6L1: Nokia 610 RM-835 Bouygues Telecom France FR Bouygues V1
+059P6L3: Nokia 610 RM-835 Yoigo ES ES White V1
+059P6L6: Nokia 610 RM-835 Country Variant United Kingdom GB V1 BLACK
+059P6L8: Nokia 610 RM-835 Country Variant United Kingdom GB V1 WHITE_COL
+059P6L9: Nokia 610 RM-835 Country Variant Portugal PT White - V1_COLOR
+059P6M1: Nokia 610 RM-835 Vodafone D2 Germany DE White v1_COLOR
+059P6M2: Nokia 610 RM-835 Orange Romania RO Black V1
+059P6P0: Nokia 610 RM-835 Country Variant Hungary HU
+059P6Q4: Nokia 610 RM-835 Country Variant Norway NO White_v1_COLOR
+059P6Q5: Nokia 610 RM-835 Country Variant Norway NO Cyan_v1_COLOR
+059P6Q6: Nokia 610 RM-835 Boost Australia AU Cyan SL V1
+059P6Q7: Nokia 610 RM-835 Boost Australia AU Magenta SL V1_COLOR
+059P6Q8: Nokia 610 RM-835 Country Variant Germany DE Black - v1
+059P6R0: Nokia 610 RM-835 Country Variant Germany DE White - v1_COLOR
+059P6R1: Nokia 610 RM-835 Country Variant Germany DE Cyan - v1_COLOR
+059P6R5: Nokia 610 RM-835 Vodacom ZA Black_V1
+059P6R9: Nokia 610 RM-835 Vodafone Romania RO Black V1
+059P6S4: Nokia 610 RM-835 Country Variant Finland FI RETAIL MODE BLACK_V
+059P6S5: Nokia 610 RM-835 Country Variant Finland FI RETAIL MODE CYAN_V1
+059P6S6: Nokia 610 RM-835 Vodafone Portugal PT Magenta V1__COLOR
+059P6S7: Nokia 610 RM-835 Country Variant Finland FI RETAIL MODE WHITE
+059P6T8: Nokia 610 RM-835 PRC China Unicom CN Black V1
+059P6T9: Nokia 610 RM-835 PRC China Unicom CN White V1_COLOR
+059P6V0: Nokia 610 RM-835 PRC China Unicom CN Nokia 610 CU CYAN V1_COLOR
+059P6V1: Nokia 610 RM-835 PRC China Unicom CN Nokia 610 CU MAGENTA_V1_CO
+059P6V7: Nokia 610 RM-835 Bouygues Telecom France FR Bouygues B&You Blac
+059P6W6: Nokia 610 RM-835 Country Variant Hungary HU Cyan CEE V1_COLOR
+059P6W7: Nokia 610 RM-835 Country Variant Hungary HU White CEE V1_COLOR
+059P6W8: Nokia 610 RM-835 Telenor Hungary HU Black V1
+059P6W9: Nokia 610 RM-835 Telenor Hungary HU Cyan V1_COLOR
+059P6X0: Nokia 610 RM-835 Telenor Hungary HU White V1_COLOR
+059P6Z2: Nokia 610 RM-835 Country Variant Czech Republic CZ Magenta V1_CO
+059P6Z3: Nokia 610 RM-835 Country Variant Spain ES Black V1_COLOR
+059P707: Nokia 610 RM-835 Country Variant Spain ES Retail mode Black V1
+059P708: Nokia 610 RM-835 Vodafone UK GB PAYG White V1
+059P741: Nokia 610 RM-835 Vodafone UK GB Contract White V1
+059P742: Nokia 610 RM-835 Country Variant Austria AT Cyan V1_COLOR
+059P757: Nokia 610 RM-835 Vodafone NL NL White V1_COLOR
+059P773: Nokia 610 RM-835 Country Variant Australia AU White V1_COLOR
+059P798: Nokia 610 RM-835 Country Variant United Kingdom GB v1 Retail Mo
+059P7B0: Nokia 610 RM-835 O2 Ireland IE White V1_COLOR
+059P7J9: Nokia 610 RM-835 Vodafone Romania RO White V1_COLOR
+059P7K0: Nokia 610 RM-835 Telcel MX MX Magenta V1_COLOR
+059P7K2: Nokia 610 RM-835 Vodacom ZA White_V1_COLOR
+059P7K4: Nokia 610 RM-835 Telcel MX MX Cyan V1_COLOR
+059P7K5: Nokia 610 RM-835 Telcel MX MX White V1_COLOR
+059P7L4: Nokia 610 RM-835 Telcel MX MX Black V1
+059P7M2: Nokia 610 RM-835 Country Variant Austria AT Magenta V1_COLOR
+059P7N3: Nokia 610 RM-835 Vodafone Romania RO Cyan V1_COLOR
+059P7S5: Nokia 610 RM-835 Country Variant United Kingdom GB V1 Cyan_COLO
+059P819: Nokia 610 RM-835 Taiwan TWM TW TWM Black V1
+059P820: Nokia 610 RM-835 Taiwan TWM TW White V1_COLOR
+059P822: Nokia 610 RM-835 Taiwan TWM TW Magenta V1_COLOR
+059P823: Nokia 610 RM-835 Taiwan TWM TW Cyan V1_COLOR
+059P841: Nokia 610 RM-835 Swisscom CH Cyan_v1_COLOR
+059P862: Nokia 610 RM-835 Country Variant Puerto Rico PR Black V1
+059P874: Nokia 610 RM-835 MTN ZA White V1_COLOR
+059P8D0: Nokia 610 RM-835 3 IT IT White_v1_COLOR
+059P8D1: Nokia 610 RM-835 Polkomtel SA PL (Magenta) V1_COLOR
+059P8Q5: Nokia 610 RM-835 Country Variant Puerto Rico PR White V1_COLOR

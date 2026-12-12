@@ -1,0 +1,191 @@
+0548999 EURO-A, Latin, pink
+0549086 EURO-B, Latin, pink
+0549088 EURO-C, Latin, pink
+0549090 EURO-C UK, Latin, pink
+0549091 EURO-C FR, Latin, pink
+0549093 EURO-C ALS, Latin, pink
+0549095 EURO-C TR, Latin, pink
+0549096 EURO-D, Latin, pink
+0549097 EURO-E, Latin, pink
+0549098 EURO-I NY CIS, Latin, pink
+0549099 MEA-3, Latin, pink
+0549104 MEA-6, Latin, pink
+0549106 MEA-7, Latin, pink
+0549107 MEA-8, Latin, pink
+0549108 MEA-9, Latin, pink
+0549109 MEA-10, Latin, pink
+0549110 MEA-11, Latin, pink
+0549112 MEA-12, Latin, pink
+0549126 EURO-B, Latin, grey
+0549134 EURO-C, Latin, grey
+0549135 EURO-C UK, Latin, grey
+0549138 EURO-C FR, Latin, grey
+0549139 EURO-C ALS, Latin, grey
+0549140 EURO-C TR, Latin, grey
+0549141 EURO-D, Latin, grey
+0549142 EURO-E, Latin, grey
+0549143 EURO-I NY CIS, Latin, grey
+0549144 MEA-3, Latin, grey
+0549146 MEA-6, Latin, grey
+0549147 MEA-7, Latin, grey
+0549148 MEA-8, Latin, grey
+0549149 MEA-9, Latin, grey
+0549151 MEA-10, Latin, grey
+0549153 MEA-11, Latin, grey
+0549154 MEA-12, Latin, grey
+0549180 APAC-T, Latin, pink
+0549181 APAC-V, Stroke, pink
+0549182 APAC-W, Latin, pink
+0549183 APAC-X, Stroke, pink
+0549186 APAC-T, Latin, grey
+0549187 APAC-V, Stroke, grey
+0549189 APAC-X, Stroke, grey
+0549190 APAC-W, Latin, grey
+0549191 APAC-P, BoPoMoFo, pink
+0549192 APAC-Q, Stroke, pink
+0549194 APAC-R, Stroke, pink
+0549195 APAC-P, BoPoMoFo, grey
+0549196 APAC-Q, Stroke, grey
+0549197 APAC-R, Stroke, grey
+0549220 EURO-F, Hebrew, pink
+0549221 EURO-H, Greek, pink
+0549223 EURO-I Bulgaria, Cyrillic, pink
+0549225 EURO-I RU, Cyrillic, pink
+0549226 EURO-I NY BRMD, Cyrillic, pink
+0549227 EURO-I NY Ukraine, Cyrillic, pink
+0549230 EURO-F, Hebrew, grey
+0549231 EURO-H, Greek, grey
+0549232 EURO-I Bulgaria, Cyrillic, grey
+0549233 EURO-I RU, Cyrillic, grey
+0549237 EURO-I NY BRMD, Cyrillic, grey
+0549238 EURO-I NY Ukraine, Cyrillic, grey
+0549239 MEA-1, Arabic, pink
+0549240 MEA-2, Arabic, pink
+0549241 MEA-4, Urdu, pink
+0549242 MEA-5, Farsi, pink
+0549243 MEA-14, Arabic, pink
+0549245 APAC-U, Thai, pink
+0549246 MEA-1, Arabic, grey
+0549247 MEA-2, Arabic, grey
+0549248 MEA-4, Urdu, grey
+0549249 MEA-5, Farsi, grey
+0549250 MEA-14, Arabic, grey
+0549252 APAC-U, Thai, grey
+0549585 AMER-L, Latin, grey
+0550275 EURO-A, Latin, grey
+0550697 SWAP EURO-C, Latin, pink
+0551563 SWAP EURO-C FR, Latin, pink
+0551565 SWAP EURO-C TR, Latin, pink
+0551566 SWAP EURO-F, Hebrew, pink
+0551567 SWAP EURO-H, Greek, pink
+0551568 SWAP EURO-I RU, Cyrillic, pink
+0551569 SWAP EURO-I NY Ukraine, Cyrillic, pink
+0551571 SWAP MEA-1, Arabic, pink
+0551574 SWAP EURO-C, Latin, grey
+0551575 SWAP EURO-C FR, Latin, grey
+0551578 SWAP EURO-C TR, Latin, grey
+0551579 SWAP EURO-F, Hebrew, grey
+0551580 SWAP EURO-H, Greek, grey
+0551581 SWAP EURO-I RU, Cyrillic, grey
+0551582 SWAP EURO-I NY Ukraine, Cyrillic, grey
+0551584 SWAP MEA-1, Arabic, grey
+0551587 Lightswap Engine EURO-C, Latin, Various
+0551588 Lightswap Engine APAC-U, Thai, Various
+0551590 Lightswap Engine APAC-R, Stroke, Various
+0551591 Lightswap Engine CHINA-Q, Stroke, Various
+0551592 Lightswap Engine APAC-P, BoPoMoFo, Various
+0552843 APAC-MR, Latin, pink
+0552846 APAC-MR NY, Latin, pink
+0552847 APAC-MR, Latin, grey
+0552848 APAC-MR NY, Latin, grey
+0552887 EURO-D NY, Latin, pink
+0552888 EURO-D NY, Latin, grey
+0553149 EURO-A, Latin, azure
+0553151 EURO-B, Latin, azure
+0553205 EURO-C, Latin, azure
+0553206 EURO-C UK, Latin, azure
+0553207 EURO-C FR, Latin, azure
+0553209 EURO-C ALS, Latin, azure
+0553217 EURO-C TR, Latin, azure
+0553223 EURO-D, Latin, azure
+0553228 EURO-D NY, Latin, azure
+0553230 EURO-F, Hebrew, azure
+0553234 EURO-H, Greek, azure
+0553239 EURO-I NY CIS, Latin, azure
+0553240 EURO-I Bulgaria, Cyrillic, azure
+0553241 EURO-I RU, Cyrillic, azure
+0553242 EURO-I NY BRMD, Cyrillic, azure
+0553243 EURO-I NY Ukraine, Cyrillic, azure
+0553245 MEA-1, Arabic, azure
+0553246 MEA-2, Arabic, azure
+0553247 MEA-3, Latin, azure
+0553249 MEA-4, Urdu, azure
+0553250 MEA-5, Farsi, azure
+0553252 MEA-6, Latin, azure
+0553253 MEA-7, Latin, azure
+0553254 MEA-8, Latin, azure
+0553255 MEA-9, Latin, azure
+0553256 MEA-10, Latin, azure
+0553258 MEA-11, Latin, azure
+0553259 MEA-12, Latin, azure
+0553261 MEA-13 NY, Latin, azure
+0553262 MEA-14, Arabic, azure
+0553283 APAC-T, Latin, azure
+0553285 APAC-U, Thai, azure
+0553286 APAC-V, Stroke, azure
+0553287 APAC-MR, Latin, azure
+0553288 APAC-MR NY, Latin, azure
+0553289 APAC-W, Latin, azure
+0553290 APAC-X, Stroke, azure
+0553295 EURO-A, Latin, mandarin
+0553353 EURO-B, Latin, mandarin
+0553354 EURO-C, Latin, mandarin
+0553355 EURO-C UK, Latin, mandarin
+0553356 EURO-C FR, Latin, mandarin
+0553357 EURO-C ALS, Latin, mandarin
+0553358 EURO-C TR, Latin, mandarin
+0553359 EURO-D, Latin, mandarin
+0553360 EURO-D NY, Latin, mandarin
+0553361 EURO-F, Hebrew, mandarin
+0553362 EURO-H, Greek, mandarin
+0553363 EURO-I NY CIS, Latin, mandarin
+0553364 EURO-I Bulgaria, Cyrillic, mandarin
+0553365 EURO-I RU, Cyrillic, mandarin
+0553366 EURO-I NY BRMD, Cyrillic, mandarin
+0553368 EURO-I NY Ukraine, Cyrillic, mandarin
+0553369 MEA-1, Arabic, mandarin
+0553440 MEA-2, Arabic, mandarin
+0553441 MEA-3, Latin, mandarin
+0553442 MEA-4, Urdu, mandarin
+0553443 MEA-5, Farsi, mandarin
+0553444 MEA-6, Latin, mandarin
+0553445 MEA-7, Latin, mandarin
+0553446 MEA-8, Latin, mandarin
+0553447 MEA-9, Latin, mandarin
+0553448 MEA-10, Latin, mandarin
+0553449 MEA-11, Latin, mandarin
+0553450 MEA-12, Latin, mandarin
+0553453 MEA-14, Arabic, mandarin
+0553460 APAC-T, Latin, mandarin
+0553464 APAC-U, Thai, mandarin
+0553468 APAC-V, Stroke, mandarin
+0553470 APAC-MR, Latin, mandarin
+0553472 APAC-MR NY, Latin, mandarin
+0553474 APAC-W, Latin, mandarin
+0553478 APAC-X, Stroke, mandarin
+0553480 APAC-P, BoPoMoFo, mandarin
+0553483 APAC-Q, Stroke, mandarin
+0553486 APAC-R, Stroke, mandarin
+0553488 APAC-P, BoPoMoFo, azure
+0553490 APAC-Q, Stroke, azure
+0553510 APAC-R, Stroke, azure
+0553511 EURO-E, Latin, azure
+0553512 EURO-E, Latin, mandarin
+0554005 SWAP EURO-C, Latin, mandarin
+0554010 SWAP EURO-C FR, Latin, mandarin
+0554011 SWAP EURO-C TR, Latin, mandarin
+0554012 SWAP EURO-F, Hebrew, mandarin
+0554013 SWAP EURO-H, Greek, mandarin
+0554014 SWAP EURO-I RU, Cyrillic, mandarin
+0554015 SWAP EURO-I NY Ukraine, Cyrillic, mandarin
+0554016 SWAP MEA-1, Arabic, mandarin

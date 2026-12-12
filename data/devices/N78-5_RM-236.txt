@@ -1,0 +1,11 @@
+0543570 RM-236 N78-5 China Cocoa Brown
+0553933 RM-236 N78-5 China Pearl White
+0566534 RM-236 N78-5 CMCC Cocoa Brown V2
+0588600 RM-236 N78-5 Shanghai CMCC Cocoa Brown V3
+
+Operators:
+
+0566059 RM-236 N78-5 PRC CV Cocoa Brown
+0566060 RM-236 N78-5 PRC CV Pearl White
+0572799 RM-236 N78-5 PRC CV Cocoa Brown Navi
+0572800 RM-236 N78-5 PRC CV Pearl White Navi

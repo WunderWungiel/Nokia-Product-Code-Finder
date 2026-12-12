@@ -1,0 +1,90 @@
+059M0L5: Nokia 710 RM-803 Country Variant Singapore SG White V1_COLOR
+059M0L6: Nokia 710 RM-803 Country Variant Singapore SG Black V1
+059M0L7: Nokia 710 RM-803 SingTel Singapore SG White V1_COLOR
+059M0L8: Nokia 710 RM-803 SingTel Singapore SG Black V1
+059M0L9: Nokia 710 RM-803 StarHub Singapore SG Black V1
+059M0M0: Nokia 710 RM-803 MobileOne Singapore SG Black V1
+059M0M1: Nokia 710 RM-803 MobileOne Singapore SG White V1
+059M0N4: Nokia 710 RM-803 StarHub Singapore SG White V1_COLOR
+059M139: Nokia 710 RM-803 HK Country Variant HK HKCV_Black/Black_v1
+059M142: Nokia 710 RM-803 HK Country Variant HK HKCV_White/White_v1_COLOR
+059M161: Nokia 710 RM-803 Country Variant India IN India Black Black Noki
+059M2Z5: VAR205160 Nokia 710 RM-803 Vodafone DE black v2
+059M3K1: Nokia 710 RM-803 Vodafone Spain ES Black/Black_V1
+059M3L6: VAR205166 Nokia 710 RM-803 Vodafone NL v2 Black
+059M505: Nokia 710 RM-803 Vodafone IT IT black v1
+059M579: Nokia 710 RM-803 Movistar Spain ES Black Black V1
+059M5L8: Nokia 710 RM-803 Country Variant India RETAIL MODE India Black
+059M5M0: Nokia 710 RM-803 Country Variant Germany DE Black/Black - v1
+059M5W4: Nokia 710 RM-803 Country Variant Russia RU Black-Black
+059M5Z4: Nokia 710 RM-803 MTS Russia RU Black-Black
+059M5Z7: Nokia 710 RM-803 Country Variant Russia RU White-White_COLOR
+059M604: Nokia 710 RM-803 Country Variant Singapore SG Black V1 - RETAIL
+059M643: Nokia 710 RM-803 Country Variant Taiwan TW CV_BLACK_BLACK_v1
+059M644: Nokia 710 RM-803 Country Variant Taiwan TW CV_WHITE_WHITE_v1_COL
+059M702: Nokia 710 RM-803 Orange Switzerland CH Black V1 GV
+059M710: Nokia 710 RM-803 Orange UK GB Black V1 GV
+059M717: RM-803_Orange_AT_VAR194699_Black_V2
+059M720: Nokia 710 RM-803 PTK Centertel (Orange PL) PL Black V1 GV
+059M721: Nokia 710 RM-803 Orange Spain ES Black/Cyan V1 GV
+059M722: Nokia 710 RM-803 T-Mobile UK GB Black V1 GV_COLOR
+059M740: Nokia 710 RM-803 Optimus PT Black V1 GV
+059M741: Nokia 710 RM-803 Orange Spain ES White/White V1 GV_COLOR
+059M7B4: Nokia 710 RM-803 Orange France FR Black V1 GV
+059M827: RM-803_o2_Germany_VAR196673_White_V1_11465_003
+059N0T2: Nokia 710 RM-803 Country Variant India IN India White White Noki
+059N0V3: Nokia 710 RM-803 Country Variant India IN India THEME WhiteMagen
+059N0V4: Nokia 710 RM-803 Movistar Spain ES White Cyan V1_COLOR
+059N0V8: Nokia 710 RM-803 Country Variant Italy IT Black_v1
+059N111: Nokia 710 RM-803 T-Mobile Austria AT Black V1
+059N114: Nokia 710 RM-803 Country Variant Indonesia ID Retail Mode (Black
+059N119: Nokia 710 RM-803 T-Mobile NL NL v1 Black/black
+059N138: Nokia 710 RM-803 Vodafone Portugal PT V1 - Black
+059N169: Nokia 710 RM-803 Country Variant Germany DE White/White - v1_COL
+059N173: Nokia 710 RM-803 Country Variant Germany DE Black/Fuchsia - v1_C
+059N174: Nokia 710 RM-803 Country Variant Germany DE Black/Cyan - v1_COLO
+059N1B0: Nokia 710 RM-803 Country Variant Germany DE Black/Black RETAIL M
+059N1C6: Nokia 710 RM-803 Country Variant Greece GR Black Black V1
+059N1C7: Nokia 710 RM-803 Country Variant Austria AT Black Black V1
+059N1M7: Nokia 710 RM-803 Country Variant Spain ES Black/Black V1
+059N1N0: Nokia 710 RM-803 Country Variant Spain ES White/White V1_COLOR
+059N1Q9: Nokia 710 RM-803 Country Variant Netherlands NL v1 Black / black
+059N1R9: Nokia 710 RM-803 Country Variant Poland PL (Black) v1
+059N1T5: Nokia 710 RM-803 Country Variant Indonesia ID Retail Mode (White
+059N1Z8: Nokia 710 RM-803 Country Variant Switzerland CH White White V1_C
+059N206: Nokia 710 RM-803 Country Variant Netherlands NL v1 white white
+059N216: Nokia 710 RM-803 Country Variant Switzerland CH Black Black V1
+059N220: Nokia 710 RM-803 Proximus BE v1 Black/black
+059N221: Nokia 710 RM-803 Proximus BE v1 white/white_COLOR
+059N239: Nokia 710 RM-803 Mobilkom Austria AT White White V1
+059N242: Nokia 710 RM-803 Country Variant Netherlands NL black RETAIL MOD
+059N253: Nokia 710 RM-803 Country Variant Italy IT RETAIL MODE M-Black
+059N254: Nokia 710 RM-803 Country Variant Italy IT White_v1_COLOR
+059N279: Nokia 710 RM-803 Country Variant Belgium BE Black RETAIL MODE v1
+059N290: RM-803_CountryVariant_Indonesia_VAR200278_White_V1
+059N292: Nokia 710 RM-803 Country Variant Indonesia ID Black v1
+059N2C2: Nokia 710 RM-803 Country Variant United Kingdom GB v1 Retail Mod
+059N2L6: Nokia 710 RM-803 Country Variant United Kingdom GB V1 BLACK
+059N2Q4: Nokia 710 RM-803 T-Mobile Hungary HU B.Black V1
+059N2Q5: Nokia 710 RM-803 Country Variant Czech Republic CZ B.Black V1
+059N325: Nokia 710 RM-803 Orange Switzerland CH White White V1 GV_COLOR
+059N3C0: Nokia 710 RM-803 Country Variant Spain ES White/White Retail
+059N3G9: Nokia 710 RM-803 CV MY Black RETAIL MODE v1
+059N3H3: Nokia 710 RM-803 Country Variant Hungary HU Black V1
+059N3S3: Nokia 710 RM-803 Country Variant Czech Republic CZ W. White V1_C
+059N3S6: Nokia 710 RM-803 Country Variant Czech Republic CZ B.Cyan V1_COL
+059N3S7: Nokia 710 RM-803 Country Variant Czech Republic CZ B.Fuchsia V1_
+059N3S9: Nokia 710 RM-803 Country Variant Poland PL (White - White) v1_CO
+059N3T2: Nokia 710 RM-803 Country Variant Poland PL (Black-Fuchsia) v1_CO
+059N3T3: Nokia 710 RM-803 Country Variant Poland PL (Black-Cyan) v1_COLOR
+059N3V8: Nokia 710 RM-803 Vodafone D2 Germany DE Retail Mode black v1
+059N3X9: Nokia 710 RM-803 Orange France FR White/White V1 GV_COLOR
+059N486: Nokia 710 RM-803 Telenor Hungary HU Black V1
+059N4D0: Nokia 710 RM-803 T-Mobile Germany DE White/White - v1
+059N4D1: Nokia 710 RM-803 T-Mobile Austria AT White / White V1_COLOR
+059N4H5: Nokia 710 RM-803 Country Variant Austria AT White White V1_COLOR
+059N4H6: Nokia 710 RM-803 Country Variant Greece GR White White V1_COLOR
+059N4H9: Nokia 710 RM-803 TMN (Telecomunicacoes Moveis Nacionais S.A.*) P
+059N4L7: Nokia 710 RM-803 Country Variant Portugal PT RETAIL MODE - Black
+059N4M2: Nokia 710 RM-803 Country Variant Portugal PT V1 - Black
+059N4Z1: Nokia 710 RM-803 Country Variant Hungary HU White V1_COLOR

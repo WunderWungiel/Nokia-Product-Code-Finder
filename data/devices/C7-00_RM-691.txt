@@ -1,0 +1,4 @@
+Operators:
+
+059F8H2: C7-00 RM-691 T-Mobile US US FrostyMetal Kitted v1
+059H0B6: C7-00 RM-691 T-Mobile US US TMO FrostyMetal Demo_COLOR

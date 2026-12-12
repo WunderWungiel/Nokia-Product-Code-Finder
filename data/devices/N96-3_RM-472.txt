@@ -1,0 +1,8 @@
+0543707 RM-472 Brazil Nokia Basic - Warm Titanium
+0565999 RM-472 LTA Nokia Basic
+0566000 RM-472 Brazil Nokia Basic
+
+Operators:
+
+0571025 RM-472 Movistar VE Quartz
+0575272 RM-472 Telecom Personal AR Quartz v2 – MR

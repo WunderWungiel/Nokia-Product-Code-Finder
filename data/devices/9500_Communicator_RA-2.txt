@@ -1,0 +1,30 @@
+0516733 RA-2 9500 Communicator EURO1 Euro English
+0516732 RA-2 9500 Communicator EURO1 UK English
+0516734 RA-2 9500 Communicator EURO1 Euro English - Arabic
+0516926 RA-2 9500 Communicator EURO1 Euro English - SA
+0516776 RA-2 9500 Communicator EURO1 Scandinavian-1
+0516777 RA-2 9500 Communicator EURO1 Scandinavian-2
+0516778 RA-2 9500 Communicator EURO1 German
+0516779 RA-2 9500 Communicator EURO1 German w.ALS
+0516787 RA-2 9500 Communicator EURO1 French
+0516789 RA-2 9500 Communicator EURO1 French w.ALS
+0516790 RA-2 9500 Communicator EURO1 Italian
+0516791 RA-2 9500 Communicator EURO1 Italian w.ALS
+0516809 RA-2 9500 Communicator EURO1 Spanish
+0520967 RA-2 9500 Communicator EURO1 Spanish w.ALS
+0516816 RA-2 9500 Communicator EURO2 Turkish
+0516820 RA-2 9500 Communicator EURO2 Czech
+0516919 RA-2 9500 Communicator EURO2 Greece
+0516920 RA-2 9500 Communicator EURO2 Hungarian
+0516921 RA-2 9500 Communicator EURO2 Polish
+0516922 RA-2 9500 Communicator EURO2 Russian
+0516923 RA-2 9500 Communicator EURO2 Ukraine
+0516924 RA-2 9500 Communicator EURO2 Baltic
+0516925 RA-2 9500 Communicator EURO2 Euro Russian
+0516928 RA-2 9500 Communicator APAC English
+0518586 RA-2 9500 Communicator APAC Australia
+0518585 RA-2 9500 Communicator APAC New Zealand
+0518584 RA-2 9500 Communicator APAC Singapore
+0518583 RA-2 9500 Communicator APAC Indonesia
+0518581 RA-2 9500 Communicator APAC Philipines
+0518579 RA-2 9500 Communicator APAC Malaysia

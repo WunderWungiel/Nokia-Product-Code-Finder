@@ -1,0 +1,234 @@
+0592496 RM-675 euro1 frost metal
+0593583 RM-675 euro1 uk ireland mahogany brown
+0595320 RM-675 euro1 uk ireland charcoal black
+059B402 RM-675 euro1 malta frost metal
+059B421 RM-675 euro2 benelux frost metal
+059B451 RM-675 euro1 italy frost metal
+059B456 RM-675 russian bulgaria romania frost metal
+059B481 RM-675 euro1 malta mahogany brown
+059B482 RM-675 euro1 italy mahogany brown
+059B483 RM-675 russian bulgaria romania mahogany brown
+059B4R3 RM-675 euro2 benelux mahogany brown
+059B4R4 RM-675 euro3 mahogany brown
+059B4R7 RM-675 scandinavia mahogany brown
+059B4W2 RM-675 euro3 frost metal
+059B4W4 RM-675 scandinavia frost metal
+059B4W8 RM-675 euro2 germany frost metal
+059B4X9 RM-675 euro1 malta charcoal black
+059B4Z1 RM-675 euro2 benelux charcoal black
+059B4Z3 RM-675 euro1 italy charcoal black
+059B4Z7 RM-675 russian bulgaria romania charcoal black
+059B530 RM-675 euro3 charcoal black
+059B531 RM-675 scandinavia charcoal black
+059B532 RM-675 euro2 germany charcoal black
+059B533 RM-675 euro1 alps charcoal black
+059B534 RM-675 euro2 turkey charcoal black
+059B535 RM-675 euro1 france charcoal black
+059B537 RM-675 balkans charcoal black
+059B538 RM-675 balkans serbia charcoal black
+059B590 RM-675 baltian charcoal black
+059B594 RM-675 hispania charcoal black
+059B5G6 RM-675 euro1 alps frost metal
+059B5G8 RM-675 euro2 turkey frost metal
+059B5H0 RM-675 euro1 france frost metal
+059B5H2 RM-675 balkans frost metal
+059B5H3 RM-675 balkans serbia frost metal
+059B5J5 RM-675 baltian frost metal
+059B5J7 RM-675 hispania frost metal
+059B5P1 RM-675 euro2 germany mahogany brown
+059B5P3 RM-675 euro1 alps mahogany brown
+059B5P6 RM-675 euro2 turkey mahogany brown
+059B5P8 RM-675 euro1 france mahogany brown
+059B5P9 RM-675 balkans mahogany brown
+059B5Q0 RM-675 balkans serbia mahogany brown
+059B5Q8 RM-675 baltian mahogany brown
+059B5R0 RM-675 hispania mahogany brown
+059B539 RM-675 russian hungary charcoal black
+059B540 RM-675 cis charcoal black
+059B541 RM-675 belarus charcoal black
+059B554 RM-675 russian ukraine charcoal black
+059B586 RM-675 russian moldova charcoal black
+059B587 RM-675 russian charcoal black
+059B5H8 RM-675 russian hungary frost metal
+059B5H9 RM-675 cis frost metal
+059B5J0 RM-675 belarus frost metal
+059B5J1 RM-675 russian ukraine frost metal
+059B5J3 RM-675 russian moldova frost metal
+059B5J4 RM-675 russian frost metal
+059B5Q1 RM-675 russian hungary mahogany brown
+059B5Q2 RM-675 cis mahogany brown
+059B5Q3 RM-675 belarus mahogany brown
+059B5Q4 RM-675 russian ukraine mahogany brown
+059B5Q5 RM-675 russian moldova mahogany brown
+059B5Q7 RM-675 russian mahogany brown
+059B592 RM-675 israel charcoal black
+059B5J6 RM-675 israel frost metal
+059B5Q9 RM-675 israel mahogany brown
+059B661 RM-675 mea1 frost metal
+059B662 RM-675 mea2 frost metal
+059B664 RM-675 mea3 frost metal
+059B665 RM-675 mea4 frost metal
+059B666 RM-675 mea6 frost metal
+059B668 RM-675 mea8 frost metal
+059B6Q6 RM-675 mea11 frost metal
+059B6Q8 RM-675 mea10 frost metal
+059B6Q9 RM-675 mea9 frost metal
+059B6R1 RM-675 mea12 frost metal
+059B6S8 RM-675 mea13 frost metal
+059B6T0 RM-675 mea14 frost metal
+059B7K1 RM-675 mea1 mahogany brown
+059B7K3 RM-675 mea2 mahogany brown
+059B7K4 RM-675 mea3 mahogany brown
+059B7K6 RM-675 mea4 mahogany brown
+059B7K7 RM-675 mea6 mahogany brown
+059B7K8 RM-675 mea8 mahogany brown
+059B7K9 RM-675 mea11 mahogany brown
+059B7L0 RM-675 mea10 mahogany brown
+059B7L2 RM-675 mea9 mahogany brown
+059B7L3 RM-675 mea12 mahogany brown
+059B7L9 RM-675 mea13 mahogany brown
+059B7M1 RM-675 mea14 mahogany brown
+059B7V6 RM-675 mea1 charcoal black
+059B7V7 RM-675 mea2 charcoal black
+059B7V8 RM-675 mea3 charcoal black
+059B7V9 RM-675 mea4 charcoal black
+059B7W0 RM-675 mea6 charcoal black
+059B7W1 RM-675 mea8 charcoal black
+059B7W2 RM-675 mea11 charcoal black
+059B7W3 RM-675 mea10 charcoal black
+059B7W4 RM-675 mea9 charcoal black
+059B7W5 RM-675 mea12 charcoal black
+059B7W6 RM-675 mea13 charcoal black
+059B7W7 RM-675 mea14 charcoal black
+059C6M5 RM-675 kazakhstan charcoal black
+059C6M7 RM-675 kazakhstan mahogany brown
+059C6M9 RM-675 kazakhstan frost metal
+059B799 RM-675 apac1 singapore frost metal
+059B7B0 RM-675 apac1 malaysia frost metal
+059B7B1 RM-675 apac1 cambodia frost metal
+059B7B3 RM-675 apac1 indonesia frost metal
+059B7B4 RM-675 apac2 philippines frost metal
+059B7B5 RM-675 apac2 australia frost metal
+059B7B6 RM-675 apac2 new zealand frost metal
+059B7B7 RM-675 apac2 sri lanka frost metal
+059B7B8 RM-675 apac2 bangladesh frost metal
+059B7B9 RM-675 apac2 emerging asia frost metal
+059B7C0 RM-675 india frost metal
+059B7C1 RM-675 thai frost metal
+059B7C2 RM-675 vietnam frost metal
+059B7X4 RM-675 apac1 singapore mahogany brown
+059B7X5 RM-675 apac1 malaysia mahogany brown
+059B7X6 RM-675 apac1 cambodia mahogany brown
+059B7X7 RM-675 apac1 indonesia mahogany brown
+059B7X8 RM-675 apac2 philippines mahogany brown
+059B7X9 RM-675 apac2 australia mahogany brown
+059B7Z0 RM-675 apac2 new zealand mahogany brown
+059B7Z1 RM-675 apac2 bangladesh mahogany brown
+059B7Z2 RM-675 apac2 emerging asia mahogany brown
+059B7Z3 RM-675 apac2 sri lanka mahogany brown
+059B7Z4 RM-675 india mahogany brown
+059B7Z5 RM-675 thai mahogany brown
+059B7Z6 RM-675 vietnam mahogany brown
+059B8K1 RM-675 apac1 singapore charcoal black
+059B8K3 RM-675 apac1 malaysia charcoal black
+059B8K4 RM-675 apac1 cambodia charcoal black
+059B8K6 RM-675 apac1 indonesia charcoal black
+059B8K8 RM-675 apac2 philippines charcoal black
+059B8L3 RM-675 apac2 australia charcoal black
+059B8L5 RM-675 apac2 new zealand charcoal black
+059B8L8 RM-675 apac2 bangladesh charcoal black
+059B8M0 RM-675 apac2 emerging asia charcoal black
+059B8M1 RM-675 apac2 sri lanka charcoal black
+059B8M2 RM-675 india charcoal black
+059B8M4 RM-675 thai charcoal black
+059B8M6 RM-675 vietnam charcoal black
+059B6Z0 RM-675 china prc frost metal
+059B6Z1 RM-675 taiwan frost metal
+059B6Z2 RM-675 hong kong frost metal
+059B730 RM-675 china prc mahogany brown
+059B731 RM-675 taiwan mahogany brown
+059B732 RM-675 hong kong mahogany brown
+059B733 RM-675 china prc charcoal black
+059B734 RM-675 taiwan charcoal black
+059B735 RM-675 hong kong charcoal black
+
+Operators:
+
+059C8V7 RM-675 Country Variant France FR Black V1_COLOR
+059C8W0 RM-675 Country Variant France FR Frosty Metal V1
+059C8W1 RM-675 Country Variant France FR Brown V1_COLOR
+059D046 RM-675 Movistar Spain ES Charcoal Black_COLOR
+059D083 RM-675 Bouygues Telecom France FR Frosty Metal V1
+059D0B0 RM-675 Vodafone Spain ES Frosty Metal_GV_V1
+059D0V6 RM-675 Vodafone UK GB Frosty Metal Contract
+059D188 RM-675 3 UK GB White\Silver v1
+059D2B2 RM-675 Country Variant Germany DE frosty metal V1_COLOR
+059D2S3 RM-675 Country Variant Germany DE mahogany brown V1_COLOR
+059D2V3 RM-675 Swisscom CH Frosty Metal V1
+059D303 RM-675 Country Variant Belgium BE v1 Frosty Metal
+059D304 RM-675 Country Variant Belgium BE v1 black_COLOR
+059D328 RM-675 Country Variant Netherlands NL v1 Black_COLOR
+059D329 RM-675 Country Variant Belgium BE v1 Brown_COLOR
+059D335 RM-675 Country Variant Netherlands NL v1 Frosty Metal
+059D375 RM-675 Vodafone GR GR Charcoal Black V1
+059D3M9 RM-675 Country Variant Netherlands NL v1 Brown_COLOR
+059D3R0 RM-675 Country Variant Croatia HR charcoal black v1
+059D3Z1 RM-675 Country Variant Taiwan TW Black V1.0
+059D3Z3 RM-675 Country Variant Taiwan TW Brown V1.0
+059D3Z5 RM-675 Country Variant Taiwan TW Frosty Metal V1.0
+059D407 RM-675 3 AT AT Charcoal Black V1
+059D494 RM-675 Country Variant United Kingdom GB V1 Frosty Metal
+059D494 RM-675 Country Variant United Kingdom GB V1 Frosty Metal
+059D495 RM-675 Country Variant United Kingdom GB CU MAHOGANY BROWN_COLOR
+059D495 RM-675 Country Variant United Kingdom GB CU MAHOGANY BROWN_COLOR
+059D496 RM-675 Country Variant United Kingdom GB CU BLACK_COLOR
+059D496 RM-675 Country Variant United Kingdom GB CU BLACK_COLOR
+059D497 RM-675 Vodafone IT IT Frosty metal
+059D5S6 RM-675 SFR France FR Charcoal Black V1
+059D5Z9 RM-675 Country Variant Germany DE black V1
+059D622 RM-675 Country Variant Hongkong HK (Brown v1)_COLOR
+059D623 RM-675 Country Variant Hongkong HK (Frosty Metal v1) _COLOR
+059D625 RM-675 Country Variant Hongkong HK (Black v1)
+059D6T1 RM-675 Taiwan FET TW Brown V1.0
+059D6T2 RM-675 Taiwan FET TW Black V1.0
+059D6T3 RM-675 Taiwan FET TW Frosty Metal V1.0
+059D7C0 RM-675 Country Variant Croatia HR frosty metal v1_COLOR
+059D7C5 RM-675 Country Variant Switzerland CH Frosty Metal V1
+059D7G2 RM-675 O2 UK GB v1 Frosty Metal
+059D7K9 RM-675 Country Variant Russia RU Black
+059D7M4 RM-675 Mobilkom Austria AT Frosty Metal V1
+059D7N4 RM-675 Proximus BE v1 black
+059D7V3 RM-675 Country Variant Sweden SE
+059D7X0 RM-675 Country Variant Denmark DK Charcoal Black
+059D847 RM-675 Movistar Spain ES Frosty Metal
+059D8F1 RM-675 T-Mobile UK GB Contract Black
+059D8F3 RM-675 TIM IT IT Frosty Metal
+059D8K6 RM-675 Country Variant Austria AT Frosty Metal V1
+059D8L1 RM-675 Proximus BE v1 Frosty metal_COLOR
+059D8L7 RM-675 Country Variant Switzerland CH Charcoal Black V1_COLOR
+059D960 RM-675 Country Variant Italy IT CHARCOAL BLACK
+059D9B9 RM-675 T-Mobile NL NL v1 Silver white
+059D9D2 RM-675 Country Variant Austria AT Charcoal Black V1_COLOR
+059D9M6 RM-675 Country Variant Sweden SE Frosty Metal_COLOR
+059D9M9 RM-675 o2 Germany DE Frosty Metal_Postpaid_V1
+059D9N0 RM-675 Country Variant Norway NO Frosty Metal v2 - MR
+059D9Q6 RM-675 Vodafone Portugal PT V1 - Black
+059D9S4 RM-675 Telenet BE v1 silver white
+059D9Z9 RM-675 Country Variant Russia RU Brown_COLOR
+059F000 RM-675 Country Variant Russia RU Metal_COLOR
+059F001 RM-675 Country Variant Switzerland CH Mahogany Brown V1_COLOR
+059F004 RM-675 Telenet BE v1 Brown_COLOR
+059F051 RM-675 Country Variant Italy IT Frosty Metal_COLOR
+059F0J5 RM-675 T-Mobile Germany DE Charcoal Black
+059F0X1 RM-675 Country Variant Italy IT Mahogany Brown_COLOR
+059F0X7 RM-675 E-Plus DE Frosty Metal - V1
+059F191 RM-675 3 DK DK Charcoal Black
+059F1C6 RM-675 Vodacom ZA Frosty Metal V1
+059F1T9 RM-675 Country Variant Finland FI FROSTY_METAL_V1
+059F2F2 RM-675 Swisscom CH Charcoal Black V1_COLOR
+059F2S5 RM-675 Country Variant Finland FI CHARCOAL_BLACK_V1_COLOR
+059F2S7 RM-675 Country Variant Finland FI MAHOGANY_BROWN_V1_COLOR
+059F2T0 RM-675 Country Variant Ukraine UA Mahogany brown_COLOR
+059F320 RM-675 Country Variant Bulgaria BG FROSTY METAL V1
+059F3Q4 RM-675 3 DK DK Frosty Metal_COLOR
+059F3R5 RM-675 Country Variant Bulgaria BG CHARCOAL BLACK V1_COLOR

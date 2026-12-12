@@ -1,0 +1,247 @@
+0588108: RM-609 euro_black
+0588127: RM-609 euro_silver
+0588690: RM-609 scandinavia_black
+0588985: RM-609 scandinavia_silver
+059D135: RM-609 euro_white
+059D5P7: RM-609 light_swap_eng_global
+059D5R0: RM-609 global_latin_black_swap
+059D5R4: RM-609 global_latin_silver_swap
+059D5R5: RM-609 global_latin_white_swap
+059D5V0: RM-609 russia_belarus_black
+059D5V1: RM-609 russia_belarus_silver
+059D5V2: RM-609 russia_belarus_white
+059D8C4: RM-609 french_black
+059D8C5: RM-609 french_silver
+059D8C6: RM-609 french_white
+059D8D3: RM-609 baltian_black
+059D8D5: RM-609 baltian_silver
+059D8D6: RM-609 baltian_white
+059F1F5: RM-609 poland_black
+059F1F8: RM-609 macedonia_black
+059F1G0: RM-609 romanian_black
+059F1G1: RM-609 cis_south_black
+059F1G2: RM-609 kazakhstan_black
+059F1G3: RM-609 ukraine_black
+059F1G4: RM-609 moldova_black
+059F1R5: RM-609 poland_silver
+059F1R6: RM-609 macedonia_silver
+059F1R7: RM-609 romanian_silver
+059F1R9: RM-609 cis_south_silver
+059F1S4: RM-609 kazakhstan_silver
+059F1S5: RM-609 ukraine_silver
+059F1S6: RM-609 moldova_silver
+059F247: RM-609 poland_white
+059F248: RM-609 macedonia_white
+059F249: RM-609 romanian_white
+059F250: RM-609 cis_south_white
+059F262: RM-609 kazakhstan_white
+059F264: RM-609 ukraine_white
+059F266: RM-609 moldova_white
+059F2B5: RM-609 scandinavia_white
+059F4P3: RM-609 spain_black
+059F4P8: RM-609 portugal_black
+059F4Q7: RM-609 spain_silver
+059F4R5: RM-609 portugal_silver
+059F4S1: RM-609 spain_white
+059F4S9: RM-609 portugal_white
+059F789: RM-609 german_lxb_black
+059F791: RM-609 austria_black
+059F792: RM-609 estonia_black
+059F796: RM-609 german_lxb_silver
+059F7B3: RM-609 austria_silver
+059F7B4: RM-609 estonia_silver
+059F7B7: RM-609 german_lxb_white
+059F7D1: RM-609 austria_white
+059F7D2: RM-609 estonia_white
+059F862: RM-609 finland_sweden_black
+059F863: RM-609 finland_sweden_silver
+059F864: RM-609 finland_sweden_white
+059F8X8: RM-609 belgium_luxembourg_black
+059F8Z1: RM-609 belgium_luxembourg_silver
+059F8Z4: RM-609 belgium_luxembourg_white
+059F909: RM-609 czech_black
+059F911: RM-609 slovakia_black
+059F912: RM-609 switzerland_black
+059F916: RM-609 czech_silver
+059F917: RM-609 slovakia_silver
+059F918: RM-609 switzerland_silver
+059F922: RM-609 czech_white
+059F923: RM-609 slovakia_white
+059F924: RM-609 switzerland_white
+059G0V8: RM-609 turkey_black
+059G0V9: RM-609 italy_black
+059G0W0: RM-609 balkans_black
+059G0W1: RM-609 hungary_black
+059G0W2: RM-609 greece_black
+059G0W3: RM-609 israel_black
+059G0W4: RM-609 turkey_silver
+059G0W5: RM-609 italy_silver
+059G0W6: RM-609 balkans_silver
+059G0W7: RM-609 hungary_silver
+059G0W8: RM-609 greece_silver
+059G0W9: RM-609 israel_silver
+059G0X0: RM-609 turkey_white
+059G0X1: RM-609 italy_white
+059G0X2: RM-609 balkans_white
+059G0X3: RM-609 hungary_white
+059G0X4: RM-609 greese_white
+059G0X5: RM-609 israel_white
+059H0M0: RM-609 malta_black
+059H0M1: RM-609 belgium_netherlands_black
+059H0M2: RM-609 bulgaria_black
+059H0M3: RM-609 malta_silver
+059H0M4: RM-609 belgium_netherlands_silver
+059H0M5: RM-609 bulgaria_silver
+059H0M6: RM-609 malta_white
+059H0M7: RM-609 belgium_netherlands_white
+059H0M8: RM-609 bulgaria_white
+059J6L9: RM-609 cyprus_black
+059J6M0: RM-609 cyprus_silver
+059J6M1: RM-609 cyprus_white
+0588691: RM-609 mea1_black
+0588990: RM-609 mea1_silver
+059F4K4: RM-609 mea1_white
+059F4K6: RM-609 mea2_white
+059F4K7: RM-609 mea4_white
+059F4K8: RM-609 mea8_white
+059F4K9: RM-609 mea5_white
+059F4L0: RM-609 mea9_white
+059F4L1: RM-609 mea10_white
+059F4L2: RM-609 mea11_white
+059F4L3: RM-609 mea12_white
+059F4L4: RM-609 mea2_silver
+059F4L5: RM-609 mea4_silver
+059F4L6: RM-609 mea8_silver
+059F4L7: RM-609 mea5_silver
+059F4L8: RM-609 mea9_silver
+059F4L9: RM-609 mea10_silver
+059F4M0: RM-609 mea11_silver
+059F4M1: RM-609 mea12_silver
+059F4M2: RM-609 mea2_black
+059F4M3: RM-609 mea4_black
+059F4M4: RM-609 mea8_black
+059F4M5: RM-609 mea5_black
+059F4M6: RM-609 mea9_black
+059F4M7: RM-609 mea10_black
+059F4M8: RM-609 mea11_black
+059F4M9: RM-609 mea12_black
+059F4Q0: RM-609 mea13_black
+059F4R6: RM-609 mea13_silver
+059F4T0: RM-609 mea13_white
+059F8X9: RM-609 mea3_black
+059F8Z0: RM-609 mea14_black
+059F8Z2: RM-609 mea3_silver
+059F8Z3: RM-609 mea14_silver
+059F8Z5: RM-609 mea3_white
+059F8Z6: RM-609 mea14_white
+059F908: RM-609 mea7_iran_black
+059F915: RM-609 mea7_iran_silver
+059F921: RM-609 mea7_iran_white
+059H0M9: RM-609 mea7_afganistan_black
+059H0N0: RM-609 mea7_afganistan_silver
+059H0N1: RM-609 mea7_afganistan_white
+0588692: RM-609 australia_black
+0588693: RM-609 singapore_black
+0588987: RM-609 australia_silver
+0588988: RM-609 singapore_silver
+059D5V3: RM-609 philippines_black
+059D5V4: RM-609 philippines_silver
+059D5V5: RM-609 philippines_white
+059D5V6: RM-609 bangladesh_black
+059D5V7: RM-609 bangladesh_silver
+059D5V8: RM-609 bangladesh_white
+059D920: RM-609 light_swap_eng_ph
+059D921: RM-609 light_swap_eng_bd
+059D9B5: RM-609 light_swap_eng_seap
+059D9B7: RM-609 light_swap_eng_china
+059F124: RM-609 india_black
+059F125: RM-609 india_silver
+059F1G5: RM-609 malaysia_black
+059F1G6: RM-609 cambodia_black
+059F1G7: RM-609 indonesia_black
+059F1G9: RM-609 new_zealand_black
+059F1H2: RM-609 nepal_black
+059F1H3: RM-609 sri_lanka_black
+059F1H5: RM-609 vietnam_black
+059F1S0: RM-609 new_zealand_silver
+059F1S1: RM-609 nepal_silver
+059F1S2: RM-609 sri_lanka_silver
+059F1S3: RM-609 vietnam_silver
+059F1S7: RM-609 malaysia_silver
+059F1S8: RM-609 cambodia_silver
+059F1S9: RM-609 indonesia_silver
+059F252: RM-609 australia_white
+059F254: RM-609 new_zealand_white
+059F256: RM-609 nepal_white
+059F257: RM-609 sri_lanka_white
+059F259: RM-609 india_white
+059F261: RM-609 vietnam_white
+059F270: RM-609 malaysia_white
+059F272: RM-609 cambodia_white
+059F273: RM-609 indonesia_white
+059F4N3: RM-609 singapore_white
+059F794: RM-609 thai_black
+059F7B5: RM-609 thai_silver
+059F7D3: RM-609 thai_white
+059J735: RM-609 china_black
+059J736: RM-609 china_silver
+059J737: RM-609 china_white
+059J739: RM-609 hong_kong_black
+059J740: RM-609 hong_kong_silver
+059J741: RM-609 hong_kong_white
+059F4P5: RM-609 lta_black
+059F4P7: RM-609 argentina_black
+059F4Q2: RM-609 brazil_black
+059F4R0: RM-609 lta_silver
+059F4R2: RM-609 argentina_silver
+059F4R4: RM-609 brazil_silver
+059F4S3: RM-609 lta_white
+059F4S5: RM-609 argentina_white
+059F4S6: RM-609 brazil_white
+059G882: RM-609 usa_black
+059G8Z8: RM-609 canada_black
+059G9K4: RM-609 costa_rica_black
+059G9K5: RM-609 costa_rica_silver
+059G9K6: RM-609 costa_rica_white
+
+Operators:
+
+059G9N1: E6-00 RM-609 Vodafone D2 Germany DE black v1
+059G9P7: E6-00 RM-609 Vodafone_ES_SMRV
+059G9P7: E6-00 RM-609 Vodafone Spain ES Black
+059G9V4: E6-00 RM-609 Vodafone UK GB black contract
+059G9Z2: E6-00 RM-609 Vodafone NL NL Black v1
+059H047: E6-00 RM-609 Vodafone_PT
+059H047: E6-00 RM-609 Vodafone Portugal PT V1 - Black
+059H136: E6-00 RM-609 CV_North_America_US_Black
+059H5X0: E6-00 RM-609 Country Variant Switzerland CH White V1_COLOR
+059H6D5: E6-00 RM-609 Swisscom CH Black V1
+059H9N9: E6-00 RM-609 Telenor DK DK Black
+059H9P0: E6-00 RM-609 Country Variant Ukraine UA Black UBR
+059J220: E6-00 RM-609 Country Variant Germany DE white CV V1_COLOR
+059J222: E6-00 RM-609 Country Variant Germany DE black CV V1
+059J224: E6-00 RM-609 Country Variant Germany DE silver CV V1_COLOR
+059J2M3: E6-00 RM-609 Mobilkom Austria AT Black V1
+059J2Q8: E6-00 RM-609 Telenor DK DK Silver COLOR
+059J391: E6-00 RM-609 Proximus BE Black v1
+059J393: E6-00 RM-609 Country Variant Croatia HR black v1
+059J5X9: E6-00 RM-609 Vodacom ZA Silver V1
+059J622: E6-00 RM-609 Country Variant Italy IT BLACK
+059J6L1: E6-00 RM-609 Country Variant Switzerland CH Silver V1_COLOR
+059J6L4: E6-00 RM-609 Country Variant Italy IT WHITE_COLOR
+059J6L5: E6-00 RM-609 Country Variant Italy IT SILVER_COLOR
+059J795: E6-00 RM-609 Telenor Mobil NO NO Silver
+059J7D3: E6-00 RM-609 Telenor Mobil NO NO Black_COLOR
+059J8X2: E6-00 RM-609 Country Variant Ukraine UA White UBR_COLOR
+059J8X5: E6-00 RM-609 Country Variant Ukraine UA Silver UBR_COLOR
+059J918: E6-00 RM-609 Country Variant Croatia HR white v1_COLOR
+059K0X0: E6-00 RM-609 T-Mobile Germany DE Black - v1
+059K1D5: E6-00 RM-609 Country Variant France FR Black V1_COLOR
+059K1D5: E6-00 RM-609 Country Variant France FR Black V1_COLOR
+059K1D6: E6-00 RM-609 Country Variant France FR White V1
+059K1D6: E6-00 RM-609 Country Variant France FR White V1
+059K1D7: E6-00 RM-609 Country Variant France FR Silver V1_COLOR
+059K1D7: E6-00 RM-609 Country Variant France FR Silver V1_COLOR
+059K207: E6-00 RM-609 Vodafone NL NL white v1_COLOR
+059K286: E6-00 RM-609 Swisscom CH Silver V1_COLOR
+059K287: E6-00 RM-609 Swisscom CH White V1_COLOR

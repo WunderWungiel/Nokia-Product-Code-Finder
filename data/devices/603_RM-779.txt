@@ -1,0 +1,132 @@
+059H6J6: euro1_uk_black
+059H6J7: scandinavia_black
+059H755: euro1_uk_white
+059H756: scandinavia_white
+059K2N8: euro1_fr_black
+059K2N9: euro1_at_ch_black
+059K2P0: euro1_fr_white
+059K2P1: euro1_it_black
+059K2P2: euro1_mt_black
+059K2P3: euro1_at_ch_white
+059K2P4: euro1_ie_black
+059K2P5: hispania_es_pt_black
+059K2P6: euro1_it_white
+059K2P7: euro1_benelux_black
+059K2P8: euro1_de_black
+059K2P9: baltian_black
+059K2Q0: euro1_mt_white
+059K2Q1: russian_ro_rg_black
+059K2Q2: baltian_white
+059K2Q3: euro3_cz_hu_pl_sk_black
+059K2Q4: balkans_black
+059K2Q5: euro1_ie_white
+059K2Q6: balkans_gr_black
+059K2Q7: hispania_es_pt_white
+059K2Q8: hebrew_il_black
+059K2Q9: euro1_benelux_white
+059K2R0: euro1_de_white
+059K2R1: russian_ru_black
+059K2R2: russian_ro_rg_white
+059K2R3: russian_by_black
+059K2R4: russian_by_white
+059K2R5: russian_ua_black
+059K2R6: russian_md_black
+059K2R8: russian_cis_black
+059K2R9: russian_kz_black
+059K2S0: russian_uz_black
+059K2S1: russian_tr_black
+059K2S2: mea_a_mea_1_black
+059K2S3: mea_a_mea_2_black
+059K2S4: mea_a_mea_3_black
+059K2S5: mea_a_mea_4_black
+059K2S6: mea_a_mea_5_black
+059K2S7: mea_a_mea_6_black
+059K2S8: mea_c_mea_7_black
+059K2S9: mea_c_mea_8_black
+059K2T0: mea_c_mea_9_black
+059K2T1: mea_c_mea_10_black
+059K2T3: mea_i_mea_11_black
+059K2T4: mea_i_mea_12_black
+059K2T5: mea_i_mea_13_black
+059K2T6: mea_i_mea_14_black
+059K2T7: mea_i_mea_15_black
+059K2T8: mea_i_mea_16_black
+059K2T9: mea_i_mea_17_black
+059K2V2: euro3_cz_hu_pl_sk_white
+059K2V4: balkans_white
+059K2V5: hebrew_il_white
+059K2V6: russian_ru_white
+059K2V7: russian_ua_white
+059K2V8: russian_md_white
+059K2V9: gck_prc_black
+059K2W1: russian_cis_white
+059K2W2: russian_kz_white
+059K2W3: russian_uz_white
+059K2W4: russian_tr_white
+059K2W5: mea_a_mea_1_white
+059K2W6: mea_a_mea_2_white
+059K2W7: mea_a_mea_3_white
+059K2W8: mea_a_mea_4_white
+059K2W9: mea_a_mea_5_white
+059K2X0: mea_a_mea_6_white
+059K2X1: mea_c_mea_7_white
+059K2X3: mea_c_mea_8_white
+059K2X4: mea_c_mea_9_white
+059K2X5: mea_c_mea_10_white
+059K2X6: mea_i_mea_11_white
+059K2X7: gck_tw_black
+059K2X9: gck_hk_black
+059K2Z0: apac1_sg_black
+059K2Z1: apac1_my_black
+059K2Z2: apac1_kh_black
+059K2Z4: apac1_id_black
+059K300: mea_i_mea_12_white
+059K301: mea_i_mea_13_white
+059K302: mea_i_mea_14_white
+059K303: mea_i_mea_15_white
+059K304: mea_i_mea_16_white
+059K305: mea_i_mea_17_white
+059K306: gck_prc_white
+059K307: gck_tw_white
+059K308: gck_hk_white
+059K310: apac1_sg_white
+059K311: apac1_my_white
+059K312: apac1_kh_white
+059K313: apac1_id_white
+059K315: apac1_au_white
+059K316: apac1_nz_white
+059K317: apac1_ph_white
+059K318: apac1_thai_th_white
+059K320: apac1_bd_black
+059K322: apac1_np_black
+059K323: apac1_lk_black
+059K325: apac1_au_black
+059K326: apac1_nz_black
+059K327: apac1_ph_black
+059K330: apac1_thai_th_black
+059K331: apac1_vietnam_black
+059K332: india_black
+059K344: apac1_bd_white
+059K346: apac1_np_white
+059K347: apac1_lk_white
+059K356: apac1_vietnam_white
+059K358: india_white
+059K3J4: balkans_gr_white
+059L9T7: Nokia 603 RM-779 HK Country Variant Black_COLOR
+059L9V2: Nokia 603 RM-779 HK Country Variant White_COLOR
+059M074: Nokia 603 RM-779 Svyaznoy Black Black v1
+059M3J7: Nokia 603 RM-779 Country Variant Vietnam VN Black v1
+059M3J8: Nokia 603 RM-779 Country Variant Vietnam VN White White v1_COLOR
+059M3J9: Nokia 603 RM-779 Country Variant Cambodia KH Black v1
+059M3K0: Nokia 603 RM-779 Country Variant Cambodia KH White-white v1_COLOR
+059M3K2: Nokia 603 RM-779 Country Variant Italy
+059M3K4: Nokia 603 RM-779 Country Variant Taiwan TW Black_Black_V1
+059M3K5: Nokia 603 RM-779 Country Variant Singapore SG Black V1
+059M3K6: Nokia 603 RM-779 Country Variant Singapore SG White V1_COLOR
+059M3L9: Nokia 603 RM-779 Country Variant Taiwan TW White_White_V1_COLOR
+059M419: Nokia 603 RM-779 Country Variant Thailand TH Black V1
+059M421: Nokia 603 RM-779 Country Variant Thailand TH White V1_COLOR
+059M500: Nokia 603 RM-779 PRC Country Variant CN Indy white v1_COLOR
+059M502: Nokia 603 RM-779 PRC Country Variant CN Indy Black v1
+059N7G0: seap_thai_th_la_black2
+059N7G1: seap_thai_th_la_white2

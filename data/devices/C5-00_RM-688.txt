@@ -1,0 +1,7 @@
+Operators:
+
+059B8B9 C5-00 RM-688 Telstra Australia AU Warm Grey V1
+059C198 C5-00 RM-688 3 AU AU Warm Grey V1
+059C9B6 C5-00 RM-688 Telstra Australia AU White V1_COLOR
+059D148 C5-00 RM-688 Telstra Australia AU White SL V1_COLOR
+059D157 C5-00 RM-688 Telstra Australia AU Warm Grey SL V1

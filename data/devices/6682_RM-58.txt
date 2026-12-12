@@ -1,0 +1,19 @@
+AMERICAS:
+
+0533884: RM-58 CBW PW
+0520075: RM-58 US WHITE
+0521860: RM-58 LTA SILVER
+
+Operators:
+
+0522177: RM-58 Cingular LS
+0526071: RM-58 Telcel Mexico LS
+0527693: RM-58 Movistar Chile LS
+0527694: RM-58 Movistar Argentina
+0531131: RM-58 Comcel Colombia
+0531138: RM-58 Conecel Ecuador
+0532043: RM-58 Rogers PW
+0533883: RM-58 Movistar Peru LS
+0533885: RM-58 Movistar Colombia LS
+0534831: RM-58 CTI Argentina LS
+0534889: RM-58 Claro Chile LS

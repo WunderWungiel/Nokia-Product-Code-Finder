@@ -1,0 +1,96 @@
+059P115: Nokia 900 RM-823 Orange Switzerland CH Black_V1
+059P128: Nokia 900 RM-823 Swisscom CH Black_V1
+059P1L9: Nokia 900 RM-823 Country Variant United Kingdom GB Retail Mode
+059P1S0: Nokia 900 RM-823 Country Variant Switzerland CH Black_V1
+059P2G5: Nokia 900 RM-823 Country Variant Italy IT Cyan_v1_COLOR
+059P2N7: Nokia 900 RM-823 Swisscom CH White_V1_COLOR
+059P2N9: Nokia 900 RM-823 Orange Switzerland CH White_V1_COLOR
+059P2R7: Nokia 900 RM-823 Country Variant Denmark DK Black V1
+059P306: Nokia 900 RM-823 Country Variant Malaysia MY White V1_COLOR
+059P340: Nokia 900 RM-823 Proximus BE Black v1
+059P371: Nokia 900 RM-823 TDC DK DK Black_V1
+059P3L4: Nokia 900 RM-823 Country Variant Malaysia MY Cyan V1_COLOR
+059P3L5: Nokia 900 RM-823 Country Variant Malaysia MY Black V1
+059P3V4: Nokia 900 RM-823 Country Variant Denmark DK White V1_COLOR
+059P3V5: Nokia 900 RM-823 Country Variant Denmark DK Cyan V1_COLOR
+059P3V6: Nokia 900 RM-823 3 SE SE Black
+059P3V8: Nokia 900 RM-823 Country Variant Denmark DK Black_RETAIL_MODE_V
+059P3W6: Nokia 900 RM-823 Nokia do Brasil (NDB) BR Black v1
+059P3X5: Nokia 900 RM-823 Country Variant Denmark DK Cyan_RETAIL_MODE_V1_
+059P3X7: Nokia 900 RM-823 Country Variant Denmark DK White_RETAIL_MODE_V
+059P405: Nokia 900 RM-823 Country Variant Switzerland CH Cyan_V1_COLOR
+059P412: Nokia 900 RM-823 Country Variant Vietnam VN Black v1
+059P413: Nokia 900 RM-823 Country Variant Vietnam VN Cyan v1_COLOR
+059P439: Nokia 900 RM-823 Country Variant Vietnam VN White v1_COLOR
+059P457: Nokia 900 RM-823 Country Variant Switzerland CH White_V1_COLOR
+059P499: Nokia 900 RM-823 Wind IT IT Black v1
+059P4B0: Nokia 900 RM-823 TIM IT IT Black_v1
+059P4B2: Nokia 900 RM-823 TIM IT IT White_v1_COLOR
+059P4C8: Nokia 900 RM-823 Country Variant Netherlands NL Black v1
+059P4C9: Nokia 900 RM-823 Country Variant Netherlands NL White v1_COLOR
+059P4D4: Nokia 900 RM-823 Country Variant Poland PL (Black) V1
+059P4D6: Nokia 900 RM-823 Country Variant Poland PL (Cyan) V1_COLOR
+059P4D9: Nokia 900 RM-823 Country Variant Poland PL (White) V1_COLOR
+059P4F0: Nokia 900 RM-823 Country Variant France FR Black_V1
+059P4G1: Nokia 900 RM-823 Country Variant France FR Cyan_V1_COLOR
+059P4G3: Nokia 900 RM-823 Country Variant France FR White_V1_COLOR
+059P4G6: Nokia 900 RM-823 TDC DK DK White_V1_COLOR
+059P4G7: Nokia 900 RM-823 TDC DK DK Cyan_V1_COLOR
+059P4Q5: Nokia 900 RM-823 Country Variant Greece GR Black_v1
+059P4W9: Nokia 900 RM-823 Country Variant Netherlands NL Cyan v1_COLOR
+059P4X4: Nokia 900 RM-823 Nokia do Brasil (NDB) BR Cyan v1_COLOR
+059P517: Nokia 900 RM-823 Nokia do Brasil (NDB) BR White v1_COLOR
+059P540: Nokia 900 RM-823 T-Mobile Hungary HU Black V1
+059P576: Nokia 900 RM-823 Country Variant Australia AU Black V1
+059P577: Nokia 900 RM-823 Optus Australia AU Black V1
+059P587: Nokia 900 RM-823 Country Variant Hongkong HK HK_Cyan_v1_COLOR
+059P5D7: Nokia 900 RM-823 Country Variant Greece GR White_v1_COLOR
+059P5F3: Nokia 900 RM-823 Country Variant Germany DE Black - v1
+059P5F4: Nokia 900 RM-823 Country Variant Germany DE White - v1_COLOR
+059P5F5: Nokia 900 RM-823 o2 Germany DE White_Postpaid_V1
+059P5J5: Nokia 900 RM-823 Country Variant Germany DE Cyan - v1_COLOR
+059P687: Nokia 900 RM-823 Country Variant Portugal PT Black - V1
+059P696: Nokia 900 RM-823 Country Variant Hongkong HK HK_Black_v1
+059P697: Nokia 900 RM-823 Country Variant Hongkong HK HK_Black_v1
+059P6B5: Nokia 900 RM-823 HK SmarTone Vodafone HK SMT_WHITE_v1_COLOR
+059P6B6: Nokia 900 RM-823 HK SmarTone Vodafone HK SMT_BLACK_v1
+059P6B7: Nokia 900 RM-823 HK SmarTone Vodafone HK SMT_CYAN_v1_COLOR
+059P6B8: Nokia 900 RM-823 Orange France FR OFR Black V1
+059P6B9: Nokia 900 RM-823 Country Variant Spain ES Gloss White V1
+059P6C0: Nokia 900 RM-823 Country Variant Portugal PT White- V1_COLOR
+059P6F1: Nokia 900 RM-823 Optus Australia AU White V1_COLOR
+059P6F2: Nokia 900 RM-823 Country Variant Australia AU White V1_COLOR
+059P6F3: Nokia 900 RM-823 Country Variant Australia AU Cyan V1_COLOR
+059P6F6: Nokia 900 RM-823 T-Mobile Hungary HU White V1_COLOR
+059P6G0: Nokia 900 RM-823 Country Variant Norway NO Black V1
+059P6G1: Nokia 900 RM-823 Country Variant Norway NO Cyan V1_COLOR
+059P6G2: Nokia 900 RM-823 Country Variant Norway NO White V1_COLOR
+059P6G4: Nokia 900 RM-823 Optus Australia AU Cyan V1_COLOR
+059P6K7: Nokia 900 RM-823 Country Variant United Kingdom GB V1 CYAN_COLO
+059P6L7: Nokia 900 RM-823 Country Variant Portugal PT RETAIL MODE Black
+059P6Z5: Nokia 900 RM-823 Telenor Mobil NO NO Black_v1
+059P6Z6: Nokia 900 RM-823 Telenor Mobil NO NO Cyan_v1_COLOR
+059P6Z7: Nokia 900 RM-823 Telenor Mobil NO NO White_v1_COLOR
+059P715: Nokia 900 RM-823 Claro Argentina AR Black_DeepSKD_v1
+059P716: Nokia 900 RM-823 Claro Argentina AR White_DeepSKD_v1
+059P7J8: Nokia 900 RM-823 Telcel MX MX Black V1
+059P7K1: Nokia 900 RM-823 Telcel MX MX White V1_COLOR
+059P7K3: Nokia 900 RM-823 Telcel MX MX Cyan_V1_COLOR
+059P808: Nokia 900 RM-823 Country Variant Australia AU White V1 Retail Mo
+059P810: Nokia 900 RM-823 Country Variant Australia AU Black V1 Retail Mo
+059P855: Nokia 900 RM-823 Telenor Hungary HU Black V1
+059P856: Nokia 900 RM-823 Telenor Hungary HU White V1_COLOR
+059P864: Nokia 900 RM-823 Country Variant United Kingdom GB V1 DKR BLACK
+059P8J2: Nokia 900 RM-823 Cosmote GR White - v1_COLOR
+059P8K1: Nokia 900 RM-823 Smart Communications - Philippines PH Cyan V1_C
+059P8N7: Nokia 900 RM-823 MTN ZA Black V1
+059P8N9: Nokia 900 RM-823 MTN ZA White V1_COLOR
+059P8P0: Nokia 900 RM-823 Country Variant Thailand TH Black DKR v1
+059P8P1: Nokia 900 RM-823 MobileOne Singapore SG M1 Black DKR
+059P8V7: Nokia 900 RM-823 Country Variant Indonesia ID Black DKR V1
+059P979: Nokia 900 RM-823 Country Variant Puerto Rico PR Black V1
+059P981: Nokia 900 RM-823 Country Variant Puerto Rico PR White V1
+059P998: Nokia 900 RM-823 Country Variant Mexico MX Cyan Retail Mode V1
+059P9B1: Nokia 900 RM-823 Country Variant Mexico MX White Retail Mode V1
+059P9B8: Nokia 900 RM-823 Country Variant Mexico MX Black Retail Mode V1
+059P9D1: Nokia 900 RM-823 Country Variant Puerto Rico PR Cyan V1_COLOR

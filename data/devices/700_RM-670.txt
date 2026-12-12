@@ -1,0 +1,379 @@
+059G1P1: wht_silver_euro1_fr
+059G1Q1: wht_silver_euro1_alps
+059G1Q2: wht_silver_euro1_it
+059G1Q3: wht_silver_euro1_mt
+059G1Q4: wht_silver_euro1_uk
+059G1Q5: wht_silver_euro1_ir
+059G1Q6: wht_silver_hispania_pt
+059G1Q7: wht_silver_euro2_benelux
+059G1Q8: wht_silver_euro2_de
+059G1Q9: wht_silver_scandinavia
+059G1R0: wht_silver_baltian
+059G1R1: wht_silver_russian_ro_bg
+059G1R3: wht_silver_euro3
+059G1R4: wht_silver_balkans
+059G1R5: wht_silver_hebrew
+059G1R7: wht_silver_russian_ru_by
+059G1R8: wht_silver_russian_ua
+059G1S0: wht_silver_russian_md
+059G1S1: wht_silver_russian_kz
+059G1S2: wht_silver_ea_russian_uz
+059G1S4: wht_silver_euro2_tr
+059G1S5: wht_silver_mea_a_mea_3
+059G1S9: wht_silver_mea_a_mea_1
+059G1T0: wht_silver_mea_a_mea_2
+059G1T1: wht_silver_mea_a_mea_4
+059G1T2: wht_silver_mea_c_mea_7
+059G1T3: wht_silver_mea_c_mea_8
+059G1T4: wht_silver_mea_c_mea_9
+059G1T5: wht_silver_mea_i_mea_11
+059G1T6: wht_silver_mea_i_mea_12
+059G1T7: wht_silver_mea_i_mea_13
+059G1T8: wht_silver_mea_i_mea_17
+059G1V2: wht_silver_apac_1_sg
+059G1V3: wht_silver_apac_1_my
+059G1V4: wht_silver_apac_1_kh
+059G1V5: wht_silver_apac_1_id
+059G1V6: wht_silver_apac_2_bd
+059G1V7: wht_silver_apac_2_np
+059G1V8: wht_silver_apac_2_lk
+059G1V9: wht_silver_apac_2_au
+059G1W0: wht_silver_apac_2_nz
+059G1W1: wht_silver_apac_2_ph
+059G1W2: wht_silver_thai
+059G1W3: wht_silver_vietnam
+059G1W4: wht_silver_india
+059G1W5: wht_silver_nam_ca
+059G1W6: wht_silver_nam
+059G1Z2: blk_coral_red_euro1_fr
+059G1Z3: blk_coral_red_euro1_alps
+059G1Z4: blk_coral_red_euro1_it
+059G1Z5: blk_coral_red_euro1_mt
+059G1Z6: blk_coral_red_euro1_uk
+059G1Z7: blk_coral_red_euro1_ir
+059G1Z8: blk_coral_red_hispania_pt
+059G1Z9: blk_coral_red_euro2_benelux
+059G200: blk_coral_red_euro2_de
+059G201: blk_coral_red_scandinavia
+059G202: blk_coral_red_baltian
+059G203: blk_coral_red_russian_ro_bg
+059G205: blk_coral_red_euro3
+059G206: blk_coral_red_balkans
+059G207: blk_coral_red_hebrew
+059G209: blk_coral_red_russian_ru_by
+059G210: blk_coral_red_russian_ua
+059G211: blk_coral_red_russian_md
+059G212: blk_coral_red_russian_kz
+059G213: blk_coral_red_ea_russian_uz
+059G214: blk_coral_red_euro2_tr
+059G215: blk_coral_red_mea_a_mea_3
+059G216: blk_coral_red_mea_a_mea_1
+059G217: blk_coral_red_mea_a_mea_2
+059G218: blk_coral_red_mea_a_mea_4
+059G219: blk_coral_red_mea_c_mea_7
+059G220: blk_coral_red_mea_c_mea_8
+059G221: blk_coral_red_mea_c_mea_9
+059G222: blk_coral_red_mea_i_mea_11
+059G223: blk_coral_red_mea_i_mea_12
+059G224: blk_coral_red_mea_i_mea_13
+059G225: blk_coral_red_mea_i_mea_17
+059G232: blk_coral_red_apac_1_sg
+059G233: blk_coral_red_apac_1_my
+059G234: blk_coral_red_apac_1_kh
+059G235: blk_coral_red_apac_1_id
+059G236: blk_coral_red_apac_2_bd
+059G237: blk_coral_red_apac_2_np
+059G238: blk_coral_red_apac_2_lk
+059G239: blk_coral_red_apac_2_au
+059G240: blk_coral_red_apac_2_nz
+059G241: blk_coral_red_apac_2_ph
+059G242: blk_coral_red_thai
+059G243: blk_coral_red_vietnam
+059G244: blk_coral_red_india
+059G245: blk_coral_red_nam_ca
+059G246: blk_coral_red_nam
+059G2C6: blk_grey_euro1_fr
+059G2C8: blk_grey_euro1_alps
+059G2C9: blk_grey_euro1_it
+059G2D0: blk_grey_euro1_mt
+059G2D1: blk_grey_euro1_uk
+059G2D2: blk_grey_euro1_ir
+059G2D3: blk_grey_hispania_pt
+059G2D4: blk_grey_euro2_benelux
+059G2D5: blk_grey_euro2_de
+059G2D6: blk_grey_scandinavia
+059G2D7: blk_grey_baltian
+059G2N0: blk_grey_russian_ro_bg
+059G2N2: blk_grey_euro3
+059G2N4: blk_grey_balkans
+059G2N5: blk_grey_hebrew
+059G2N7: blk_grey_russian_ru_by
+059G2N9: blk_grey_russian_ua
+059G2P0: blk_grey_russian_md
+059G2P1: blk_grey_russian_kz
+059G2P2: blk_grey_ea_russian_uz
+059G2P3: blk_grey_euro2_tr
+059G2P4: blk_grey_mea_a_mea_3
+059G2P6: blk_grey_mea_a_mea_1
+059G2P7: blk_grey_mea_a_mea_2
+059G2P8: blk_grey_mea_a_mea_4
+059G2P9: blk_grey_mea_c_mea_7
+059G2Q0: blk_grey_mea_c_mea_8
+059G2Q1: blk_grey_mea_c_mea_9
+059G2Q2: blk_grey_mea_i_mea_11
+059G2Q3: blk_grey_mea_i_mea_12
+059G2Q4: blk_grey_mea_i_mea_13
+059G2Q5: blk_grey_mea_i_mea_17
+059G2Q9: blk_grey_apac_1_sg
+059G2R1: blk_grey_apac_1_my
+059G2R2: blk_grey_apac_1_kh
+059G2R3: blk_grey_apac_1_id
+059G2R4: blk_grey_apac_2_bd
+059G2R5: blk_grey_apac_2_np
+059G2R6: blk_grey_apac_2_lk
+059G2R7: blk_grey_apac_2_au
+059G2R8: blk_grey_apac_2_nz
+059G2R9: blk_grey_apac_2_ph
+059G2S0: blk_grey_thai
+059G2S1: blk_grey_vietnam
+059G2S2: blk_grey_india
+059G2S3: blk_grey_nam_ca
+059G2S4: blk_grey_nam
+059G2V6: wht_purple_euro1_fr
+059G2V8: wht_purple_euro1_alps
+059G2V9: wht_purple_euro1_it
+059G2W0: wht_purple_euro1_mt
+059G2W1: wht_purple_euro1_uk
+059G2W2: wht_purple_euro1_ir
+059G2W3: wht_purple_hispania_pt
+059G2W5: wht_purple_euro2_benelux
+059G2W6: wht_purple_euro2_de
+059G2W7: wht_purple_scandinavia
+059G2W9: wht_purple_baltian
+059G2X0: wht_purple_russian_ro_bg
+059G2X2: wht_purple_euro3
+059G2X3: wht_purple_balkans
+059G2X4: wht_purple_hebrew
+059G2X6: wht_purple_russian_ru_by
+059G2X7: wht_purple_russian_ua
+059G2X8: wht_purple_russian_md
+059G2Z0: wht_purple_russian_kz
+059G2Z1: wht_purple_ea_russian_uz
+059G2Z2: wht_purple_euro2_tr
+059G2Z3: wht_purple_mea_a_mea_3
+059G2Z4: wht_purple_mea_a_mea_1
+059G2Z5: wht_purple_mea_a_mea_2
+059G2Z6: wht_purple_mea_a_mea_4
+059G2Z7: wht_purple_mea_c_mea_7
+059G2Z8: wht_purple_mea_c_mea_8
+059G2Z9: wht_purple_mea_c_mea_9
+059G300: wht_purple_mea_i_mea_11
+059G301: wht_purple_mea_i_mea_12
+059G302: wht_purple_mea_i_mea_13
+059G304: wht_purple_mea_i_mea_17
+059G308: wht_purple_apac_1_sg
+059G309: wht_purple_apac_1_my
+059G310: wht_purple_apac_1_kh
+059G311: wht_purple_apac_1_id
+059G312: wht_purple_apac_2_bd
+059G313: wht_purple_apac_2_np
+059G314: wht_purple_apac_2_lk
+059G315: wht_purple_apac_2_au
+059G316: wht_purple_apac_2_nz
+059G317: wht_purple_apac_2_ph
+059G319: wht_purple_thai
+059G320: wht_purple_vietnam
+059G321: wht_purple_india
+059G322: wht_purple_nam_ca
+059G323: wht_purple_nam
+059G4J4: pwbassy_rm-670_light_swap_eng_global
+059G683: blk_peacock_blue_euro1_fr
+059G684: blk_peacock_blue_euro1_alps
+059G691: blk_peacock_blue_euro1_it
+059G692: blk_peacock_blue_euro1_mt
+059G693: blk_peacock_blue_euro1_uk
+059G694: blk_peacock_blue_euro1_ir
+059G695: blk_peacock_blue_hispania_pt
+059G696: blk_peacock_blue_euro2_benelux
+059G697: blk_peacock_blue_euro2_de
+059G698: blk_peacock_blue_scandinavia
+059G6B0: blk_peacock_blue_baltian
+059G6B1: blk_peacock_blue_russian_ro_bg
+059G6B3: blk_peacock_blue_euro3
+059G6B4: blk_peacock_blue_balkans
+059G6B6: blk_peacock_blue_hebrew
+059G6B8: blk_peacock_blue_russian_ru_by
+059G6B9: blk_peacock_blue_russian_ua
+059G6C0: blk_peacock_blue_russian_md
+059G6C2: blk_peacock_blue_russian_kz
+059G6C3: blk_peacock_blue_ea_russian_uz
+059G6C8: blk_peacock_blue_euro2_tr
+059G6C9: blk_peacock_blue_mea_a_mea_3
+059G6D0: blk_peacock_blue_mea_a_mea_1
+059G6D1: blk_peacock_blue_mea_a_mea_2
+059G6D2: blk_peacock_blue_mea_a_mea_4
+059G6D3: blk_peacock_blue_mea_c_mea_7
+059G6D4: blk_peacock_blue_mea_c_mea_8
+059G6D5: blk_peacock_blue_mea_c_mea_9
+059G6D6: blk_peacock_blue_mea_i_mea_11
+059G6D7: blk_peacock_blue_mea_i_mea_12
+059G6D8: blk_peacock_blue_mea_i_mea_13
+059G6D9: blk_peacock_blue_mea_i_mea_17
+059G6F3: blk_peacock_blue_apac_1_sg
+059G6F4: blk_peacock_blue_apac_1_my
+059G6F5: blk_peacock_blue_apac_1_kh
+059G6F7: blk_peacock_blue_apac_1_id
+059G6F8: blk_peacock_blue_apac_2_bd
+059G6F9: blk_peacock_blue_apac_2_np
+059G6G0: blk_peacock_blue_apac_2_lk
+059G6G1: blk_peacock_blue_apac_2_au
+059G6G2: blk_peacock_blue_apac_2_nz
+059G6G3: blk_peacock_blue_apac_2_ph
+059G6G4: blk_peacock_blue_thai
+059G6G5: blk_peacock_blue_vietnam
+059G6G6: blk_peacock_blue_india
+059G6G7: blk_peacock_blue_nam_ca
+059G6G9: blk_peacock_blue_nam
+059H321: global_black_grey_swap
+059H335: global_white_silver_swap
+059H339: global_black_coral_red_swap
+059J141: wht_silver_balkans_gr
+059J142: wht_purple_balkans_gr
+059J143: blk_coral_red_balkans_gr
+059J144: blk_peacock_blue_balkans_gr
+059J145: blk_grey_balkans_gr
+059J146: wht_silver_russian_cis
+059J147: wht_purple_russian_cis
+059J148: blk_coral_red_russian_cis
+059J149: blk_peacock_blue_russian_cis
+059J150: blk_grey_russian_cis
+059J151: wht_silver_mea_a_mea_5
+059J152: wht_purple_mea_a_mea_5
+059J153: blk_coral_red_mea_a_mea_5
+059J154: blk_peacock_blue_mea_a_mea_5
+059J155: blk_grey_mea_a_mea_5
+059J156: wht_silver_mea_a_mea_6
+059J157: wht_purple_mea_a_mea_6
+059J158: blk_coral_red_me_a_amea_6
+059J159: blk_peacock_blue_mea_a_mea_6
+059J160: blk_grey_mea_a_mea_6
+059J161: wht_silver_mea_c_mea_10
+059J162: wht_purple_mea_c_mea_10
+059J163: blk_coral_red_mea_c_mea_10
+059J164: blk_peacock_blue_mea_c_mea_10
+059J165: blk_grey_mea_c_mea_10
+059J166: wht_silver_mea_i_mea_14
+059J167: wht_silver_mea_i_mea_15
+059J168: wht_silver_mea_i_mea_16
+059J169: wht_purple_mea_i_mea_14
+059J170: wht_purple_mea_i_mea_15
+059J171: wht_purple_mea_i_mea_16
+059J172: blk_coral_red_mea_i_mea_14
+059J173: blk_coral_red_mea_i_mea_15
+059J174: blk_coral_red_mea_i_mea_16
+059J175: blk_peacock_blue_mea_i_mea_14
+059J176: blk_peacock_blue_mea_i_mea_15
+059J177: blk_peacock_blue_mea_i_mea_16
+059J178: blk_grey_mea_i_mea_14
+059J179: blk_grey_mea_i_mea_15
+059J180: blk_grey_mea_i_mea_16
+059L091: Nokia_700_RM_670_Orange_UK_GB_Grey_V1_GV_VAR179957
+059L0M4: RM-670_VF_DE_VAR178534_1110101009_1
+059L110: Nokia_700_RM_670_Orange_Switzerland_CH_Grey_V1_GV_VAR179830
+059L1G1: Nokia_700_RM_670_Orange_AT_AT_BLK_GREY_V1_GV_VAR179823
+059L1G2: Nokia 700 RM-670 Country Variant North America US White Silver v
+059L1G3: Nokia 700 RM-670 Country Variant North America US black grey v2
+059L1K7: Nokia_700_RM_670_Orange_Spain_ES_WHT_SILVER_V1_GV_VAR182282
+059L273: Nokia 700 RM-670 MTN ZA Cool Grey V1
+059L3G3: Nokia 700 RM-670 Virgin UK GB v3 Black Grey
+059L3L3: Nokia 700 RM-670 HK Country Variant HK BLK GREY V2 - MR
+059L3M5: Nokia_700_RM_670_Optimus_PT_Black_Grey_V1_GV
+059L3S1: RM-670_O2UK_VAR179554_Black_Grey_v2
+059L3X8: Nokia_700_RM_670_Vodafone_Spain_ES_Cool_grey_V2_VAR190481_PR1.01
+059L3Z1: Nokia 700 RM-670 Vodafone UK contract black VAR188875 1110200308 v3
+059L490: Nokia 700 RM-670 Country Variant Italy Grey VAR190851 V2
+059L4F1: RM_670_Nokia_700_Country_CH_VAR184445_V3
+059L4F2: RM_670_Nokia_700_Country_CH_VAR183482_V3
+059L4F4: RM_670_Nokia_700_Country_CH_VAR184458_V3
+059L4F6: Nokia 700 RM-670 Vodacom ZA Cool Grey V2
+059L4G0: RM-670_T-Mobile_UK_VAR184646_Black_Grey_v1_4
+059L4G3: Nokia 700 RM-670 Vodafone IT Grey v2 VAR189339
+059L4L2: RM-670_ID_CV_10-1009_VAR183906_Coral Red_V1
+059L4L4: RM-670_ID_CV_10-1009_VAR183899_White Silver_V1
+059L4L8: RM-670_ID_CV_10-1009_VAR183912_Blue Peacock_V1
+059L4M0: RM-670_ID_CV_10-1009_VAR181295_Black_V1
+059L564: RM-670_VF_GR_VAR184052_1110200308_1
+059L5V1: Nokia_700_RM_670_Country_Variant_UK_GB_V2_Black_Grey_VAR188848
+059L5V3: Nokia 700 RM-670 PRC Country Variant CN PRC Black_v1
+059L5W1: Nokia 700 RM-670 HK Country Variant HK BLK/CORAL RED V1 - MR
+059L5W3: Nokia 700 RM-670 HK Country Variant HK WHT/SILVER V1 - MR
+059L5W4: Nokia 700 RM-670 HK Country Variant HK WHT/PURPLE V1 - MR
+059L5W5: Nokia 700 RM-670 HK Country Variant HK BLK/PEACOCK BLUE V1 - MR
+059L5Z6: Nokia 700 RM-670 PRC Country Variant CN PRC White_v1 - MR
+059L672: Nokia 700 RM-670 Si.mobil d.d. SI E2E Cool Grey v1
+059L680: RM_670_CroatiaCV_HR_VAR186221_CoolGrey_v1
+059L688: RM_670_Mobitel_SI_VAR186293_Cool_Grey_v1
+059L692: RM_670_VF_IE_Grey_VAR185450_111_020_0308_V1
+059L6H3: Nokia 700 RM-670 MTS Russia RU Dark Grey v3
+059L6H4: RM-670_CV_TW_VAR184910_Black_V1
+059L6K9: Nokia 700 RM-670 PRC Country Variant CN PRC Red_v1_COLOR
+059L6M3: RM-670_CV_Germany_VAR184506 _silver_white__V1
+059L6P6: Nokia 700 RM-670 PRC Country Variant CN PRC Purple_v1_COLOR
+059L6R6: RM-670_CV_TW_VAR184911_White_V1
+059L6R7: RM-670_CV_TW_VAR184909_Coral Red_V1
+059L6T3: RM_670_CV_Germany_VAR183327_black_grey_SW111_020_0308_V1
+059L700: RM_670_Orange_Poland_VAR185233_Grey_v1_3
+059L706: RM_670_o2_Germany_VAR210126_Black_V2_0609_VAR210126
+059L744: Nokia_700_RM_670_VAR187201_MET_eMob_Black_111_020_0308_V1
+059L7B8: RM_670_VF_RO_VAR186776_111.010.1009_003_v1
+059L7D5: Nokia 700 RM-670 T-Mobile Germany DE Silver White - v2
+059L7D6: Nokia_700_RM_670_Swisscom_SWU203419_Cool_Grey_V1_111_030_0609
+059L7F2: Nokia 700 RM-670 T-Mobile CZ CZ Coral Red V2
+059L7G1: RM_670_TMO_HR_VAR211611_111_030_0609_Cool_Grey_v2
+059L7G2: Nokia 700 RM-670 T-Mobile SK SK White silver V2
+059L7H2: RM-670_E-Plus_DE_VAR186805_Whitesilver_v1
+059L7H3: Nokia_700_RM_670_T_Mobile_Hungary_HU_Grey_V1_VAR186807
+059L7H5: Nokia_700_RM_670_Cosmote_GR_GreyV1_VAR186055
+059L7J2: wht_silver_apac_1_id_2gb
+059L7J3: wht_purple_apac_1_id_2gb
+059L7J4: blk_coral_red_apac_1_id_2gb
+059L7J5: blk_peacock_blue_apac_1_id_2gb
+059L7J6: blk_grey_apac_1_id_2gb
+059L810: RM_670_VAR186813_Vodafone_HU_V1
+059L814: Nokia_700_RM_670_Vodafone_CZ_CZ_Black_Grey_V1_VAR186770
+059L838: Nokia 700 RM-670 Vipnet HR E2E Cool Grey v1
+059L879: Nokia_700_RM_670_Orange_Romania_Grey_V1
+059L882: RM-670_Telenor_Hungary_HU_Grey_V1
+059L8Q4: RM_670_CV_Germany_VAR188248_Red_111_020_0308_V1
+059L8Q5: RM_670_CV_Germany_VAR188329_Blue_111_020_0308_V1
+059L8R1: RM_670_CV_Germany_VAR188249_White_Purple_111_020_0308_V1
+059L8X0: Nokia 700 RM-670 DNA Finland FI Sim-lukittu_Grey_v2
+059L8Z0: RM-670_Orange_Poland_VAR188957_White_v1_3
+059L9B2: Nokia 700 RM-670 Proximus Belgium BE Grey v1 - MR
+059L9G2: Nokia 700 RM-670 WIND Italy IT VAR188288 Grey v2
+059L9J7: Nokia 700 RM-670 TIM Italy IT VAR194633 Grey V2
+059L9M2: Nokia 700 RM-670 Telefonica O2 CZ CZ White Silver V2 Belle
+059M021: Nokia 700 RM-670 GLOBUL (Cosmo Bulgaria Mobile EAD) BG E2E Grey
+059M057: Nokia RM_670_Optimus_PT_White_Silver_VAR189323_V1_GV_COLOR
+059M0G5: Nokia 7RM_670_Vodafone GR_White_Silver_V1_COLOR_VAR184133
+059M0J9: Nokia 700 RM-670 GLOBUL (Cosmo Bulgaria Mobile EAD) BG E2E Silv
+059M0Q5: Nokia 7RM_670_Vodafone_GR_Coral_Red_V1_COLOR_VAR184132
+059M0R6: Nokia 700 RM-670 DNA Finland FI Sim-lukittu_Silver White_v2_COLO
+059M0R7: Nokia 700 RM-670 DNA Finland FI Sim-lukittu_Red_v2_COLOR
+059M0R8: Nokia 700 RM-670 Cosmote GR White Silver V2_COLOR
+059M322: Nokia_700_RM_670_Orange_SK_Cool_Grey_V1_VAR191205
+059M371: RM_670_H3G_Italy_VAR189672_Black_Grey_v1
+059M3L2: Nokia_700_RM_670_Orange_Spain_ES_Cool_Grey_V1_GV_COLOR_VAR191996
+059M3Q1: RM_670_VAR191857_T_Mobile_HU_White_Silver_V1
+059M3Q4: Nokia 700RM_670_Meteor_Mobile_IE_White_Purple_VAR188242_V1_COLOR
+059M420: Nokia 700 RM-670 Telenor Serbia RS E2E Grey V2
+059M552: Nokia 700 RM-670 Telefonica O2 CZ CZ Cool Grey V2 Belle_COLOR
+059M584: RM_670_Mobitel_SI_VAR191221_Coral_Red_v1
+059M680: RM-670_Simobil_SI_VAR188851_SilverWhite_v1
+059N132: Nokia 700 RM-670 Country Variant Slovenia SI White v1
+059N199: Nokia 700 RM-670 TIM Italy IT White V2_COLOR
+059N321: Nokia_700_RM_670_SingTel_Singapore_SG_Black_Grey_VAR203331_V1
+059N5J8: RM_670_CV_TH_VAR207513_Black_Grey_v1
+059N5K1: RM_670_CV_TH_VAR207527_White_Silver_v2
+059N5K2: RM_670_CV_TH_VAR207541_Black_Coral_Red_v1
+059N5K3: RM_670_CV_TH_VAR207547_Black_Peacock_Blue_v2

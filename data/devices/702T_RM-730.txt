@@ -1,0 +1,9 @@
+059D2P8: RM-730 grey
+059F3B7: RM-730 grey_open
+059G0K4: RM-730 full_gold_cmcc
+059G0K5: RM-730 full_gold_open
+059H3N3: RM-730 white_open
+059H3N4: RM-730 white
+059L8N6: RM-730 grey_tj_cmcc
+059L8N7: RM-730 white_tj_cmcc
+059L8N8: RM-730 full_gold_tj_cmcc

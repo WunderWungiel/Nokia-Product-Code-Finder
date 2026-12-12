@@ -1,0 +1,136 @@
+0580941 RM-570 Euro_A, Latin, Silver
+0581710 RM-570 Euro_A_IS, Latin, Silver
+0581711 RM-570 Euro_B, Latin, Silver
+0581713 RM-570 Euro_B, Latin, Silver
+0581714 RM-570 Euro_C, Latin, Silver
+0581715 RM-570 Euro_C, Latin, Silver
+0581716 RM-570 Euro_C, Latin, Silver
+0581717 RM-570 Euro_C, Latin, Silver
+0581718 RM-570 Euro_C, Latin, Silver
+0581719 RM-570 Euro_C, Latin, Silver
+0581720 RM-570 Euro_C, Latin, Silver
+0581721 RM-570 Euro_C, Latin, Silver
+0581722 RM-570 Euro_SP, Latin, Silver
+0581723 RM-570 Euro_D, Latin, Silver
+0581724 RM-570 Euro_D, Latin, Silver
+0581725 RM-570 Euro_D, Latin, Silver
+0581726 RM-570 Euro_D, Cyrillic/Mac, Silver
+0581727 RM-570 Euro_E, Latin, Silver
+0581728 RM-570 Euro_F, Hebrew, Silver
+0581729 RM-570 Euro_H, Greek, Silver
+0581730 RM-570 Euro_H, Greek, Silver
+0581731 RM-570 Euro_I, Cyrillic, Silver
+0581732 RM-570 Euro_I, Cyrillic, Silver
+0581733 RM-570 Euro_I, Cyrillic, Silver
+0581734 RM-570 Euro_I, Cyrillic, Silver
+0581735 RM-570 Euro_I, Cyrillic, Silver
+0581869 RM-570 Euro_A, Latin, Black
+0581870 RM-570 Euro_A_IS, Latin, Black
+0581871 RM-570 Euro_B, Latin, Black
+0581872 RM-570 Euro_B, Latin, Black
+0581873 RM-570 Euro_C, Latin, Black
+0581874 RM-570 Euro_C, Latin, Black
+0581875 RM-570 Euro_C, Latin, Black
+0581876 RM-570 Euro_C, Latin, Black
+0581877 RM-570 Euro_C, Latin, Black
+0581878 RM-570 Euro_C, Latin, Black
+0581879 RM-570 Euro_C, Latin, Black
+0581880 RM-570 Euro_C, Latin, Black
+0581881 RM-570 Euro_SP, Latin, Black
+0581882 RM-570 Euro_D, Latin, Black
+0581883 RM-570 Euro_D, Latin, Black
+0581884 RM-570 Euro_D, Latin, Black
+0581885 RM-570 Euro_D, Cyrillic/Mac, Black
+0581886 RM-570 Euro_E, Latin, Black
+0581887 RM-570 Euro_F, Hebrew, Black
+0581888 RM-570 Euro_H, Greek, Black
+0581889 RM-570 Euro_H, Greek, Black
+0581890 RM-570 Euro_I, Cyrillic, Black
+0581891 RM-570 Euro_I, Cyrillic, Black
+0581892 RM-570 Euro_I, Cyrillic, Black
+0581893 RM-570 Euro_I, Cyrillic, Black
+0581894 RM-570 Euro_I, Cyrillic, Black
+0583330 RM-570 Euro_CIB, Cyrillic, Black
+0583335 RM-570 Euro_CIB_MN_TJ, Cyrillic, Black
+0583337 RM-570 Euro_CIC_AZ, Latin, Black
+0583342 RM-570 Euro_CIC_GE, Georgian, Black
+0583343 RM-570 Euro_CIC_AM, Armenian, Black
+0583345 RM-570 MEA_1, Arabic, Black
+0583346 RM-570 MEA_2, Arabic, KSA, Black
+0583350 RM-570 MEA_5, Latin, MA, TN, Black
+0583351 RM-570 MEA_6, Urdu, PK, Black
+0583352 RM-570 MEA_7, Farsi, IR, AF, Black
+0583353 RM-570 MEA_8, Arabic, UAE, Black
+0583357 RM-570 MEA_12, Arabic, SY, SD, Black
+0583359 RM-570 MEA_14, Latin, Black
+0583360 RM-570 MEA_15, Latin, ZA, Black
+0583361 RM-570 MEA_16, Latin, Black
+0583362 RM-570 MEA_17, Latin, KE, UZ, TZ, Black
+0583363 RM-570 MEA_18, Latin, NG, Black
+0583364 RM-570 MEA_19, Latin, Black
+0583366 RM-570 MEA_21, Latin, Black
+0583367 RM-570 MEA_22, Latin, Black
+0583370 RM-570 Euro_CIB, Cyrillic, Silver
+0583371 RM-570 Euro_CIB_MN_TJ, Cyrillic, Silver
+0583372 RM-570 Euro_CIC_AZ, Latin, Silver
+0583373 RM-570 Euro_CIC_GE, Georgian, Silver
+0583374 RM-570 Euro_CIC_AM, Armenian, Silver
+0583375 RM-570 MEA_1, Arabic, Silver
+0583377 RM-570 MEA_2, Arabic, KSA, Silver
+0583380 RM-570 MEA_5, Latin, MA, TN, Silver
+0583381 RM-570 MEA_6, Urdu, PK, Silver
+0583382 RM-570 MEA_7, Farsi, IR, AF, Silver
+0583383 RM-570 MEA_8, Arabic, UAE, Silver
+0583387 RM-570 MEA_12, Arabic, SY, SD, Silver
+0583389 RM-570 MEA_14, Latin, Silver
+0583390 RM-570 MEA_15, Latin, ZA, Silver
+0583391 RM-570 MEA_16, Latin, Silver
+0583392 RM-570 MEA_17, Latin, KE, UZ, TZ, Silver
+0583393 RM-570 MEA_18, Latin, NG, Silver
+0583394 RM-570 MEA_19, Latin, Silver
+0583396 RM-570 MEA_21, Latin, Silver
+0583397 RM-570 MEA_22, Latin, Silver
+0586185 RM-570 MEA_12, Arabic, SY, Black
+0586187 RM-570 MEA_12, Arabic, SY, Silver
+0587135 RM-570 MEA_7, Farsi, IR, Silver
+0587139 RM-570 MEA_7, Farsi, IR, Black
+0581854 RM-570 Apac_P, BOPOMOFO, Silver
+0581856 RM-570 Apac_Q, Stroke, Silver
+0581857 RM-570 Apac_Q, Stroke, Silver
+0581858 RM-570 Apac_S, Stroke, Silver
+0581859 RM-570 Apac_S, Stroke, Silver
+0581860 RM-570 Apac_T, Latin, Silver
+0581861 RM-570 Apac_T, Latin, Silver
+0581862 RM-570 Apac_T, Latin, Silver
+0581863 RM-570 Apac_U, Thai, Silver
+0581864 RM-570 Apac_V, Stroke, Silver
+0581865 RM-570 Apac_V, Stroke, Silver
+0581866 RM-570 Apac_MR, Latin, Silver
+0581867 RM-570 Apac_MR_BD, Latin, Silver
+0581868 RM-570 Apac_X, Stroke, Silver
+0582104 RM-570 Apac_P, BOPOMOFO, Black
+0582106 RM-570 Apac_Q, Stroke, Black
+0582108 RM-570 Apac_Q, Stroke, Black
+0582109 RM-570 Apac_S, Stroke, Black
+0582111 RM-570 Apac_S, Stroke, Black
+0582112 RM-570 Apac_T, Latin, Black
+0582113 RM-570 Apac_T, Latin, Black
+0582114 RM-570 Apac_T, Latin, Black
+0582115 RM-570 Apac_U, Thai, Black
+0582116 RM-570 Apac_V, Stroke, Black
+0582117 RM-570 Apac_V, Stroke, Black
+0582118 RM-570 Apac_MR, Latin, Black
+0582119 RM-570 Apac_MR_BD, Latin, Black
+0582120 RM-570 Apac_X, Stroke, Black
+0583369 RM-570 Apac_MR_LK, Latin, Black
+0583399 RM-570 Apac_MR_LK, Latin, Silver
+
+Operators:
+
+0587649 RM-570 EURO-C O2 UK PRE BLACK
+0589579 RM-570 EURO-C CTV BE SILVER
+0589580 RM-570 EURO-C CTV NL SILVER
+0589581 RM-570 EURO-C CTV NL BLACK
+0589588 RM-570 EURO-C CTV BE BLACK
+0591142 RM-570 EURO-C CPW UK SILVER
+0591197 RM-570 EURO-C CPW UK BLACK

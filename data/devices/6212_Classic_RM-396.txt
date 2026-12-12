@@ -1,0 +1,32 @@
+0558829: RM-396 Euro_A Latin, Graphite
+0560525: RM-396 Euro_B Latin, Graphite
+0560526: RM-396 Euro_C Latin, Graphite
+0560527: RM-396 Euro_D Latin, Graphite
+0560529: RM-396 Euro_I Cyrillic, Graphite
+0562175: RM-396 Euro_C Latin, Graphite
+0562176: RM-396 Euro_C Latin, Graphite
+0562177: RM-396 Euro_C Latin, Graphite
+0562178: RM-396 Euro_C Latin, Graphite
+0562179: RM-396 Euro_D Cyrillic/Mac, Graphite
+0562180: RM-396 Euro_D Latin, Graphite
+0562181: RM-396 Euro_A Latin, Graphite
+0562182: RM-396 Euro_E Latin, Graphite
+0562183: RM-396 Euro_F Hebrew, Graphite
+0562184: RM-396 Euro_H Cyrillic, Graphite
+0562185: RM-396 Euro_A Latin, Graphite
+0562186: RM-396 Euro_I Cyrillic, Graphite
+0562187: RM-396 Euro_I Latin, Graphite
+0562188: RM-396 Euro_A Latin, Graphite
+0564816: RM-396 Euro_I Cyrillic, Graphite
+0562519: RM-396 Apac_Q Stroke, Graphite
+0562520: RM-396 Apac_S Stroke, Graphite
+0562524: RM-396 Apac_T Latin, Graphite
+0562525: RM-396 Apac_U Thai, Graphite
+0562526: RM-396 Apac_V Stroke, Graphite
+0562528: RM-396 Apac_X Stroke, Graphite
+0564813: RM-396 Apac_P BoPoMoFo, Graphite
+0570524: RM-396 Apac-S GRAPHITE STROKE OPV_MAXIS
+
+Operators:
+
+0575248: RM-396 6212c EURO-C CTV UK GRAPH

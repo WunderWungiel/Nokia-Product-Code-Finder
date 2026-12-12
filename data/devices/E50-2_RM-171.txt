@@ -1,0 +1,39 @@
+0531433: RM-171 Euro 1 white
+0535608: RM-171 Euro 1 black
+0536144: RM-171 Euro 1 - France black
+0536145: RM-171 Euro 2 black
+0536146: RM-171 Euro 2 - Turkey black
+0536147: RM-171 Euro 2 - South Africa black
+0536149: RM-171 Scandinavia black
+0536150: RM-171 Baltian black
+0536213: RM-171 Balkans black
+0536214: RM-171 Balkans - Greece and Cyprus black
+0536215: RM-171 Arabic - Lebanon black
+0536216: RM-171 Arabic - Gulf black
+0536217: RM-171 Arabic - Israel black
+0536325: RM-171 Russian black
+0536326: RM-171 Euro 3 black
+0536353: RM-171 Euro 1 - Alps black
+0536385: RM-171 Russian - Ukraine black
+0536387: RM-171 Russian - CIS black
+0536388: RM-171 Belarus/Moldova black
+0541717: RM-171 Euro 2 white
+0542335: RM-171 Euro 1 metal black
+0543341: RM-171 Scandinavia metal black
+0543342: RM-171 Baltian metal black
+0543369: RM-171 Euro 3 metal black
+0535684: RM-171 CTR - LTA black
+0538564: RM-171 CTR - LTA white
+
+Operators:
+
+0539649: RM-171 Vodafone UK
+0539650: RM-171 UK Country Variant
+0539654: RM-171 Telia DK
+0539667: RM-171 Vodafone DE
+0539786: RM-171 E-Plus Mobilfunk
+0539793: RM-171 A1
+0539800: RM-171 T-Mobile DE
+0540930: RM-171 Vodafone Italy
+0541536: RM-171 E50 CZ/SK
+0542107: RM-171 Simobil

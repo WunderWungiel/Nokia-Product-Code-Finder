@@ -1,0 +1,10 @@
+0585354 RM-600 E63-5 APAC-X Ultramarine
+0585355 RM-600 E63-5 APAC-X Ruby
+0585356 RM-600 E63-5 APAC-X Midnight Black
+
+Operators:
+
+0597779 RM-600 E63-5 Country Variant China CN CN Black v1
+0597780 RM-600 E63-5 Country Variant China CN CN Red v1
+0597781 RM-600 E63-5 Country Variant China CN CN Blue v1
+059B1H2 RM-600 E63-5 Country Variant China CN CN White v1_COLOR

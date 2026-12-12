@@ -1,0 +1,6 @@
+0559677: RM-427 CHINA BLACK
+0559783: RM-427 CHINA RED
+
+Operators:
+
+0587111: RM-427 PRC China Mobile CN CMCC Blue Production

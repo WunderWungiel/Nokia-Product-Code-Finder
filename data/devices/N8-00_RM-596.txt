@@ -1,0 +1,528 @@
+0598980 RM-596 euro1_dg_uk_ireland
+0598981 RM-596 russian_dg
+0598983 RM-596 cis_dg_belarus
+0598984 RM-596 scandinavia_dg
+0598986 RM-596 euro1_wh_uk_ireland
+0598988 RM-596 russian_wh
+0598996 RM-596 scandinavia_wh
+0598997 RM-596 euro1_gr_uk_ireland
+0598998 RM-596 russian_gr
+0598999 RM-596 cis_gr_belarus
+0599000 RM-596 scandinavia_gr
+0599001 RM-596 euro1_blu_uk_ireland
+0599001 RM-596 euro1_blu_uk_ireland
+0599002 RM-596 russian_blu
+0599003 RM-596 cis_blu_belarus
+0599005 RM-596 scandinavia_blu
+0599006 RM-596 euro1_or_uk_ireland
+0599007 RM-596 russian_or
+0599008 RM-596 cis_or_belarus
+0599009 RM-596 scandinavia_or
+0599750 RM-596 euro1_dg_italy
+0599751 RM-596 euro1_dg_malta
+0599758 RM-596 euro1_dg_alps
+0599761 RM-596 euro2_dg
+0599762 RM-596 euro2_dg_germany
+0599764 RM-596 euro2_dg_turkey
+0599766 RM-596 euro3_dg
+0599767 RM-596 russian_dg_ukraine
+0599769 RM-596 russian_dg_moldova
+0599771 RM-596 russian_dg_hungary
+0599771 RM-596 russian_dg_hungary
+0599773 RM-596 cis_dg
+0599774 RM-596 balkans_dg
+0599775 RM-596 balkans_dg_serbia
+0599776 RM-596 baltian_dg
+0599814 RM-596 euro1_wh_italy
+0599815 RM-596 euro1_wh_malta
+0599816 RM-596 euro1_wh_france
+0599816 RM-596 euro1_wh_france
+0599817 RM-596 euro1_wh_alps
+0599819 RM-596 euro2_wh
+0599820 RM-596 euro2_wh_germany
+0599821 RM-596 euro2_wh_turkey
+0599823 RM-596 euro3_ds
+0599824 RM-596 russian_wh_ukraine
+0599826 RM-596 russian_wh_moldova
+0599827 RM-596 russian_wh_hungary
+0599829 RM-596 russian_wh_bulgaria_romania
+0599830 RM-596 cis_wh
+0599831 RM-596 balkans_wh
+0599832 RM-596 balkans_wh_serbia
+0599833 RM-596 baltian_wh
+0599835 RM-596 hispania_wh
+0599836 RM-596 euro1_gr_italy
+0599838 RM-596 euro1_gr_malta
+0599838 RM-596 euro1_gr_malta
+0599839 RM-596 euro1_gr_france
+0599840 RM-596 euro1_gr_alps
+0599841 RM-596 euro2_gr
+0599842 RM-596 euro2_gr_germany
+0599843 RM-596 euro2_gr_turkey
+0599844 RM-596 euro3_gr
+0599845 RM-596 russian_gr_ukraine
+0599845 RM-596 russian_gr_ukraine
+0599846 RM-596 russian_gr_moldova
+0599847 RM-596 russian_gr_hungary
+0599847 RM-596 russian_gr_hungary
+0599849 RM-596 cis_gr
+0599850 RM-596 balkans_gr
+0599851 RM-596 balkans_gr_serbia
+0599855 RM-596 hispania_gr
+0599857 RM-596 euro1_blu_italy
+0599890 RM-596 euro1_blu_malta
+0599891 RM-596 euro1_blu_france
+0599892 RM-596 euro1_blu_alps
+0599893 RM-596 euro2_blu
+0599895 RM-596 euro2_blu_turkey
+0599895 RM-596 euro2_blu_turkey
+0599896 RM-596 euro3_blu
+0599897 RM-596 russian_blu_ukraine
+0599898 RM-596 russian_blu_moldova
+0599899 RM-596 russian_blu_hungary
+0599900 RM-596 russian_blu_bulgaria_romania
+0599901 RM-596 cis_blu
+0599902 RM-596 balkans_blu
+0599903 RM-596 balkans_blu_serbia
+0599904 RM-596 baltian_blu
+0599906 RM-596 hispania_blu
+0599907 RM-596 euro1_or_italy
+0599908 RM-596 euro1_or_malta
+0599910 RM-596 euro1_or_france
+0599911 RM-596 euro1_or_alps
+0599912 RM-596 euro2_or
+0599913 RM-596 euro2_or_germany
+0599915 RM-596 euro3_or
+0599917 RM-596 russian_or_ukraine
+0599918 RM-596 russian_or_moldova
+0599919 RM-596 russian_or_hungary
+0599920 RM-596 russian_or_bulgaria_romania
+0599921 RM-596 cis_or
+0599925 RM-596 balkans_or
+0599927 RM-596 balkans_or_serbia
+0599930 RM-596 baltian_or
+059D355 RM-596 cis_kazakhstan_dg
+059D357 RM-596 cis_kazakhstan_gr
+059D357 RM-596 cis_kazakhstan_gr
+059D358 RM-596 cis_kazakhstan_blu
+059D359 RM-596 cis_kazakhstan_or
+059G153 RM-596 balkans_pink
+059G154 RM-596 balkans_pink_serbia
+059G155 RM-596 baltian_pink
+059G158 RM-596 cis_pink
+059G159 RM-596 cis_pink_belarus
+059G160 RM-596 cis_kazakhstan_pink
+059G161 RM-596 euro1_pink_alps
+059G162 RM-596 euro1_pink_france
+059G163 RM-596 euro1_pink_italy
+059G164 RM-596 euro1_pink_malta
+059G165 RM-596 euro1_pink_uk_ireland
+059G166 RM-596 euro2_pink
+059G167 RM-596 euro2_pink_germany
+059G168 RM-596 euro2_pink_turkey
+059G169 RM-596 euro3_pink
+059G170 RM-596 hispania_pink
+059G197 RM-596 russian_pink
+059G198 RM-596 russian_pink_bulgaria_romania
+059G1B0 RM-596 russian_pink_hungary
+059G1B1 RM-596 russian_pink_moldova
+059G1B3 RM-596 russian_pink_ukraine
+059G1B5 RM-596 scandinavia_pink
+0599240 RM-596 lta_orange_argentina
+0599227 RM-596 lta_green
+0599224 RM-596 lta_white_argentina
+0599225 RM-596 brazil_white
+0599223 RM-596 lta_white
+0599220 RM-596 lta_dark_grey_argentina
+0599221 RM-596 brazil_dark_grey
+0599241 RM-596 brazil_orange
+059B3X4 RM-596 lta_green_chile
+0599228 RM-596 lta_green_argentina
+0599239 RM-596 lta_orange
+059B3X6 RM-596 lta_blue_chile
+059B3X7 RM-596 lta_orange_chile
+059B3W9 RM-596 lta_dark_grey_chile
+0599219 RM-596 lta_dark_grey
+059B3X3 RM-596 lta_white_chile
+0599231 RM-596 lta_blue
+0599232 RM-596 lta_blue_argentina
+0599226 RM-596 nam_green
+0599236 RM-596 nam_orange
+0599222 RM-596 nam_white
+0599218 RM-596 nam_dark_grey
+059B3W9 RM-596 lta_dark_grey_chile
+059B3X3 RM-596 lta_white_chile
+059B3X4 RM-596 lta_green_chile
+059B3X6 RM-596 lta_blue_chile
+059B3X7 RM-596 lta_orange_chile
+059F6K0 RM-596 lta_dark_grey_costa_rica
+059F6K1 RM-596 lta_white_costa_rica
+059F6K2 RM-596 lta_green_costa_rica
+059F6K3 RM-596 lta_blue_costa_rica
+059F6K4 RM-596 lta_orange_costa_rica
+059G156 RM-596 brazil_pink
+059G175 RM-596 lta_pink
+059G176 RM-596 lta_pink_argentina
+059G177 RM-596 lta_pink_chile
+059G178 RM-596 lta_pink_costa_rica
+0598786 RM-596 taiwan_dark_grey
+0598794 RM-596 hong_kong_dark_grey
+0598797 RM-596 china_prc_dark_grey
+0598798 RM-596 taiwan_silver_white
+0598799 RM-596 hong_kong_silver_white
+0598800 RM-596 china_prc_silver_white
+0598802 RM-596 taiwan_green
+0598803 RM-596 hong_kong_green
+0598804 RM-596 china_prc_green
+0598805 RM-596 taiwan_blue
+0598806 RM-596 hong_kong_blue
+0598807 RM-596 china_prc_blue
+0598808 RM-596 taiwan_orange
+0598809 RM-596 hong_kong_orange
+0598810 RM-596 china_prc_orange
+0599243 RM-596 apac1_dg_singapore
+0599245 RM-596 apac1_dg_malaysia
+0599246 RM-596 apac1_dg_indonesia
+0599247 RM-596 apac1_dg_cambodia
+0599248 RM-596 apac2_dg_philippines
+0599249 RM-596 apac2_dg_australia
+0599250 RM-596 apac2_dg_new_zealand
+0599251 RM-596 apac2_dg_emerging_asia
+0599254 RM-596 apac2_dg_bangladesh
+0599255 RM-596 india_dg
+0599256 RM-596 vietnam_dg
+0599258 RM-596 thailand_dg
+0599261 RM-596 apac1_wh_singapore
+0599264 RM-596 apac1_wh_malaysia
+0599266 RM-596 apac1_wh_indonesia
+0599267 RM-596 apac1_wh_cambodia
+0599268 RM-596 apac2_wh_philippines
+0599271 RM-596 apac2_wh_australia
+0599273 RM-596 apac2_wh_new_zealand
+0599275 RM-596 apac2_wh_emerging_asia
+0599277 RM-596 apac2_wh_bangladesh
+0599278 RM-596 india_wh
+0599280 RM-596 vietnam_wh
+0599281 RM-596 thailand_wh
+0599297 RM-596 apac1_gr_singapore
+0599298 RM-596 apac1_gr_malaysia
+0599299 RM-596 apac1_gr_indonesia
+0599300 RM-596 apac1_gr_cambodia
+0599301 RM-596 apac2_gr_philippines
+0599302 RM-596 apac2_gr_australia
+0599303 RM-596 apac2_gr_new_zealand
+0599304 RM-596 apac2_gr_emerging_asia
+0599305 RM-596 apac2_gr_bangladesh
+0599313 RM-596 india_gr
+0599314 RM-596 vietnam_gr
+0599316 RM-596 thailand_gr
+0599320 RM-596 apac1_blu_singapore
+0599321 RM-596 apac1_blu_malaysia
+0599322 RM-596 apac1_blu_indonesia
+0599324 RM-596 apac1_blu_cambodia
+0599325 RM-596 apac2_blu_philippines
+0599326 RM-596 apac2_blu_australia
+0599327 RM-596 apac2_blu_new_zealand
+0599328 RM-596 apac2_blu_emerging_asia
+0599329 RM-596 apac2_blu_bangladesh
+0599330 RM-596 india_blu
+0599332 RM-596 vietnam_blu
+0599334 RM-596 thailand_blu
+0599335 RM-596 apac1_or_singapore
+0599336 RM-596 apac1_or_malaysia
+0599337 RM-596 apac1_or_indonesia
+0599338 RM-596 apac1_or_cambodia
+0599339 RM-596 apac2_or_philippines
+0599340 RM-596 apac2_or_australia
+0599341 RM-596 apac2_or_new_zealand
+0599342 RM-596 apac2_or_emerging_asia
+0599344 RM-596 apac2_or_bangladesh
+0599346 RM-596 india_or
+0599359 RM-596 vietnam_or
+0599360 RM-596 thailand_or
+059B819 RM-596 apac2_dg_nepal
+059B821 RM-596 apac2_wh_nepal
+059B822 RM-596 apac2_gr_nepal
+059B823 RM-596 apac2_blu_nepal
+059B825 RM-596 apac2_or_nepal
+059B936 RM-596 apac2_dg_sri_lanka
+059B937 RM-596 apac2_wh_sri_lanka
+059B938 RM-596 apac2_gr_sri_lanka
+059B939 RM-596 apac2_blu_sri_lanka
+059B940 RM-596 apac2_or_sri_lanka
+059G141 RM-596 apac1_pink_cambodia
+059G143 RM-596 apac1_pink_indonesia
+059G144 RM-596 apac1_pink_malaysia
+059G145 RM-596 apac1_pink_singapore
+059G147 RM-596 apac2_pink_bangladesh
+059G148 RM-596 apac2_pink_emerging_asia
+059G149 RM-596 apac2_pink_nepal
+059G150 RM-596 apac2_pink_new_zealand
+059G151 RM-596 apac2_pink_philippines
+059G152 RM-596 apac2_pink_sri_lanka
+059G171 RM-596 hong_kong_pink
+059G172 RM-596 india_pink
+059G1B6 RM-596 taiwan_pink
+059G1B8 RM-596 thailand_pink
+059G1B9 RM-596 vietnam_pink
+059K9T7 RM-596 apac2_bronze_australia
+059K9V6 RM-596 apac2_bronze_philippines
+
+Operators:
+
+059B9C7: N8-00 RM-596 VIVO BR silver white v2_COLOR
+059B9Q4: N8-00 RM-596 TIM Brasil BR Dark Grey v2
+059B9X0: N8-00 RM-596 Swisscom CH Dark Grey V2
+059B9X0: N8-00 RM-596 Swisscom CH Dark Grey V2
+059C0G3: N8-00 RM-596 Claro Brasil BR dark grey v2
+059C0G7: N8-00 RM-596 VIVO BR dark grey v2
+059C0G8: N8-00 RM-596 Claro Brasil BR silver white v2_COLOR
+059C0T6: N8-00 RM-596 Vodafone UK GB Contract Graphite v2 MR
+059C1B7: N8-00 RM-596 O2 UK GB v2 Dark Grey
+059C2K8: N8-00 RM-596 Vodafone Spain ES Dark Grey_GV_V2
+059C2S4: N8-00 RM-596 Vodafone D2 Germany DE Dark Grey - V1
+059C304: N8-00 RM-596 SFR France FR Dark Grey V2
+059C3H1: N8-00 RM-596 Orange France FR Dark Grey V2 GV
+059C3P1: N8-00 RM-596 Vodafone IT IT dark grey V2
+059C406: N8-00 RM-596 PTK Centertel (Orange PL) PL Dark Grey V2 GV
+059C476: N8-00 RM-596 Optimus PT Dark Grey V2 GV
+059C4D7: N8-00 RM-596 3HK HK Green v2 GV
+059C4Z7: N8-00 RM-596 3 UK GB Dark Grey v2 GV
+059C598: N8-00 RM-596 Orange Switzerland CH Silver White SIG-GV V2
+059C5B6: N8-00 RM-596 3 IT IT dark grey unlock V2
+059C5C2: N8-00 RM-596 TIM IT IT dark grey V3
+059C5Q4: N8-00 RM-596 Country Variant United Kingdom GB V2 GREEN MR_COLOR
+059C5Q5: N8-00 RM-596 Country Variant United Kingdom GB V2 ORANGE MR_COLOR
+059C5Q6: N8-00 RM-596 Country Variant United Kingdom GB V2 BLUE MR_COLOR
+059C5Q7: N8-00 RM-596 Country Variant United Kingdom GB V2 SILVER/WHITE MR_COLOR
+059C5Q8: N8-00 RM-596 Country Variant United Kingdom GB V2 Dark Grey
+059C640: N8-00 RM-596 Country Variant Netherlands NL v2 Dark Grey
+059C6M0: N8-00 RM-596 3 AT AT Dark Grey V2 GV
+059C6P7: N8-00 RM-596 3 AU AU Dark Grey V2
+059C6P9: N8-00 RM-596 StarHub Singapore SG Dark Grey V1 - MR
+059C6X6: N8-00 RM-596 O2 Germany DE Silver_White_Postpaid_V2
+059C7B6: N8-00 RM-596 SingTel Singapore SG Dark Grey V1 - MR
+059C7J1: N8-00 RM-596 Country Variant Finland FI SILVER_WHITE_MSG_V1
+059C7R0: N8-00 RM-596 Vodafone New Zealand NZ White Silver V2
+059C819: N8-00 RM-596 Country Variant Denmark DK Dark Grey v.2
+059C850: N8-00 RM-596 3 SE SE Dark Grey v2 GV
+059C852: N8-00 RM-596 Country Variant Sweden SE Dark Grey v3
+059C856: N8-00 RM-596 Country Variant Norway NO Dark Grey v3
+059C895: N8-00 RM-596 3 DK DK Dark Grey v2 GV
+059C8T6: N8-00 RM-596 Country Variant North America US Dark Grey - MR
+059C9F6: N8-00 RM-596 Orange UK GB V2 MR Dark Grey
+059C9X1: N8-00 RM-596 Country Variant Netherlands NL v2 Silver white_COLOR
+059C9X4: N8-00 RM-596 Country Variant Netherlands NL v2 Blue_COLOR
+059C9X7: N8-00 RM-596 Country Variant Netherlands NL v2 orange_COLOR
+059C9X8: N8-00 RM-596 TeliaSonera SE SE Dark Grey v3
+059C9Z4: N8-00 RM-596 Country Variant Belgium BE v2 Silver white_COLOR
+059C9Z8: N8-00 RM-596 Telenor SE SE Silver White v.2
+059C9Z8: N8-00 RM-596 Telenor SE SE Silver White v2
+059D003: N8-00 RM-596 Country Variant Belgium BE v2 Dark Grey
+059D010: N8-00 RM-596 Country Variant Taiwan TW Green V2
+059D011: N8-00 RM-596 Country Variant Taiwan TW Silver White V2_COLOR
+059D012: N8-00 RM-596 Country Variant Taiwan TW Dark Grey V2_COLOR
+059D099: N8-00 RM-596 Bouygues Telecom France FR Dark Grey V2
+059D0V2: N8-00 RM-596 Country Variant North America US Silver White - MR
+059D0W4: N8-00 RM-596 Country Variant Singapore SG Green V1 - MR
+059D0W6: N8-00 RM-596 Country Variant Singapore SG Dark Grey V1 - MR
+059D0W9: N8-00 RM-596 Country Variant Singapore SG Silver White V1 - MR
+059D110: N8-00 RM-596 Country Variant North America US Green - MR
+059D111: N8-00 RM-596 Country Variant North America US Blue - MR
+059D112: N8-00 RM-596 Country Variant North America US Orange - MR
+059D145: N8-00 RM-596 Country Variant Hongkong HK Green v3
+059D159: N8-00 RM-596 Country Variant Hongkong HK Dark Grey v3_COLOR
+059D160: N8-00 RM-596 Country Variant Hongkong HK Silver White v3_COLOR
+059D161: N8-00 RM-596 Country Variant Hongkong HK Orange v3_COLOR
+059D162: N8-00 RM-596 Country Variant Hongkong HK Blue v3_COLOR
+059D190: N8-00 RM-596 3HK HK Silver White v2_COLOR GV
+059D192: N8-00 RM-596 3HK HK Dark Grey v2_COLOR GV
+059D196: N8-00 RM-596 3HK HK Blue v2_COLOR GV
+059D198: N8-00 RM-596 3HK HK Orange v2_COLOR GV
+059D1F9: N8-00 RM-596 Country Variant Malaysia MY Dark Grey V1 - MR
+059D1G2: N8-00 RM-596 Country Variant Malaysia MY Green V1 - MR
+059D1G4: N8-00 RM-596 Country Variant Malaysia MY Silver White V1 - MR
+059D1K6: N8-00 RM-596 Country Variant Switzerland CH Dark Grey V2
+059D1M2: N8-00 RM-596 Virgin UK GB v3 Dark Grey
+059D1M4: N8-00 RM-596 TeliaSonera SE SE Silver White v3_COLOR
+059D1N0: N8-00 RM-596 TeliaSonera SE SE Green v3_COLOR
+059D1V6: N8-00 RM-596 Country Variant Switzerland CH Green V2_COLOR
+059D1W3: N8-00 RM-596 Country Variant Switzerland CH Silver White V2_COLOR
+059D1X1: N8-00 RM-596 TeliaSonera SE SE Blue v3_COLOR
+059D281: N8-00 RM-596 Telenor SE SE Green v2
+059D2N8: N8-00 RM-596 Maxis MY Dark Grey V3
+059D2S7: N8-00 RM-596 Country Variant Finland FI BLUE_MSG_V1
+059D2S8: N8-00 RM-596 Country Variant Finland FI DARK_GREY_MSG_V1
+059D2S9: N8-00 RM-596 Country Variant Finland FI ORANGE_MSG_V1
+059D2V9: N8-00 RM-596 Vodafone GR GR Dark Grey V2
+059D309: N8-00 RM-596 Country Variant Finland FI OMU_GREEN_V1
+059D353: N8-00 RM-596 Vodafone NL NL v2 Dark Grey
+059D354: N8-00 RM-596 Polska Telefonia Cyfrowa Era PL (dark grey) V2
+059D360: N8-00 RM-596 O2 Ireland IE Silver White V2
+059D373: N8-00 RM-596 Country Variant Croatia HR dark grey v1
+059D380: N8-00 RM-596 Mobilkom Austria AT Dark Grey V2
+059D3B1: N8-00 RM-596 Taiwan TWM TW Green V2
+059D3B2: N8-00 RM-596 Taiwan TWM TW Dark Grey V2_COLOR
+059D3B3: N8-00 RM-596 Taiwan TWM TW Silver White V2_COLOR
+059D3G7: N8-00 RM-596 Telenor Mobil NO NO Dark Grey v2
+059D3L4: N8-00 RM-596 Country Variant Denmark DK White Silver v.3_COLOR
+059D3N0: N8-00 RM-596 Vipnet HR dark grey v2
+059D3P9: N8-00 RM-596 Country Variant Netherlands NL v2 green_COLOR
+059D3Q2: N8-00 RM-596 DNA Finland FI Sim-lukittu MSG Dark Grey V2
+059D3Q9: N8-00 RM-596 DNA Finland FI Sim-lukittu OMU Green V2
+059D3V5: N8-00 RM-596 Country Variant Denmark DK Green v.3_COLOR
+059D3V6: N8-00 RM-596 Country Variant Lithuania LT Dark Grey v2
+059D426: N8-00 RM-596 Country Variant Croatia HR silver white v1
+059D427: N8-00 RM-596 Cosmote GR Dark Grey V2
+059D487: N8-00 RM-596 T-Mobile CZ CZ Silver V2 GV
+059D4Q5: N8-00 RM-596 Country Variant Norway NO White Silver v3_COLOR
+059D4R0: N8-00 RM-596 Country Variant Norway NO Green v3_COLOR
+059D4S1: N8-00 RM-596 T-Mobile UK GB Dark Grey v2
+059D4S9: N8-00 RM-596 Country Variant Lithuania LT Silver White v2_COLOR
+059D4T9: N8-00 RM-596 Vodafone UK GB Contract Green v2 MR_COLOR
+059D4X2: N8-00 RM-596 T-Mobile NL NL v2 Dark Grey
+059D4X3: N8-00 RM-596 T-Mobile Germany DE Dark Grey
+059D576: N8-00 RM-596 Country Variant Turkey TR V1 DARK GREY
+059D596: N8-00 RM-596 T-Mobile Austria AT Dark Grey V2 GV
+059D5B5: N8-00 RM-596 O2 Germany DE Green_Postpaid_V2_COLOR
+059D5C3: N8-00 RM-596 O2 Germany DE Dark_Grey_Postpaid_V2_COLOR
+059D5N7: N8-00 RM-596 Country Variant Sweden SE Silver White v3_COLOR
+059D5P4: N8-00 RM-596 Country Variant Sweden SE Green v3_COLOR
+059D5T7: N8-00 RM-596 Country Variant Latvia LV Dark Grey v2
+059D5T9: N8-00 RM-596 Country Variant Latvia LV Silver White v2
+059D5Z6: N8-00 RM-596 Country Variant Estonia EE Dark Grey v1
+059D604: N8-00 RM-596 Telenor Mobil NO NO Silver White v2_COLOR
+059D605: N8-00 RM-596 Country Variant Taiwan TW Blue V2_COLOR
+059D607: N8-00 RM-596 Country Variant Italy IT Dark Grey V1
+059D608: N8-00 RM-596 Country Variant Estonia EE Silver White v1
+059D609: N8-00 RM-596 Telenor Mobil NO NO Green v2_COLOR
+059D611: N8-00 RM-596 Country Variant Taiwan TW Orange V2_COLOR
+059D614: N8-00 RM-596 Telenor SE SE DarkGrey v2
+059D616: N8-00 RM-596 Taiwan TWM TW Orange V2_COLOR
+059D620: N8-00 RM-596 Taiwan TWM TW Blue V2_COLOR
+059D624: N8-00 RM-596 Country Variant Austria AT Dark Grey V1
+059D693: N8-00 RM-596 Country Variant Hungary HU Dark Grey V1
+059D6F4: N8-00 RM-596 BH Telecom BA dark grey v2
+059D700: N8-00 RM-596 Telenor Hungary HU Dark Grey V2
+059D751: N8-00 RM-596 Country Variant Italy IT Silver White V1
+059D752: N8-00 RM-596 Country Variant Singapore SG Orange V1 - MR
+059D753: N8-00 RM-596 Country Variant Singapore SG Blue V1 - MR
+059D754: N8-00 RM-596 Country Variant Italy IT Green V1
+059D756: N8-00 RM-596 Country Variant Italy IT Orange V1
+059D759: N8-00 RM-596 Country Variant Italy IT Blue V1
+059D774: N8-00 RM-596 3 AU AU Silver White V2_COLOR
+059D775: N8-00 RM-596 Maxis MY Orange V3_COLOR
+059D777: N8-00 RM-596 Maxis MY Blue V3_COLOR
+059D7C2: N8-00 RM-596 Maxis MY Green V3_COLOR
+059D7C4: N8-00 RM-596 Maxis MY Silver White V3_COLOR
+059D7G3: N8-00 RM-596 Country Variant Austria AT Green V1
+059D7G4: N8-00 RM-596 Country Variant Austria AT White SIlver V1
+059D7G5: N8-00 RM-596 T-Mobile Hungary HU DARK GREY (ORIGO) V3
+059D7J9: N8-00 RM-596 StarHub Singapore SG Green V1 - MR
+059D7K0: N8-00 RM-596 StarHub Singapore SG Blue V1 - MR
+059D7K1: N8-00 RM-596 StarHub Singapore SG Silver White V1 - MR
+059D7K2: N8-00 RM-596 Country Variant Malaysia MY Orange V1 - MR
+059D7K4: N8-00 RM-596 Country Variant Malaysia MY Blue V1 - MR
+059D7K5: N8-00 RM-596 StarHub Singapore SG Orange V1 - MR
+059D7K6: N8-00 RM-596 SingTel Singapore SG Blue V1 - MR
+059D7K8: N8-00 RM-596 SingTel Singapore SG Orange V1 - MR
+059D7N3: N8-00 RM-596 Telenet BE v3 Dark Grey_COLOR
+059D7N5: N8-00 RM-596 Vodafone NL NL v2 Lime Green_COLOR
+059D7N7: N8-00 RM-596 Telenet BE v3 white silver
+059D7P5: N8-00 RM-596 Proximus BE v2 Dark Grey
+059D7P7: N8-00 RM-596 T-Mobile Croatia HR dark grey v3 GV
+059D7Z2: N8-00 RM-596 SingTel Singapore SG Green V1 - MR
+059D7Z3: N8-00 RM-596 SingTel Singapore SG Silver White V1 - MR
+059D8C7: N8-00 RM-596 Tele2 Croatia HR dark grey v2
+059D8G5: N8-00 RM-596 Country Variant Hungary HU Silver White V1
+059D8G6: N8-00 RM-596 Country Variant Hungary HU Green V1
+059D8J4: N8-00 RM-596 Vodafone Hungary HU Dark grey V1
+059D8L5: N8-00 RM-596 Country Variant Switzerland CH Orange V2_COLOR
+059D8L8: N8-00 RM-596 Country Variant Switzerland CH Blue V2_COLOR
+059D915: N8-00 RM-596 Orange AT AT Dark Grey V2
+059D954: N8-00 RM-596 Country Variant Turkey TR V1 SILVER WHITE
+059D956: N8-00 RM-596 Country Variant Turkey TR V1 GREEN
+059D9C0: N8-00 RM-596 Polkomtel SA PL (dark grey) V1
+059D9H0: N8-00 RM-596 Country Variant Sweden SE Orange v3_COLOR
+059D9H2: N8-00 RM-596 Country Variant Sweden SE Blue v3_COLOR
+059D9H4: N8-00 RM-596 Country Variant Ukraine UA Silver White Widget
+059D9H5: N8-00 RM-596 Country Variant Ukraine UA Dark Grey Widget
+059D9J8: N8-00 RM-596 Country Variant Norway NO Blue v3_COLOR
+059D9L6: N8-00 RM-596 Country Variant Denmark DK Blue v.3_COLOR
+059D9L7: N8-00 RM-596 Country Variant Denmark DK Orange v.3_COLOR
+059D9Q4: N8-00 RM-596 Country Variant Norway NO Orange v3_COLOR
+059D9S5: N8-00 RM-596 Country Variant Turkey TR V1 ORANGE
+059D9S7: N8-00 RM-596 Country Variant Turkey TR V1 BLUE
+059D9Z4: N8-00 RM-596 Swisscom CH Silver White V2
+059D9Z6: N8-00 RM-596 Country Variant Ukraine UA Orange Widget
+059D9Z7: N8-00 RM-596 Country Variant Ukraine UA Green Widget
+059D9Z8: N8-00 RM-596 Vodafone Portugal PT V2
+059F005: N8-00 RM-596 Country Variant Ukraine UA Blue Widget
+059F009: N8-00 RM-596 Country Variant Netherlands NL v2 silver OMU
+059F045: N8-00 RM-596 Play Mobile PL (Dark Grey)
+059F047: N8-00 RM-596 Country Variant Greece GR Dark Grey V1
+059F053: N8-00 RM-596 Country Variant Greece GR Silver White V1
+059F061: N8-00 RM-596 Country Variant Greece GR Green V1
+059F0R6: N8-00 RM-596 Movistar Venezuela VE DARK GRAY V3
+059F153: N8-00 RM-596 BH Telecom BA silver white v2
+059F1K6: N8-00 RM-596 Telenor Mobil NO NO Orange v2_COLOR
+059F1K9: N8-00 RM-596 Telenor Mobil NO NO Blue v2_COLOR
+059F2P2: N8-00 RM-596 TMN (Telecomunicacoes Moveis Nacionais S.A.) PT V2- Dark Grey
+059F2Q2: N8-00 RM-596 T-Mobile SK SK Silver White V2 GV
+059F2Q2: N8-00 RM-596 T-Mobile SK SK Silver White V2 GV
+059F343: N8-00 RM-596 Country Variant Bulgaria BG Dark Grey V1
+059F3B2: N8-00 RM-596 Cosmote GR White Silver V2_COLOR
+059F3D1: N8-00 RM-596 Country Variant Serbia RS Dark Grey V1
+059F3J3: N8-00 RM-596 Movistar Peru PE Dark_Grey_v2
+059F3N8: N8-00 RM-596 3 DK DK White Silver v2_COLOR GV
+059F422: N8-00 RM-596 Country Variant Serbia RS Green V1
+059F432: N8-00 RM-596 Country Variant Bulgaria BG Green V1
+059F437: N8-00 RM-596 Country Variant Bulgaria BG Silver White V1
+059F441: N8-00 RM-596 Country Variant Serbia RS silver White V1
+059F496: N8-00 RM-596 Country Variant Slovenia SI silver white v1
+059F4B3: N8-00 RM-596 Country Variant Slovenia SI dark grey v1
+059F5Q5: N8-00 RM-596 E-Plus DE Dark Grey - V2
+059F825: N8-00 RM-596 MTEL (MobilTel EAD) BG Dark Grey V1
+059F8L7: N8-00 RM-596 Polska Telefonia Cyfrowa Era PL (silver white) V2
+059F929: N8-00 RM-596 Country Variant Hungary HU Orange V1
+059F930: N8-00 RM-596 Country Variant Hungary HU Blue V1
+059G0L5: N8-00 RM-596 Country Variant Argentina AR DarkGrey_DeepSKD_v2
+059G132: N8-00 RM-596 Telecom Personal AR DarkGrey_DeepSKD_v2
+059G3C1: N8-00 RM-596 Country Variant Lithuania LT Orange v2_COLOR
+059G3C2: N8-00 RM-596 Vodafone Ireland IE Vodafone Silver V2_COLOR
+059G3R1: N8-00 RM-596 Country Variant Estonia EE Orange v1
+059G400: N8-00 RM-596 Country Variant Latvia LV Orange v2
+059G6P0: N8-00 RM-596 Country Variant Poland PL (Dark Grey) V1
+059G999: N8-00 RM-596 Mobitel telekomunikacijske storitve dd SI dark grey v1
+059H233: N8-00 RM-596 Country Variant Poland PL (Green) V1_COLOR
+059H234: N8-00 RM-596 Country Variant Poland PL (Orange) V1_COLOR
+059H235: N8-00 RM-596 Country Variant Poland PL (Blue) V1_COLOR
+059H236: N8-00 RM-596 Country Variant Poland PL (Silver White) V1_COLOR
+059H2N9: N8-00 RM-596 Country Variant Hongkong HK Pink v3_COLOR
+059H336: N8-00 RM-596 3HK HK Pink v2_COLOR GV
+059J123: N8-00 RM-596 Country Variant United Kingdom GB V3 PINK_COLOR
+059J295: N8-00 RM-596 Country Variant Finland FI PINK_MSG_V1_COLOR
+059J2Q4: N8-00 RM-596 Country Variant Hungary HU Pink V1_COLOR
+059J629: N8-00 RM-596 Country Variant Italy IT Pink V1_COLOR
+059J709: N8-00 RM-596 Polska Telefonia Cyfrowa Era PL TMO PL (dark grey) V1
+059J925: N8-00 RM-596 Polska Telefonia Cyfrowa Era PL TMO PL (silver white) V1_COLOR
+059J9K6: N8-00 RM-596 Claro_AR_UY_PY_DarkGrey_v2_S3_1
+059K2J8: N8-00 RM-596 Claro_Costa_Rica_CR_DarkGrey_S3_1_V2
+059K3J0: N8-00 RM-596 Movistar Costa Rica CR Dark Grey V1
+059K9H9: N8-00 RM-596_Claro_Argentina_AR_HotPink_DeepSKD_v1
+059L0G7: N8-00 RM-596_Country_Variant_Argentina_AR_Silver_DeepSKD_v1
+059L0H1: N8-00 RM-596 Country_Variant_Argentina_AR_HotPink_DeepSKD_v1
+059L0P4: N8-00 RM-596 Country Variant Italy IT WRC Dark Grey V1
+059L0V8: N8-00 RM-596 Movistar Argentina AR Silver_White_DeepSKD_v1
+059L1G6: N8-00 RM-596 VTR Chile CL Dark_Grey_v1
+059L489: N8-00 RM-596 Country Variant Greece GR Blue S3.1 V2_COLOR
+059L5W6: N8-00 RM-596 Country Variant Hongkong HK Bronze_V4_COLOR
+059L719: N8-00 RM-596 Svyaznoy RU DARK GREY
+059L746: N8-00 RM-596 Country Variant Malaysia_MY_Bronze_S3.1_V2_color
+059L7T6: N8-00 RM-596 Country Variant Ukraine UA Bronze_COLOR
+059L7X2: N8-00 RM-596 Country Variant Finland FI SILVER_Bronze_MSG_S3.1_V2_COLOR
+059L8D5: N8-00 RM-596 Country Variant Germany DE Bronze S3.1 - V3_COLOR
+059M020: N8-00 RM-596 Claro AR Silver White DeepSKD_v1
+059M1V1: N8-00 RM-596 Country Variant Croatia HR Green S3.1 v2_COLOR
+059M5Q1: N8-00 RM-596 Country Variant Croatia HR Bronze S3.1 v2_COLOR
+059M5Z8: N8-00 RM-596 Country Variant Slovenia SI Bronze S3.1 v3_COLOR

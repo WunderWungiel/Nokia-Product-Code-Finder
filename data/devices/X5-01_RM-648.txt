@@ -1,0 +1,19 @@
+0599875: RM-648 Americas_QW BR Graphite Black
+0598819: RM-648 Americas_QW BR Pink
+0596599: RM-648 Americas_QW BR Purple
+0596910: RM-648 Americas_QW BR Yellow
+059B6R5: RM-648 Americas_QW NA Azure
+059B6S6: RM-648 Americas_QW NA Graphite Black
+059B6R8: RM-648 Americas_QW NA Pink
+059B6Q3: RM-648 Americas_QW NA Purple
+059B6R2: RM-648 Americas_QW NA Yellow
+059C566: RM-648 Australia Azure
+059C574: RM-648 Australia Graphite Black
+059C570: RM-648 Australia Pink
+059C554: RM-648 Australia Purple
+059C560: RM-648 Australia Yellow
+059C569: RM-648 New Zealand Azure
+059C578: RM-648 New Zealand Grahite Black
+059C572: RM-648 New Zealand Pink
+059C557: RM-648 New Zealand Purple
+059C564: RM-648 New Zealand Yellow

@@ -1,0 +1,307 @@
+059L6Z8: Nokia 800 RM-801 Orange_France_VAR184416_Matt_Black_V9
+059L701: Nokia 800 RM-801 Vodafone D2 Germany DE VAR185140 Matt Black -v1_0
+059L702: Nokia 800 RM-801 Vodafone Spain ES VAR184662 Black V1_0
+059L703: Nokia 800 RM-801 Vodafone NL NL VAR185576 black v1
+059L704: Nokia 800 RM-801 Vodafone UK GB VAR184670 Contract Black V1
+059L705: Nokia 800 RM-801 Vodafone IT IT VAR185182 black
+059L732: Nokia 800 RM-801 SFR_FRANCE_VAR186264_Black_2_V8
+059L733: Nokia 800 RM-801 BOUYGUES_FRANCE_VAR186265_Black_V9
+059L7C2: Nokia 800 RM-801 CV_UK_VAR184726_Black_v1_3
+059L7C6: Nokia 800 RM-801 Orange_UK _VAR184415_Matt_Black_V9
+059L7C7: Nokia 800 RM-801 Orange_Spain_VAR184417_Matt_Black_V9
+059L7D3: Nokia 800 RM-801 E-Plus_DE_VAR187499_11414_008__Black_v1
+059L7F7: Nokia 800 RM-801 CV_DE_VAR186332_11414_005_Black_V1
+059L7F9: Nokia 800 RM-801 3 IT_VAR187443_v4
+059L7H0: Nokia 800 RM-801 T-Mobile_UK_VAR184418_Matt_Black_V7
+059L820: Nokia 800 RM-801 Country Variant Italy IT MATT BLACK V1
+059L8M3: Nokia 800 RM-801 H3G_UK_VAR187539_Black_v4_2
+059L975: Nokia 800 RM-801 Country Variant_India_VAR188644_Black_v1
+059L9P0: Nokia 800 RM-801 CV_SPAIN_BLACK_VAR188160_V3
+059L9Q7: Nokia 800 RM-801 CountryVariant_Netherlands_VAR187920_black_V4
+059L9R1: Nokia 800 RM-801 Country Variant Netherlands NL Magenta v1_COLOR
+059L9S2: Nokia 800 RM-801 Country Variant Netherlands NL Cyan v1_COLOR
+059L9S2: Nokia 800 RM-801 Country Variant Netherlands NL Cyan v1_COLOR
+059M040: Nokia 800 RM-801 Country Variant_Singapore_VAR189979_Black_V6
+059M043: Nokia 800 RM-801 Country Variant_Singapore_VAR190002_Magenta_V6
+059M045: Nokia 800 RM-801 Singtel_Singapore_VAR190036_Magenta_V6
+059M046: Nokia 800 RM-801 SingTel Singapore SG Matt Black V1
+059M099: Nokia 800 RM-801 Singtel_Singapore_VAR190194_Cyan_V6
+059M0B9: Nokia 800 RM-801 CountryVariant_Singapore_VAR190010_Cyan_V6
+059M0C7: Nokia 800 RM-801 TMO_DE_VAR186287_11412_Black_v10
+059M0D5: Nokia 800 RM-801 StarHub Singapore SG Matt Black V1
+059M0D6: Nokia 800 RM-801 Starhub_Singapore_VAR190230_Magenta_V4
+059M0D7: Nokia 800 RM-801 Starhub_Singapore_VAR190236_Cyan_V4
+059M0D8: Nokia 800 RM-801 M1_Singapore_VAR190242_Black_V4
+059M0D9: Nokia 800 RM-801 M1_Singapore_VAR190248_Magenta_V4
+059M0F0: Nokia 800 RM-801 M1_Singapore_VAR190254_Cyan_V4
+059M0T5: Nokia 800 RM-801 Country Variant Netherlands NL v1 Black RETAIL
+059M113: Nokia 800 RM-801 HK CV_MATT_Magenta_v1_COLOR
+059M114: Nokia 800 RM-801 3HK HK 3HK_MATT_Cyan_v1_COLOR
+059M115: Nokia 800 RM-801 3HK HK 3HK_MATT_Magenta_v1_COLOR
+059M116: Nokia 800 RM-801 HK CV_VAR190909_11451_003_MATT_BLACK_v1
+059M117: Nokia 800 RM-801 HK Country Variant HK HKCV_MATT_CYAN_v1_COLOR
+059M118: Nokia 800 RM-801 3HK HK MATT_Black_v1
+059M144: Nokia 800 RM-801 Country Variant_India_VAR188681_Cyan_v1
+059M145: Nokia 800 RM-801 Country Variant_India_VAR188687_Magenta_v1
+059M187: Nokia 800 RM-801 T-Mobile DE RETAIL MODE - Matt Black -v1
+059M2J5: Nokia 800 RM-801 Country Variant_DE_VAR190643_Retail_Mode_11414_Black_V1
+059M2L9: Nokia 800 RM-801 RETAIL MODE_FRANCE_VAR190605
+059M2P4: Nokia 800 RM-801 WIND_IT_VAR187651_V4
+059M2W8: Nokia 800 RM-801 Country Variant Italy IT RETAIL MODE M-Black
+059M3C1: Nokia 800 RM-801 TIM_IT_VAR187639_V5
+059M3K3: Nokia 800 RM-801 Country Variant Spain ES Black RETAIL MODE
+059M3V9: Nokia 800 RM-801 Vodafone IT IT Vodafone v1 Retail Mode Black
+059M405: Nokia 800 RM-801 Country Variant France FR Matt Black CV V1
+059M408: Nokia 800 RM-801 CV_Cyan_VAR192345_V1
+059M422: Nokia 800 RM-801 CV_Magenta_VAR192344_V1
+059M425: Nokia 800 RM-801 3 IT IT RETAIL MODE_Black v1
+059M503: Nokia 800 RM-801 Vodafone UK GB VAR192047 Contract Cyan V1
+059M507: Nokia 800 RM-801 o2 Germany DE Black_Postpaid_V1
+059M539: Nokia 800 RM-801 Country Variant United Kingdom GB V1 MATT CYAN
+059M580: Nokia 800 RM-801 Country Variant Spain ES Matt cyan V1_COLOR
+059M581: Nokia 800 RM-801 Country Variant Spain ES Matt Magenta V1_COLOR
+059M5F5: Nokia 800 RM-801 CV Switzerland CH RETAIL MODE Matt Black
+059M5J4: Nokia 800 RM-801 CV Switzerland CH RETAIL MODE Matt Cyan_COLOR
+059M5J7: Nokia 800 RM-801 CV Switzerland CH RETAIL MODE Matt Fuchsia
+059M5L7: Nokia 800 RM-801 Country Variant India IN RETAIL MODE India BL
+059M5L9: Nokia 800 RM-801 Country Variant_IT_VAR188108_Cyan_v2
+059M5M1: Nokia 800 RM-801 Country Variant_IT_VAR188109_Magenta_v2
+059M5M2: Nokia 800 RM-801 CV_DE_VAR186338_11414_005_MattCyan_V1
+059M5M3: Nokia 800 RM-801 CV_DE_VAR186344_11414_005_Fuchsia_V1
+059M660: Nokia 800 RM-801 CountryVariant_Singapore_VAR194478_Black_V1_RETAIL_MODE
+059M666: Nokia 800 RM-801 WIND_IT_VAR195012_Cyan_v1
+059M6J2: Nokia 800 RM-801 CV Russia BLACK v1 VAR187837
+059M6N0: Nokia 800 RM-801 Country Variant Russia RU MATT MAGENTA V4
+059M6N2: Nokia 800 RM-801 Country Variant Russia RU MATT CYAN V4_COLOR
+059M719: Nokia 800 RM-801 T-Mobile Germany DE Matt Cyan - v1_COLOR
+059M745: Nokia 800 RM-801 Orange UK GB Matt Cyan V4 GV_COLOR
+059M748: Nokia 800 RM-801 Vodafone GR GR Black V2
+059M749: Nokia 800 RM-801 Vodafone Ireland IE Black v3
+059M7B3: Nokia 800 RM-801 T-Mobile NL NL v3 black
+059M7B5: Nokia 800 RM-801 T-Mobile_UK_VAR195828_Matt_Cyan_V7
+059M7B6: Nokia 800 RM-801 T-Mobile Austria AT Black V4
+059M7B9: Nokia 800 RM-801 Cosmote GR Black V3
+059M7V6: Nokia 800 RM-801 Taiwan CHT TW MATT_BLACK_v3
+059M7V7: Nokia 800 RM-801 Taiwan CHT TW MATT_MAGENTA_v3_COLOR
+059M7V9: Nokia 800 RM-801 Taiwan CHT TW MATT_CYAN_v3_COLOR
+059M820: Nokia 800 RM-801 TIM IT IT Cyan_V3_COLOR
+059M821: Nokia 800 RM-801 PTC T-Mobile PL PL (Black) v2
+059M837: Nokia 800 RM-801 Country Variant Belgium BE v3 black
+059M874: Nokia 800 RM-801 T-Mobile CZ CZ Black V4
+059M8X0: Nokia 800 RM-801 CV Russia BLACK RETAIL MODE v1 VAR196152
+059M9G5: Nokia 800 RM-801 HK SmarTone VF SMT MATT_Cyan_v4_COLOR
+059M9G7: Nokia 800 RM-801 HK SmarTone VF HK SMT MATT_BLACK_v4
+059M9G8: Nokia 800 RM-801 HK SmarTone VF HK SMT MATT_Magenta_v4_COLOR
+059M9N0: Nokia 800 RM-801 Mobilkom Austria AT Black V3
+059N064: Nokia 800 RM-801 Vodafone CZ CZ Black V3
+059N0P6: Nokia 800 RM-801 Vodafone Portugal PT V3 - Black
+059N0S2: Nokia 800 RM-801 o2 Germany DE Cyan_Postpaid_V4_COLOR
+059N0W6: Nokia 800 RM-801 Country Variant Sweden SE Black v3
+059N110: Nokia 800 RM-801 Country Variant Norway NO Black v3
+059N112: Nokia 800 RM-801 Country Variant Denmark DK Black_V4
+059N116: Nokia 800 RM-801 Country Variant Austria AT Black V3
+059N117: Nokia 800 RM-801 Country Variant Greece GR Black V3
+059N170: Nokia 800 RM-801 Country Variant Austria AT Cyan V3_COLOR
+059N175: Nokia 800 RM-801 Vodafone Spain ES Cyan V4_COLOR
+059N187: Nokia 800 RM-801 CV Greece GR Magenta V3_COLOR
+059N192: Nokia 800 RM-801 CV Greece GR Cyan V3_COLOR
+059N1B2: Nokia 800 RM-801 Country Variant Austria AT Magenta V3_COLOR
+059N1Q6: Nokia 800 RM-801 Country Variant Belgium BE v3 Cyan_COLOR
+059N1Q7: Nokia 800 RM-801 Country Variant Belgium BE v2 Magenta_COLOR
+059N1R8: Nokia 800 RM-801 Country Variant Poland PL (Black)V2 (VAR219405)
+059N205: Nokia 800 RM-801 O2 UK GB v3 Black PR1.2
+059N215: Nokia 800 RM-801 3 SE SE Black v2
+059N230: Nokia 800 RM-801 Vodacom ZA Black V3
+059N236: Nokia 800 RM-801 Vodacom ZA Cyan V3_COLOR
+059N248: Nokia 800 RM-801 Country Variant South Africa ZA Magenta V3
+059N250: Nokia 800 RM-801 Country Variant South Africa ZA Black V3
+059N252: Nokia 800 RM-801 Country Variant South Africa ZA Cyan V3_COLOR
+059N263: Nokia 800 RM-801 Country Variant Switzerland CH Matt Black V3
+059N264: Nokia 800 RM-801 Country Variant Switzerland CH Matt Cyan V3
+059N266: Nokia 800 RM-801 Country Variant Switzerland CH Matt Magenta V3
+059N277: Nokia 800 RM-801_Nokia_800_Swisscom_VAR216470_Black_v3
+059N285: Nokia 800 RM-801 Orange Spain ES Matt Magenta V4 GV_COLOR
+059N291: Nokia 800 RM-801 Country Variant Indonesia ID Matt Black V3
+059N293: Nokia 800 RM-801 Country Variant Indonesia ID Matt Fuchsia V3
+059N294: Nokia 800 RM-801 Country Variant Indonesia ID Matt Cyan V3
+059N2C3: Nokia 800 RM-801 Country Variant Denmark DK Cyan_V4_COLOR
+059N2C4: Nokia 800 RM-801 Country Variant Denmark DK Magenta_V4_COLOR
+059N2D0: Nokia 800 RM-801 Vodacom ZA Magenta V3_COLOR
+059N2N2: Nokia 800 RM-801 T-Mobile Hungary HU Black V3
+059N2P6: Nokia 800 RM-801_Country_Variant_Poland_VAR219411_Magenta_v2_0
+059N2P7: Nokia 800 RM-801_Country_Variant_Poland_VAR219417_Cyan_v2_0
+059N2Q3: Nokia 800 RM-801 Country Variant Czech Republic CZ Black cv V3
+059N2Z8: Nokia 800 RM-801 Orange Switzerland CH Matt Cyan V4 GV_COLOR
+059N301: Nokia 800 RM-801 Country Variant Sweden SE Cyan v3_COLOR
+059N303: Nokia 800 RM-801 Country Variant Sweden SE Magenta v3_COLOR
+059N326: Nokia 800 RM-801 T-Mobile Hungary HU Cyan V3_COLOR
+059N328: Nokia 800 RM-801 Country Variant Malaysia MY Matt Black v3
+059N338: Nokia 800 RM-801 Orange Switzerland CH Matt Magenta V4 GV_COLOR
+059N341: Nokia 800 RM-801 Country Variant Finland FI MATT BLACK_V3
+059N365: Nokia 800 RM-801 T-Mobile CZ CZ Cyan V4_COLOR
+059N396: Nokia 800 RM-801 Country Variant Czech republic cz Fuchsia cv v3
+059N397: Nokia 800 RM-801 Country Variant Czech Republic CZ Cyan cv V3
+059N3B1: Nokia 800 RM-801 3 SE SE Cyan v2_COLOR
+059N3B2: Nokia 800 RM-801 Country Variant Norway NO Cyan v3_COLOR
+059N3B3: Nokia 800 RM-801 3 SE SE Magenta v2_COLOR
+059N3B4: Nokia 800 RM-801 Country Variant Norway NO Magenta v3_COLOR
+059N3C1: Nokia 800 RM-801 T-Mobile Hungary HU Fuchsia V3_COLOR
+059N3C4: Nokia 800 RM-801 Swisscom CH Matt Cyan V3_COLOR(VAR216547)
+059N3C5: Nokia 800 RM-801 Telenor Mobil NO NO Black v3
+059N3D7: Nokia 800 RM-801 Cosmote GR Cyan V3_COLOR
+059N3D9: Nokia 800 RM-801 Cosmote GR Magenta V3_COLOR
+059N3F3: Nokia 800 RM-801 Telenor Mobil NO NO Cyan v3_COLOR
+059N3F6: Nokia 800 RM-801 Telenor Mobil NO NO Magenta v3_COLOR
+059N3H2: Nokia 800 RM-801 Country Variant Hungary HU Black V3
+059N3K3: Nokia 800 RM-801 Country Variant Finland FI MATT MAGENTA_V3
+059N3K4: Nokia 800 RM-801 Country variant Finalnd FI MATT CYAN_V3_COLOR
+059N3K5: Nokia 800 RM-801 CV Malaysia MY Matt Fuchsia v3_COLOR
+059N3K6: Nokia 800 RM-801 Country Variant Malaysia MY Matt Cyan v3_COLOR
+059N3Z6: Nokia 800 RM-801 Country Variant United Kingdom GB V5 MAGENTA
+059N485: Nokia 800 RM-801 Telenor Hungary HU Black V3
+059N4J0: Nokia 800 RM-801 TMN PT V3 Black
+059N4M3: Nokia 800 RM-801 Country Variant Portugal PT V3 - Black
+059N4Z5: Nokia 800 RM-801 Country Variant Hungary HU Cyan V3_COLOR
+059N4Z8: Nokia 800 RM-801 Country Variant Hungary HU Magenta V3_COLOR
+059N502: Nokia 800 RM-801 T-Mobile NL NL v3 Cyan_COLOR
+059N520: Nokia 800 RM-801 Play Mobile PL (Black) V2 (VAR221718)
+059N5K7: Nokia 800 RM-801 Vodafone Portugal PT V3 - White
+059N5K8: Nokia 800 RM-801 Vodafone Portugal PT V3 - Magenta
+059N5L0: Nokia 800 RM-801 Vodafone Portugal PT V3 - Cyan
+059N5L1: Nokia 800 RM-801 Play Mobile PL (Cyan) V2 (VAR221737)
+059N5L2: Nokia 800 RM-801 Vodafone GR GR Cyan V2_COLOR
+059N5L3: Nokia 800 RM-801 Vodafone GR GR Magenta V2_COLOR
+059N5M8: Nokia 800 RM-801_Nokia_800_Swisscom_VAR216553_White_v3
+059N5N0: Nokia 800 RM-801 Country Variant Switzerland CH WhiteV3_COLOR
+059N5S7: Nokia 800 RM-801 Country Variant Kazakhstan KZ MATT BLACK V2
+059N5V6: Nokia 800 RM-801 PTC T-Mobile PL PL (Magenta) v2_COLOR
+059N5W4: Nokia 800 RM-801 Country Variant Kazakhstan KZ MATT CYAN V2_COL
+059N5W7: Nokia 800 RM-801 Country Variant Russia RU GLOSS WHITE V4_COLOR
+059N5W8: Nokia 800 RM-801 Country Variant Kazakhstan KZ MATT MAGENTA V2_
+059N5X2: Nokia 800 RM-801 TMN PT V3 Magenta
+059N5X9: Nokia 800 RM-801 Orange Switzerland CH Gloss White V4 GV_COLOR
+059N606: Nokia 800 RM-801_Telenor_DK_VAR218859_Black_2
+059N689: Nokia 800 RM-801 Optimus PT Matt Magenta V3 GV_COLOR
+059N690: Nokia 800 RM-801 Country Variant Portugal PT V3 - Magenta_COLOR
+059N6B7: Nokia 800 RM-801_PTK_Centertel_Orange_PL_Matt Magenta_V3_GV_COLOR
+059N6B8: Nokia 800 RM-801_PTK_Centertel_Orange_PL_Matt_Cyan_V3_GV_COLOR
+059N6C0: Nokia 800 RM-801 Country Variant Singapore SG Gloss White V4_CO
+059N6C1: Nokia 800 RM-801 SingTel Singapore SG Gloss White V4_COLOR
+059N6C2: Nokia 800 RM-801 MobileOne Singapore SG Gloss White V4_COLOR
+059N6C3: Nokia 800 RM-801 StarHub Singapore SG Gloss White V4_COLOR
+059N6D7: Nokia 800 RM-801 o2 Germany DE White_Postpaid_V4_COLOR
+059N6F1: Nokia 800 RM-801 Country Variant Sweden SE White v3_COLOR
+059N6F6: Nokia 800 RM-801 Vodafone New Zealand NZ Matt Black V2 RETAIL MO
+059N6G2: Nokia 800 RM-801 HK Country Variant HKCV_Gloss_White_v4_COLOR
+059N6H6: Nokia 800 RM-801 CV UKRAINE Matt Black VAR220987 V2
+059N6K3: Nokia 800 RM-801 Country variant France FR White_cV_v5
+059N6K4: Nokia 800 RM-801 Country Variant Poland PL (White)V2 (VAR219423)
+059N6L2: Nokia 800 RM-801 Country Variant Belgium BE v3 white_COLOR
+059N6L4: Nokia 800 RM-801 Country Variant Netherlands NL White v4_COLOR
+059N6L5: Nokia 800 RM-801 Vodafone IT IT White V4_COLOR
+059N6N0: Nokia 800 RM-801 CV UKRAINE Matt Cyan VAR221063 V2
+059N6P5: Nokia 800 RM-801 Optus Australia AU Black V2
+059N6P8: Nokia 800 RM-801 Virgin Australia AU Black V2
+059N6Q0: Nokia 800 RM-801 Country Variant Australia AU Matt Black V2
+059N6Q1: Nokia 800 RM-801 Country Variant Australia AU Matt Cyan V2_COLO
+059N6Q2: Nokia 800 RM-801 Country Variant Australia AU Matt Magenta V2_C
+059N6Q4: Nokia 800 RM-801 Country Variant Australia AU Gloss White V2_CO
+059N6R3: Nokia 800 RM-801 CV UKRAINE Matt Magenta VAR221053 V2
+059N6W7: Nokia 800 RM-801_CV_IE_VAR215949_Black_V2
+059N6W8: Nokia 800 RM-801 Country Variant Philippines PH Black v2
+059N6W9: Nokia 800 RM-801 Country Variant Portugal PT V3 - White_COLOR
+059N6X0: Nokia 800 RM-801 Country Variant italy IT MATT WHITE V2 COLOR
+059N6X4: Nokia 800 RM-801 HK SmarTone VF SMTGloss_White_v4_COLOR
+059N6X6: Nokia 800 RM-801 3HK HK Gloss_White_v4_COLOR
+059N6X7: Nokia 800 RM-801 Country Variant Finland FI GLOSS WHITE_V3
+059N6Z6: Nokia 800 RM-801 Country Variant Hungary HU White V3_COLOR
+059N705: Nokia 800 RM-801 O2 Ireland IE Black V2
+059N708: Nokia 800 RM-801 Vodafone New Zealand NZ Matt Black V2
+059N713: Nokia 800 RM-801 Country Variant Spain ES Gloss White V4_Color
+059N714: Nokia 800 RM-801 Country Variant Czech Republic CZ White CV V3
+059N715: Nokia 800 RM-801_PTK_Centertel_Orange_PL_Gloss_White_V3_GV
+059N717: Nokia 800 RM-801 Orange Spain ES Gloss White V4 GV_COLOR
+059N725: Nokia 800 RM-801 TIM IT IT White_V2_COLOR
+059N756: Nokia 800 RM-801 Country Variant Germany DE White - v4_COLOR
+059N7B2: Nokia 800 RM-801 3 SE SE White v2
+059N7B9: Nokia 800 RM-801 Vodafone NL NL White v4 color VAR215443
+059N7C0: Nokia 800 RM-801 Optus Australia AU Cyan V2_COLOR
+059N7D5: Nokia 800 RM-801 Country Variant Austria AT White V3_COLOR
+059N7F1: Nokia 800 RM-801 Country Variant Vietnam VN Matt Black v2
+059N7H3: Nokia 800 RM-801 TMN PT V3 White
+059N7J7: Nokia 800 RM-801 Country Variant Vietnam VN Matt White v2_COLOR
+059N7J8: Nokia 800 RM-801 Country Variant VN Matt Fuchsia v2_COLOR
+059N7J9: Nokia 800 RM-801 Country Variant Vietnam VN Matt Cyan v2_COLOR
+059N7K1: Nokia 800 RM-801 Optimus PT Gloss White V3 GV_COLOR
+059N7K7: Nokia 800 RM-801 Country Variant United Kingdom GB V5 WHITE (PR1
+059N7L1: Nokia 800 RM-801_Telenor_DK_VAR218880_Magenta_2
+059N7L4: Nokia 800 RM-801_Telenor_DK_VAR218870_Cyan_2
+059N7L6: Nokia 800 RM-801 Telenor DK DK Nokia 800 RM-801 Glos White_v2
+059N7M6: Nokia 800 RM-801 Country Variant Thailand TH Matt Black v1
+059N7N0: Nokia 800 RM-801 Country Variant Thailand TH Gloss Wihite v1_CO
+059N7T0: Nokia 800 RM-801 CV Malaysia MY Gloss White v3_COLOR
+059N822: Nokia 800 RM-801 CV Greece GR White V3_COLOR
+059N823: Nokia 800 RM-801 Cosmote GR White V3_COLOR
+059N871: Nokia 800 RM-801 Country Variant Portugal PT V3 - Cyan_COLOR
+059N8B5: Nokia 800 RM-801_METEOR_IRELAND_VAR215893_BLACK_V2
+059N8B7: Nokia 800 RM-801 Meteor Mobile IE White V2_COLOR
+059N8H6: Nokia 800 RM-801 Carphone Warehouse UK GB CPW BLACK V1
+059N8H9: Nokia 800 RM-801 Bouygues Telecom France FR NOKIA 800 White V4_
+059N8S8: Nokia 800 RM-801 Country Variant Denmark DK White_V4_COLOR
+059N982: Nokia 800 RM-801 Country Variant Ukraine UA Gloss white v.2
+059N9H4: Nokia 800 RM-801 CV Estonia EE MATT BLACK_V1
+059P0F6: Nokia 800 RM-801 Country Variant Indonesia ID Gloss White V3_CO
+059P0F7: Nokia 800 RM-801 Vodacom ZA White V2_COLOR
+059P0F8: Nokia 800 RM-801 Country Variant South Africa ZA White V2_COLOR
+059P0H4: Nokia 800 RM-801_800_CV_CEE_AREA_Black_V2
+059P0R6: Nokia 800 RM-801 Country Variant Thailand TH Matt Magenta v1_CO
+059P0S7: Nokia 800 RM-801 Country Variant Taiwan TW GROSS_WHITE_v3_COLOR
+059P0V3: Nokia 800 RM-801 Country Variant Thailand TH Matt Cyan v1_COLOR
+059P1H5: Nokia 800 RM-801 Taiwan CHT TW GLOSS_WHITE_v3_COLOR
+059P1L0: Nokia 800 RM-801 Telenor Mobil NO NO White v3_COLOR
+059P1L8: Nokia 800 RM-801 Country Variant Norway NO White v3_COLOR
+059P1Z4: Nokia 800 RM-801 Country Variant Romania RO Black V2
+059P249: Nokia 800 RM-801 Vodafone New Zealand NZ Gloss White V2_COLOR
+059P252: Nokia 800 RM-801 Country Variant NZ NZ Matt Magenta V1_COLOR
+059P261: Nokia 800 RM-801 Country Variant NZ NZ Matt Cyan V1_COLOR
+059P262: Nokia 800 RM-801 Country Variant NZ NZ Matt Black V1
+059P282: Nokia 800 RM-801 Orange AT AT Gloss White V3 GV_COLOR
+059P284: Nokia 800 RM-801 Country Variant Philippines PH Cyan v2_COLOR
+059P285: Nokia 800 RM-801 PTC T-Mobile PL PL (White) v2_COLOR
+059P2C0: Nokia 800 RM-801 Country Variant Philippines PH Magenta v2_COLO
+059P2F0: Nokia 800 RM-801 Country Variant Romania RO Cyan V2_COLOR
+059P2F1: Nokia 800 RM-801 Country Variant Romania RO Magenta V2_COLOR
+059P2G4: Nokia 800 RM-801 Country Variant Romania RO White V2_COLOR
+059P2H7: Nokia 800 RM-801 Country Variant Philippines PH White v2_COLOR
+059P2M4: Nokia 800 RM-801 Globe Telecom PH GLOSS WHITE v2_COLOR
+059P2Q0: Nokia 800 RM-801_800_CV_CEE_AREA_CYAN_V2
+059P2Q1: Nokia 800 RM-801_800_CV_CEE_AREA_Magenta_V2
+059P2Q3: Nokia 800 RM-801_800_CV_CEE_AREA_White_V2
+059P2Q8: Nokia 800 RM-801 Bouygues Telecom France FR Black B&You V2
+059P2R9: Nokia 800 RM-801 Vodafone Romania RO Black V1(VAR217139 )
+059P2S4: Nokia 800 RM-801_Orange_RO_Matt_Black_V1(VAR217040)
+059P2S9: Nokia 800 RM-801 Globe Telecom - Philippines PH BLACK v2
+059P2T0: Nokia 800 RM-801 Globe Telecom PH MATT CYAN v2_COLOR
+059P355: Nokia 800 RM-801 Country Variant India IN New India White Nokia
+059P376: NOkia 800 RM-801 Country variant Kazakhstan KZ Gloss WHITE V2
+059P3B2: Nokia 800 RM-801 Vodafone Hungary HU VAR217780 Black V1
+059P3C2: Nokia 800 RM-801 Vodafone D2 Germany DE M White-v4
+059P3C6: Nokia 800 RM-801 MTN ZA Black V1
+059P3C7: Nokia 800 RM-801 MTN ZA Cyan V1_COLOR
+059P3C8: Nokia 800 RM-801 MTN ZA Magenta V1_COLOR
+059P3D0: Nokia 800 RM-801 MTN ZA White V1_COLOR
+059P3D1: Nokia 800 RM-801 CV Estonia EE GLOSS WHITE_V1_COLOR
+059P3D2: Nokia 800 RM-801 CV Estonia EE MATT MAGENTA_V1_COLOR
+059P3D3: Nokia 800 RM-801 CV Estonia EE MATT CYAN_V1_COLOR
+059P3X2: Nokia 800 RM-801 Orange France FR Orange_Caribbean_Black_V1
+059P436: Nokia 800 RM-801 CV United Arab Emirates AE Black B2B va
+059P438: Nokia 800 RM-801 Orange France FR Orange_Caribbean_White_V1
+059P466: Nokia 800 RM-801 T-Mobile Austria AT White V4_COLOR
+059P473: Nokia 800 RM-801 T-Mobile Austria AT Cyan V4_COLOR
+059P475: Nokia 800 RM-801 MTS Russia RU MATT MAGENTA V3_COLOR
+059P476: Nokia 800 RM-801 MTS Russia RU MATT CYAN V3_COLOR
+059P4L8: Nokia 800 RM-801_Orange_RO_Matt_Cyan_V1(VAR221132)
+059P5H3: Nokia 800 RM-801 O2 UK GB v3 Cyan PR1.2_COLOR
+059P5J8: Nokia 800 RM-801 Vodafone Hungary HU White V1
+059P781: Nokia 800 RM-801 CV United Arab Emirates AE Lumia 800 White B2B
+059Q026: Nokia 800 RM-801 Telenor Hungary HU Cyan V3_COLOR

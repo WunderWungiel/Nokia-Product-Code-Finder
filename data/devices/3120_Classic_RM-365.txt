@@ -1,0 +1,376 @@
+0556055: Euro_A, Latin, Graphite
+0559114: Euro_B, Latin, Graphite
+0559115: Euro_C, Latin, Graphite
+0559116: Euro_C, Latin, Graphite
+0559117: Euro_C, Latin, Graphite
+0559118: Euro_C, Latin, Graphite
+0559119: Euro_C, Latin, Graphite
+0559120: Euro_D, Latin, Graphite
+0559121: Euro_D, Cyrillic/Mac, Graphite
+0559122: Euro_D, Latin, Graphite
+0559123: Euro_D, Latin, Graphite
+0559124: Euro_E, Latin, Graphite
+0559125: Euro_F, Hebrew, Graphite
+0559126: Euro_H, Greek, Graphite
+0559127: Euro_I, Cyrillic, Graphite
+0559128: Euro_I, Cyrillic, Graphite
+0559129: Euro_I, Cyrillic, Graphite
+0559130: Euro_I, Latin, Graphite
+0559131: Euro_I, Cyrillic, Graphite
+0559134: Apac_S, Stroke, Graphite
+0559135: Apac_S, Stroke, Graphite
+0559136: Apac_T, Latin, Graphite
+0559137: Apac_T, Latin, Graphite
+0559138: Apac_T, Latin, Graphite
+0559139: Apac_U, Thai, Graphite
+0559140: Apac_V, Stroke, Graphite
+0559141: Apac_W, Latin, Graphite
+0559143: Apac_X, Stroke, Graphite
+0560163: Euro_A, Latin, Mocha
+0560165: Euro_B, Latin, Mocha
+0560166: Euro_C, Latin, Mocha
+0560168: Euro_C, Latin, Mocha
+0560169: Euro_C, Latin, Mocha
+0560170: Euro_C, Latin, Mocha
+0560171: Euro_C, Latin, Mocha
+0560172: Euro_D, Latin, Mocha
+0560173: Euro_D, Cyrillic/Mac, Mocha
+0560174: Euro_D, Latin, Mocha
+0560188: Euro_D, Latin, Mocha
+0560189: Euro_E, Latin, Mocha
+0560190: Euro_F, Hebrew, Mocha
+0560191: Euro_H, Greek, Mocha
+0560192: Euro_I, Cyrillic, Mocha
+0560193: Euro_I, Cyrillic, Mocha
+0560194: Euro_I, Cyrillic, Mocha
+0560195: Euro_I, Latin, Mocha
+0560196: Euro_I, Cyrillic, Mocha
+0560378: Euro_A, Latin, Plum
+0560379: Euro_B, Latin, Plum
+0560381: Euro_C, Latin, Plum
+0560382: Euro_C, Latin, Plum
+0560383: Euro_C, Latin, Plum
+0560384: Euro_C, Latin, Plum
+0560385: Euro_C, Latin, Plum
+0560387: Euro_D, Latin, Plum
+0560389: Euro_D, Cyrillic/Mac, Plum
+0560390: Euro_D, Latin, Plum
+0560391: Euro_D, Latin, Plum
+0560392: Euro_E, Latin, Plum
+0560393: Euro_F, Hebrew, Plum
+0560394: Euro_H, Greek, Plum
+0560395: Euro_I, Cyrillic, Plum
+0560396: Euro_I, Cyrillic, Plum
+0560397: Euro_I, Cyrillic, Plum
+0560398: Euro_I, Latin, Plum
+0560399: Euro_I, Cyrillic, Plum
+0560400: Euro_A, Latin, Deep_Red
+0560403: Euro_B, Latin, Deep_Red
+0560404: Euro_C, Latin, Deep_Red
+0560405: Euro_C, Latin, Deep_Red
+0560407: Euro_C, Latin, Deep_Red
+0560408: Euro_C, Latin, Deep_Red
+0560409: Euro_C, Latin, Deep_Red
+0560411: Euro_D, Latin, Deep_Red
+0560412: Euro_D, Cyrillic/Mac, Deep_Red
+0560415: Euro_D, Latin, Deep_Red
+0560416: Euro_D, Latin, Deep_Red
+0560418: Euro_E, Latin, Deep_Red
+0560419: Euro_F, Hebrew, Deep_Red
+0560420: Euro_H, Greek, Deep_Red
+0560421: Euro_I, Cyrillic, Deep_Red
+0560422: Euro_I, Cyrillic, Deep_Red
+0560423: Euro_I, Cyrillic, Deep_Red
+0560424: Euro_I, Latin, Deep_Red
+0560427: Euro_I, Cyrillic, Deep_Red
+0560429: Euro_A, Latin, Indigo_Blue
+0560432: Euro_B, Latin, Indigo_Blue
+0560433: Euro_C, Latin, Indigo_Blue
+0560435: Euro_C, Latin, Indigo_Blue
+0560437: Euro_C, Latin, Indigo_Blue
+0560444: Euro_C, Latin, Indigo_Blue
+0560445: Euro_C, Latin, Indigo_Blue
+0560446: Euro_D, Latin, Indigo_Blue
+0560447: Euro_D, Cyrillic/Mac, Indigo_Blue
+0560448: Euro_D, Latin, Indigo_Blue
+0560449: Euro_D, Latin, Indigo_Blue
+0560450: Euro_E, Latin, Indigo_Blue
+0560451: Euro_F, Hebrew, Indigo_Blue
+0560452: Euro_H, Greek, Indigo_Blue
+0560453: Euro_I, Cyrillic, Indigo_Blue
+0560454: Euro_I, Cyrillic, Indigo_Blue
+0560456: Euro_I, Cyrillic, Indigo_Blue
+0560457: Euro_I, Latin, Indigo_Blue
+0560458: Euro_I, Cyrillic, Indigo_Blue
+0560459: Euro_A, Latin, Chestnut_Brown
+0560460: Euro_B, Latin, Chestnut_Brown
+0560461: Euro_C, Latin, Chestnut_Brown
+0560462: Euro_C, Latin, Chestnut_Brown
+0560463: Euro_C, Latin, Chestnut_Brown
+0560464: Euro_C, Latin, Chestnut_Brown
+0560465: Euro_C, Latin, Chestnut_Brown
+0560466: Euro_D, Latin, Chestnut_Brown
+0560467: Euro_D, Cyrillic/Mac, Chestnut_Brown
+0560468: Euro_D, Latin, Chestnut_Brown
+0560469: Euro_D, Latin, Chestnut_Brown
+0560470: Euro_E, Latin, Chestnut_Brown
+0560471: Euro_F, Hebrew, Chestnut_Brown
+0560472: Euro_H, Greek, Chestnut_Brown
+0560473: Euro_I, Cyrillic, Chestnut_Brown
+0560474: Euro_I, Cyrillic, Chestnut_Brown
+0560475: Euro_I, Cyrillic, Chestnut_Brown
+0560476: Euro_I, Latin, Chestnut_Brown
+0560477: Euro_I, Cyrillic, Chestnut_Brown
+0560784: Apac_T, Latin, Mocha
+0560788: Apac_S, Stroke, Mocha
+0560790: Apac_S, Stroke, Mocha
+0560792: Apac_T, Latin, Mocha
+0560793: Apac_T, Latin, Mocha
+0560794: Apac_U, Thai, Mocha
+0560795: Apac_V, Stroke, Mocha
+0560796: Apac_W, Latin, Mocha
+0560798: Apac_X, Stroke, Mocha
+0560799: Apac_T, Latin, Plum
+0560802: Apac_S, Stroke, Plum
+0560803: Apac_S, Stroke, Plum
+0560804: Apac_T, Latin, Plum
+0560805: Apac_T, Latin, Plum
+0560806: Apac_U, Thai, Plum
+0560807: Apac_V, Stroke, Plum
+0560808: Apac_W, Latin, Plum
+0560810: Apac_X, Stroke, Plum
+0561451: Apac_T, Latin, Deep_Red
+0561456: Apac_S, Stroke, Deep_Red
+0561458: Apac_S, Stroke, Deep_Red
+0561460: Apac_T, Latin, Deep_Red
+0561462: Apac_T, Latin, Deep_Red
+0561464: Apac_U, Thai, Deep_Red
+0561466: Apac_V, Stroke, Deep_Red
+0561468: Apac_W, Latin, Deep_Red
+0561472: Apac_X, Stroke, Deep_Red
+0561486: Apac_T, Latin, Indigo_Blue
+0561490: Apac_S, Stroke, Indigo_Blue
+0561492: Apac_S, Stroke, Indigo_Blue
+0561496: Apac_T, Latin, Indigo_Blue
+0561531: Apac_T, Latin, Indigo_Blue
+0561533: Apac_U, Thai, Indigo_Blue
+0561535: Apac_V, Stroke, Indigo_Blue
+0561537: Apac_W, Latin, Indigo_Blue
+0561541: Apac_X, Stroke, Indigo_Blue
+0561620: Apac_T, Latin, Chestnut_Brown
+0561627: Apac_S, Stroke, Chestnut_Brown
+0561628: Apac_S, Stroke, Chestnut_Brown
+0561629: Apac_T, Latin, Chestnut_Brown
+0561631: Apac_T, Latin, Chestnut_Brown
+0561632: Apac_U, Thai, Chestnut_Brown
+0561633: Apac_V, Stroke, Chestnut_Brown
+0561634: Apac_W, Latin, Chestnut_Brown
+0561637: Apac_X, Stroke, Chestnut_Brown
+0562116: Apac_W, Latin, Indigo_Blue
+0562117: Apac_W, Latin, Chestnut_Brown
+0562119: Apac_W, Latin, Graphite
+0562120: Apac_W, Latin, Mocha
+0562121: Apac_W, Latin, Plum
+0562122: Apac_W, Latin, Deep_Red
+0564516: Mea_M1, Arabic, Graphite
+0564517: Mea_M1, Arabic, Graphite
+0564518: Mea_M2, Arabic, Graphite
+0564520: Mea_M3, Latin, Graphite
+0564521: Mea_M4, Urdu, Graphite
+0564522: Mea_M5, Farsi, Graphite
+0564524: Mea_M6, Latin, Graphite
+0564525: Mea_M7, Latin, Graphite
+0564526: Mea_M8, Latin, Graphite
+0564527: Mea_M9, Latin, Graphite
+0564529: Mea_M10, Latin, Graphite
+0564530: Mea_M11, Latin, Graphite
+0564533: Mea_M12, Latin, Graphite
+0564534: Mea_M13, Latin, Graphite
+0564535: Mea_M13, Latin, Graphite
+0564536: Mea_M14, Arabic, Graphite
+0564537: Mea_M15, Latin, Graphite
+0564827: Euro_I, Cyrillic, Graphite
+0564829: Euro_I, Cyrillic, Mocha
+0564830: Euro_I, Cyrillic, Plum
+0564832: Euro_I, Cyrillic, Deep_Red
+0564833: Euro_I, Cyrillic, Indigo_Blue
+0564835: Euro_I, Cyrillic, Chestnut_Brown
+0565623: Mea_M1, Arabic, Mocha
+0565625: Mea_M1, Arabic, Mocha
+0565626: Mea_M2, Arabic, Mocha
+0565627: Mea_M3, Latin, Mocha
+0565628: Mea_M4, Urdu, Mocha
+0565629: Mea_M5, Farsi, Mocha
+0565630: Mea_M6, Latin, Mocha
+0565631: Mea_M7, Latin, Mocha
+0565632: Mea_M8, Latin, Mocha
+0565633: Mea_M9, Latin, Mocha
+0565634: Mea_M10, Latin, Mocha
+0565635: Mea_M11, Latin, Mocha
+0565636: Mea_M12, Latin, Mocha
+0565637: Mea_M13, Latin, Mocha
+0565638: Mea_M13, Latin, Mocha
+0565639: Mea_M14, Arabic, Mocha
+0565640: Mea_M15, Latin, Mocha
+0565641: Mea_M1, Arabic, Plum
+0565642: Mea_M1, Arabic, Plum
+0565643: Mea_M2, Arabic, Plum
+0565644: Mea_M3, Latin, Plum
+0565645: Mea_M4, Urdu, Plum
+0565646: Mea_M5, Farsi, Plum
+0565650: Mea_M6, Latin, Plum
+0565651: Mea_M7, Latin, Plum
+0565652: Mea_M8, Latin, Plum
+0565653: Mea_M9, Latin, Plum
+0565654: Mea_M10, Latin, Plum
+0565655: Mea_M11, Latin, Plum
+0565656: Mea_M12, Latin, Plum
+0565657: Mea_M13, Latin, Plum
+0565658: Mea_M13, Latin, Plum
+0565659: Mea_M14, Arabic, Plum
+0565660: Mea_M15, Latin, Plum
+0565661: Mea_M1, Arabic, Deep_Red
+0565662: Mea_M1, Arabic, Deep_Red
+0565663: Mea_M2, Arabic, Deep_Red
+0565664: Mea_M3, Latin, Deep_Red
+0565665: Mea_M4, Urdu, Deep_Red
+0565666: Mea_M5, Farsi, Deep_Red
+0565667: Mea_M6, Latin, Deep_Red
+0565668: Mea_M7, Latin, Deep_Red
+0565669: Mea_M8, Latin, Deep_Red
+0565670: Mea_M9, Latin, Deep_Red
+0565671: Mea_M10, Latin, Deep_Red
+0565672: Mea_M11, Latin, Deep_Red
+0565673: Mea_M12, Latin, Deep_Red
+0565675: Mea_M13, Latin, Deep_Red
+0565676: Mea_M13, Latin, Deep_Red
+0565677: Mea_M14, Arabic, Deep_Red
+0565678: Mea_M15, Latin, Deep_Red
+0565681: Mea_M1, Arabic, Indigo_Blue
+0565682: Mea_M1, Arabic, Indigo_Blue
+0565683: Mea_M2, Arabic, Indigo_Blue
+0565684: Mea_M3, Latin, Indigo_Blue
+0565685: Mea_M4, Urdu, Indigo_Blue
+0565686: Mea_M5, Farsi, Indigo_Blue
+0565687: Mea_M6, Latin, Indigo_Blue
+0565688: Mea_M7, Latin, Indigo_Blue
+0565690: Mea_M8, Latin, Indigo_Blue
+0565691: Mea_M9, Latin, Indigo_Blue
+0565692: Mea_M10, Latin, Indigo_Blue
+0565693: Mea_M11, Latin, Indigo_Blue
+0565694: Mea_M12, Latin, Indigo_Blue
+0565695: Mea_M13, Latin, Indigo_Blue
+0565696: Mea_M13, Latin, Indigo_Blue
+0565697: Mea_M14, Arabic, Indigo_Blue
+0565698: Mea_M15, Latin, Indigo_Blue
+0565699: Mea_M1, Arabic, Chestnut_Brown
+0565775: Mea_M1, Arabic, Chestnut_Brown
+0565776: Mea_M2, Arabic, Chestnut_Brown
+0565777: Mea_M3, Latin, Chestnut_Brown
+0565778: Mea_M4, Urdu, Chestnut_Brown
+0565779: Mea_M5, Farsi, Chestnut_Brown
+0565780: Mea_M6, Latin, Chestnut_Brown
+0565781: Mea_M7, Latin, Chestnut_Brown
+0565782: Mea_M8, Latin, Chestnut_Brown
+0565783: Mea_M9, Latin, Chestnut_Brown
+0565784: Mea_M10, Latin, Chestnut_Brown
+0565785: Mea_M11, Latin, Chestnut_Brown
+0565786: Mea_M12, Latin, Chestnut_Brown
+0565787: Mea_M13, Latin, Chestnut_Brown
+0565788: Mea_M13, Latin, Chestnut_Brown
+0565789: Mea_M14, Arabic, Chestnut_Brown
+0565790: Mea_M15, Latin, Chestnut_Brown
+0567304: rm364_EURO_C_Graphite_Swap
+0567305: rm364_EURO_C_Turkey_Graphite_Swap
+0567306: rm364_EURO_I_Russia_Graphite_Swap
+0567307: rm364_EURO_I_UKraine_Graphite_Swap
+0567308: rm364_MEA_M13_South_Africa_Graphite_Swap
+0567309: rm364_EURO_C_Graphite_Light_Swap_Generic
+0567310: rm364_EURO_C_Philippines_Graphite_Light_Swap
+0569546: RM-365 GRAPHITE LATIN APAC-T OPV_OPTUS
+0569549: RM-365 CTR MOCHA LATIN APAC-T OPV_OPTUS
+0569591: RM-365 3120c APAC-T VODAFONE AU MOCHA
+0569593: RM-365 3120c APAC-T VODAFONE AU GRAPH
+0569726: RM-365 3120c EURO-A CTV FI PLUM
+0569730: RM-365 3120c EURO-A CTV FI MOCHA
+0569736: RM-365 3120c EURO-A CTV FI GRAPH
+0569852: RM-365 3120c APAC-T 3 AU GRAPH
+0569853: RM-365 3120c APAC-T 3 AU MOCHA
+0569968: RM-365 3120c EURO-C SFR FR GRAPH
+0569998: RM-365 3120c EURO-C VODAFONE ES2 GRAPH
+0570009: RM-365 3120c APAC-T VODAFONE NZ GRAPH
+0570011: RM-365 3120c APAC-T VODAFONE NZ MOCHA
+0570603: RM-365 3120c EURO-C CTV DE PLUM
+0570604: RM-365 3120c EURO-C CTV DE MOCHA
+0570605: RM-365 3120c EURO-C CTV DE GRAPH
+0571034: RM-365 3120c EURO-C CTV CH GRAPH
+0572194: RM-365 3120c EURO-A CTV FI RED
+0572424: RM-365 3120c MEA-13 MTN ZA GRAPH
+0572529: RM-365 GRAPHITE LAT APAC-T OPV_OPTUS SIM
+0572565: RM-365 MOCHA LATIN APAC-T OPV_OPTUS SIM
+0572947: RM-365 3120c EURO-C CTV CH PLUM
+0574379: RM-365 3120 EURO-A DNA FI GRAPH
+0574814: RM-365 3120c EURO-A SONERA FI GRAPH
+0575074: RM-365 3120c APAC-T VODAFONE NZ RED
+0575306: RM-365 3120c EURO-A DNA FI RED
+0575307: RM-365 3120c EURO-A DNA FI MOCHA
+0577240: RM-365 3120c EURO-C OPTIMUS PT GRAPH
+0577595: RM-365 3120c MEA-13 VODACOM ZA GRAPH
+0579465: Euro_A, FI+SE+DK++, Latin, Chrome
+0579467: Euro_B, RO+PL, Latin, Chrome
+0579468: Euro_C, IT+DE+NL++, Latin, Chrome
+0579469: Euro_C, GB+IE, Latin, Chrome
+0579470: Euro_C, France, Latin, Chrome
+0579471: Euro_C, Turkey, Latin, Chrome
+0579472: Euro_C, AT+CH, Latin, Chrome
+0579473: Euro_D, CZ+SK+SI, Latin, Chrome
+0579580: Euro_D, Macedonia, Cyrillic/Mac, Chrome
+0579582: Euro_D, HU+HR, Latin, Chrome
+0579583: Euro_D, YU+BA+RS, Latin, Chrome
+0579587: Euro_E, EE+LV+LT, Latin, Chrome
+0579588: Euro_F, Israel, Hebrew, Chrome
+0579589: Euro_H, GR+CY, Greek, Chrome
+0579591: Euro_I, Russia, Cyrillic/Rus, Chrome
+0579592: Euro_I, Belarus, Cyrillic/Rus, Chrome
+0579594: Euro_I, Ukraine, Cyrillic/Rus, Chrome
+0579595: Euro_I, Bulgaria, Cyrillic/Rus, Chrome
+0579596: Euro_I, CIS, Latin, Chrome
+0579597: Euro_I, Moldova, Cyrillic/Rus, Chrome
+0579598: Mea_M1, Egypt, Arabic, Chrome
+0579599: Mea_M1, SD+LY+YE++, Arabic, Chrome
+0579600: Mea_M2, BH+QA+OM++, Arabic, Chrome
+0579601: Mea_M3, MA+DZ+TN++, Latin, Chrome
+0579602: Mea_M4, Pakistan, Urdu, Chrome
+0579603: Mea_M5, IR+AF, Farsi, Chrome
+0579604: Mea_M6, Nigeria, Latin, Chrome
+0579605: Mea_M7, GH+TG+BJ++, Latin, Chrome
+0579606: Mea_M8, AO+MZ+ST++, Latin, Chrome
+0579607: Mea_M9, SN+MR+BF++, Latin, Chrome
+0579609: Mea_M10, LR+GM+SL, Latin, Chrome
+0579625: Mea_M11, KE+UG+TZ, Latin, Chrome
+0579631: Mea_M12, MW+ZM+ZW++, Latin, Chrome
+0579632: Mea_M13, South Africa, Latin, Chrome
+0579633: Mea_M13, LS+SZ, Latin, Chrome
+0579634: Mea_M14, UAE, Arabic, Chrome
+0579635: Mea_M15, Ethiopia, Latin, Chrome
+0579648: Apac_S, Singapore, Stroke, Chrome
+0579649: Apac_S, Malaysia, Stroke, Chrome
+0579650: Apac_T, Australia, Latin, Chrome
+0579651: Apac_T, New Zealand, Latin, Chrome
+0579652: Apac_T, Philippines, Latin, Chrome
+0579653: Apac_U, Thailand, Thai, Chrome
+0579654: Apac_V, Vietnam, Stroke, Chrome
+0579655: Apac_W, IN+BRI, Latin, Chrome
+0579656: Apac_W, LK+BD, Latin, Chrome
+0579658: Apac_X, Indonesia, Stroke, Chrome
+0580226: Apac_W, India, Latin, Chrome
+0580301: RM-365 3120c EURO-A ELISA FI GRAPH
+0580303: RM-365 3120c EURO-A ELISA FI RED
+0581460: RM-365 CHROME LATIN APAC-T OPV_OPTUS SIM
+0581461: RM-365 CTR CHROME LATIN APAC-T OPV_OPTUS
+0581532: RM-365 3120c EURO-C MELITA MT GRAPH
+0582569: RM-365 3120c EURO-A DNA FI2 GRAPH
+0582571: RM-365 3120c EURO-A DNA FI2 RED
+0582572: RM-365 3120c EURO-A DNA FI2 MOCHA
+0582869: RM-365 3120c EURO-E BITE LT CHROME
+0583802: RM-365 3120c EURO-A CTV FI CHROME

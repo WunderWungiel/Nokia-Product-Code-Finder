@@ -1,0 +1,143 @@
+0542306 RM-210 EURO-A, Latin, Soft_Black
+0546709 RM-210 EURO-B, Latin, Soft_Black
+0547080 RM-210 EURO-C, Latin, Soft_Black
+0547081 RM-210 EURO-C UK, Latin, Soft_Black
+0547083 RM-210 EURO-C SA, Latin, Soft_Black
+0547084 RM-210 EURO-C France, Latin, Soft_Black
+0547085 RM-210 EURO-C Turkey, Latin, Soft_Black
+0547086 RM-210 EURO-C Als on, Latin, Soft_Black
+0547087 RM-210 EURO-D, Latin, Soft_Black
+0547090 RM-210 EURO-E, Latin, Soft_Black
+0547092 RM-210 EURO-F Israel, Hebrew, Soft_Black
+0547093 RM-210 EURO-H Greece, Greek, Soft_Black
+0547094 RM-210 EURO-I Russia, Cyrillic, Soft_Black
+0547095 RM-210 EURO-I Ukraine, Cyrrilic, Soft_Black
+0547096 RM-210 EURO-I Bulgaria, Cyrrilic, Soft_Black
+0547098 RM-210 EURO-I Belarus, Cyrrilic, Soft_Black
+0547193 RM-210 EURO-A_Latin_Lavender
+0547194 RM-210 EURO-B_Latin_Lavender
+0547195 RM-210 EURO-C UK_Latin_Lavender
+0547198 RM-210 EURO-C_Latin_Lavneder
+0547199 RM-210 EURO-C SA
+0547200 RM-210 EURO-C France_Latin_Lavender
+0547201 RM-210 EURO-C Turkey_Latin_Lavender
+0547202 RM-210 EURO-C Als on_Latin_Lavender
+0547210 RM-210 EURO-D_Latin_Lavender
+0547211 RM-210 EURO-E_Latin_Lavender
+0547212 RM-210 EURO-F Israel_Hebrew_Lavender
+0547213 RM-210 EURO-H Greece_Greek_Lavneder
+0547219 RM-210 EURO-I Russia_Cyrillic_Lavender
+0547221 RM-210 EURO-I Ukraine_Cyrrilic_Lavender
+0547222 RM-210 EURO-I Bulgaria_Cyrrilic_Lavender
+0547223 RM-210 EURO-I Belarus_Cyrrilic_Lavender
+0547741 RM-210 EURO-A_Latin_Orange
+0547743 RM-210 EURO-B_Latin_Orange
+0547745 RM-210 EURO-C UK_Latin_Orange
+0547746 RM-210 EURO-C_Latin_Orange
+0547748 RM-210 EURO-C France_Latin_Orange
+0547749 RM-210 EURO-C Turkey_Latin_Orange
+0547750 RM-210 EURO-C Als on_Latin_Orange
+0547751 RM-210 EURO-D_Latin_Orange
+0547752 RM-210 EURO-E_Latin_Orange
+0547753 RM-210 EURO-F Israel_Hebrew_Orange
+0547754 RM-210 EURO-H Greece_Greek_Orange
+0547755 RM-210 EURO-I Russia_Cyrillic_Orange
+0547756 RM-210 EURO-I Ukraine_Cyrrilic_Orange
+0547758 RM-210 EURO-I Bulgaria_Cyrrilic_Orange
+0547759 RM-210 EURO-I Belarus_Cyrrilic_Orange
+0547802 RM-210 EURO-A_Latin_Electric_Blue
+0547803 RM-210 EURO-B_Latin_Electric_Blue
+0547804 RM-210 EURO-C UK_Latin_Electric_Blue
+0547805 RM-210 EURO-C_Latin_Electric_Blue
+0547807 RM-210 EURO-C France_Latin_Electric_Blue
+0547808 RM-210 EURO-C Turkey_Latin_Electric_Blue
+0547809 RM-210 EURO-C Als on_Latin_Electric_Blue
+0547813 RM-210 EURO-D_Latin_Electric_Blue
+0547814 RM-210 EURO-E_Latin_Electric_Blue
+0547815 RM-210 EURO-F Israel_Hebrew_Electric_Blue
+0547816 RM-210 EURO-H Greece_Greek_Electric_Blue
+0547817 RM-210 EURO-I Russia_Cyrillic_Electric_Blue
+0547818 RM-210 EURO-I Ukraine_Cyrrilic_Electric_Blue
+0547819 RM-210 EURO-I Bulgaria_Cyrrilic_Electric_Blue
+0547820 RM-210 EURO-I Belarus_Cyrrilic_Electric_Blue
+0550278 RM-210 EURO-C_Latin_Soft_Black
+0550294 RM-210 SWAP_EURO-C_Latin_Electric_Blue
+0550306 RM-210 SWAP_EURO-C_Latin_Orange
+0550307 RM-210 SWAP_EURO-C_Latin_Lavender
+0550308 RM-210 EURO-C_France
+0550310 RM-210 EURO-C_France
+0550311 RM-210 EURO-C_France
+0550312 RM-210 EURO-C_France
+0550314 RM-210 EURO-C_Turkey
+0550315 RM-210 EURO-C_Turkey
+0550316 RM-210 EURO-C_Turkey
+0550317 RM-210 EURO-C_Turkey
+0550318 RM-210 SWAP_EURO-I_Russia_Soft_Black
+0550319 RM-210 SWAP_EURO-I_Russia_Electric_Blue
+0550320 RM-210 SWAP_EURO-I_Russia_Orange
+0550321 RM-210 SWAP_EURO-I_Russia_Lavender
+0552441 RM-210 EURO-I Ukraine_Cyrrilic_Soft_Black
+0552446 RM-210 SWAP_EURO-I_Ukraine_Electric_Blue
+0552447 RM-210 SWAP_EURO-I_Ukraine_Orange
+0552448 RM-210 SWAP_EURO-I_Ukraine_Lavender
+0552947 RM-210 EURO D Serbia_Yugoslavia, Latin, Soft_Black
+0552949 RM-210 EURO D Bosnia Herzegovina, Latin, Soft_Black
+0552951 RM-210 EURO D Serbia_Yugoslavia, Latin, Lavender
+0552952 RM-210 EURO D Bosnia Herzegovina, Latin, Lavender
+0552959 RM-210 EURO I CIS, Cyrillic, Soft_Black
+0552960 RM-210 EURO I CIS, Cyrillic, Lavender
+0552963 RM-210 EURO D Serbia_Yugoslavia, Latin, Orange
+0552964 RM-210 EURO D Bosnia Herzegovina, Latin, Orange
+0552965 RM-210 EURO I CIS, Cyrillic, Orange
+0552966 RM-210 EURO D Serbia_Yugoslavia, Latin, Electric_Blue
+0552968 RM-210 EURO D Bosnia Herzegovina, Latin, Electric_Blue
+0552969 RM-210 EURO I CIS, Cyrillic, Electric_Blue
+0547108 RM-210 APAC-P, BoPoMoFo, Soft_Black
+0547112 RM-210 APAC-Q, Stroke, Soft_Black
+0547114 RM-210 APAC-R, Stroke, Soft_Black
+0547115 RM-210 APAC-S, Stroke, Soft_Black
+0547117 RM-210 APAC-T NZ, Latin, Soft_Black
+0547118 RM-210 APAC-T Australia, Latin, Soft_Black
+0547119 RM-210 APAC-T Phillippines, Latin, Soft_Black
+0547120 RM-210 APAC-U, Thai, Soft_Black
+0547121 RM-210 APAC-V, Stroke, Black_Soft
+0547123 RM-210 APAC-W, Latin, Soft_Black
+0547124 RM-210 APAC-X, Stroke, Soft_Black
+0547226 RM-210 APAC-P_BoPoMoFo_Electric_Blue
+0547227 RM-210 APAC-Q_Stroke_Electric_Blue
+0547228 RM-210 APAC-R_Stroke_Electric_Blue
+0547229 RM-210 APAC-S_Stroke_Electric_Blue
+0547314 RM-210 APAC-T NZ_Latin_Electric_Blue
+0547316 RM-210 APAC-T Australia, Latin, Electric_Blue
+0547317 RM-210 APAC-T Phillippines_Latin_Electric_Blue
+0547318 RM-210 APAC-U_Thai_Electric_Blue
+0547319 RM-210 APAC-V_Stroke_Electric_Blue
+0547320 RM-210 APAC-W_Latin_Electric_Blue
+0547321 RM-210 APAC-X_Stroke_Electric_Blue
+0547325 RM-210 APAC-P_BoPoMoFo_Lavender
+0547326 RM-210 APAC-Q_Stroke_Lavender
+0547327 RM-210 APAC-R_Stroke_Lavender
+0547328 RM-210 APAC-S_Stroke_Lavender
+0547330 RM-210 APAC-T NZ_Latin_Lavender
+0547331 RM-210 APAC-T Australia, Latin, Lavender
+0547332 RM-210 APAC-T Phillippines_Latin_Lavender
+0547333 RM-210 APAC-U_Thai_Lavender
+0547334 RM-210 APAC-V_Stroke_Lavender
+0547336 RM-210 APAC-W_Latin_Lavender
+0547337 RM-210 APAC-X_Stroke_Lavender
+0550079 RM-210 Light_SWAP_Engine_Generic
+0550084 RM-210 APAC-T Phillippines, Latin, Soft_Black
+0550086 RM-210 Light_SWAP_Engine_Taiwan
+0547125 RM-210 LTA-L, Latin, Soft_Black
+0547126 RM-210 LTA Brazil, Latin, Soft_Black
+0547322 RM-210 LTA-L_Latin_Electric_Blue
+0547324 RM-210 LTA Brazil_Latin_Electric_Blue
+0550700 RM-210 LTA-L_Latin_Black
+0550701 RM-210 LTA-L_Latin_Blue
+
+Operators:
+
+0554985 RM-210 APAC-P, BoPoMoFo, Soft_Black, CTV_TW
+0554987 RM-210 CTR APAC-P Lavender BOPOMOFO CTV_TW
+0556292 RM-210 APAC-T LATIN LAVENDER OPV_OPTUS
+0556293 RM-210 CTR APAC-T LATIN BLACK OPV_OPTUS

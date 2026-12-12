@@ -1,0 +1,25 @@
+0595541: RM-413 Israel QW RED
+0583797: RM-413 Israel QW Black/Silver
+0561984: RM-413 LTA Black/Silver
+0567191: RM-413 US Black/Silver
+0570139: RM-413 Brazil Black/Silver
+0571682: RM-413 US Red
+0571683: RM-413 US Copper/Yellow
+0573278: RM-413 Light SWAP US/LTA
+0573679: RM-413 Brazil Copper/Yellow
+0573680: RM-413 LTA Copper/Yellow
+0573792: RM-413 Brazil Red
+0573793: RM-413 LTA Red
+0570140: RM-413 Australia 850 TELSTRA Black/Silver + N342
+0570142: RM-413 Hongkong 850 CSL Black/Silver ALS ON
+0576136: RM-413 Newzealand 850 Black/Silver
+0576137: RM-413 Philippines 850 Black/Silver
+0576138: RM-413 Thailand 850 Black/Silver
+0579412: RM-413 Light SWAP SEAP
+0579413: RM-413 Light SWAP PHILIPPINES
+0573796: RM-413 Hongkong 850 CSL Red ALS ON
+0573798: RM-413 Australia 850 TELSTRA Copper/Yellow + N342
+0573799: RM-413 Hongkong 850 CSL Copper/Yellow ALS ON
+0580260: RM-413 Australia 850 TELSTRA Red + N342
+0580261: RM-413 Newzealand 850 Red
+0580262: RM-413 Philippines 850 Red

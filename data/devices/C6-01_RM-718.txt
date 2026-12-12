@@ -1,0 +1,103 @@
+059C013 RM-718 euro1 general black
+059C015 RM-718 euro1 general silver
+059C1C6 RM-718 scandinavia silver
+059C1C7 RM-718 euro2 germany silver
+059C1C9 RM-718 euro1 italy silver
+059C1D1 RM-718 scandinavia black
+059C1D3 RM-718 euro2 germany black
+059C1D4 RM-718 euro1 italy black
+059C257 RM-718 euro1 alps silver
+059C258 RM-718 france silver
+059C259 RM-718 euro2 benelux silver
+059C260 RM-718 turkey silver
+059C261 RM-718 euro3 silver
+059C266 RM-718 euro1 malta silver
+059C267 RM-718 balkans silver
+059C268 RM-718 hungary silver
+059C269 RM-718 romania silver
+059C270 RM-718 russia belarus silver
+059C271 RM-718 ukraina silver
+059C272 RM-718 moldova silver
+059C273 RM-718 baltian silver
+059C274 RM-718 israel silver
+059C275 RM-718 hispania silver
+059C378 RM-718 euro2 benelux black
+059C379 RM-718 france black
+059C380 RM-718 euro1 alps black
+059C381 RM-718 euro1 malta black
+059C382 RM-718 russia belarus black
+059C383 RM-718 turkey black
+059C384 RM-718 euro3 black
+059C385 RM-718 balkans black
+059C386 RM-718 hungary black
+059C387 RM-718 romania black
+059C389 RM-718 ukraina black
+059C390 RM-718 moldova black
+059C391 RM-718 baltian black
+059C392 RM-718 israel black
+059C393 RM-718 hispania black
+059C3W5 RM-718 euro1_malta_gold
+059C3W6 RM-718 euro1_italy_gold
+059C3W7 RM-718 euro1_alps_gold
+059C3W8 RM-718 euro2_benelux_gold
+059C3W9 RM-718 euro2_germany_gold
+059C3X0 RM-718 euro3_gold
+059C3X1 RM-718 france_gold
+059C3X2 RM-718 turkey_gold
+059C3X3 RM-718 scandinavia_gold
+059C3X4 RM-718 balkans_gold
+059C3X5 RM-718 hungary_gold
+059C3X6 RM-718 romanian_gold
+059C3X8 RM-718 russia_belarus_gold
+059C3X9 RM-718 ukraina_gold
+059C3Z0 RM-718 moldova_gold
+059C3Z1 RM-718 baltian_gold
+059C3Z2 RM-718 israel_gold
+059C3Z3 RM-718 hispania_gold
+059C399 RM-718 mea a fr pt silver
+059C3B1 RM-718 mea c iran silver
+059C3B3 RM-718 south africa silver
+059C3B4 RM-718 mea i southern africa silver
+059C3B5 RM-718 mea a arabic black
+059C3B6 RM-718 mea a na black
+059C3B7 RM-718 mea a fr pt black
+059C3B9 RM-718 mea c iran black
+059C3C1 RM-718 mea i southern africa black
+059C3C2 RM-718 syria black
+059C3C4 RM-718 south africa black
+059C3C5 RM-718 mea a arabic silver
+059C3C6 RM-718 mea a na silver
+059C3C7 RM-718 syria silver
+059F6Q4 RM-718 mea_a_arabic_gold
+059F6Q5 RM-718 mea_a_na_gold
+059F6Q7 RM-718 mea_a_fr_pt_gold
+059F6Q9 RM-718 mea_c_iran_gold
+059F6R0 RM-718 mea_i_southern_africa_gold
+059F6R1 RM-718 syria_gold
+059C1C2 RM-718 india black
+059C1C3 RM-718 india silver
+059C3B0 RM-718 pakistan silver
+059C3B8 RM-718 pakistan black
+059F6Q8 RM-718 pakistan_gold
+059F6R4 RM-718 india_gold
+059G3K0 RM-718 kazakhstan_silver
+059G3K1 RM-718 kazakhstan_black
+059G3K2 RM-718 kazakhstan_gold
+
+Operators:
+
+059D8F4: C6-01 RM-718 Country Variant Switzerland CH LIFETIME_MSG Silver V2
+059D992: C6-01 RM-718 O2 Ireland IE Silver V2
+059D9P3: C6-01 RM-718 Country Variant United Kingdom GB V2 Silver
+059F020: C6-01 RM-718 Country Variant Switzerland CH LIFETIME_MSG Black V2_COLOR
+059F4T5: C6-01 RM-718 Country Variant Croatia HR black v1 - MR
+059F4W6: C6-01 RM-718 Country Variant Slovenia SI black v1 - MR
+059F4Z9: C6-01 RM-718 Country Variant United Kingdom GB V2 Black_COLOR
+059F5D9: C6-01 RM-718 Country Variant Slovenia SI silver v1 - MR
+059F770: C6-01 RM-718 Orange Spain ES Silver V2
+059G4Q2: C6-01 RM-718 Orange Spain ES Black V2_COLOR
+059G902: C6-01 RM-718 Mobitel telekomunikacijske storitve, d.d. SI black v1
+059G903: C6-01 RM-718 Mobitel telekomunikacijske storitve, d.d. SI silver v1_COLOR
+059H0C2: C6-01 RM-718 Si.mobil d.d. SI black v1
+059H0J3: C6-01 RM-718 Orange Romania RO Silver V1
+059H0T7: C6-01 RM-718 Si.mobil d.d. SI silver v1_COLOR

@@ -1,0 +1,2 @@
+0596990: RM-679 wheat_cmcc
+0599315: RM-679 black_cmcc

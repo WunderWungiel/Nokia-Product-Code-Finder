@@ -1,0 +1,3 @@
+0596654 RM-678 customer transceiver, Red, stroke keymat, CMCC version 1.0
+0599308 RM-678 customer transceiver, White, stroke keymat, CMCC version 1.0
+0599309 RM-678 customer transceiver, Black, stroke keymat, CMCC version 1.0

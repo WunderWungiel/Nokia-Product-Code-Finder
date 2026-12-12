@@ -1,0 +1,9 @@
+0539192: RM-153 CMCC Pearl Black
+0539355: RM-153 CMCC Aluminium Grey
+
+Operators:
+
+0530382: RM-153 Custom TX China Pearl Black
+0530385: RM-153 Custom TX China Aluminum Grey
+0539575: RM-153 PRC CV Aluminium Grey
+0539576: RM-153 PRC CV Pearl Black

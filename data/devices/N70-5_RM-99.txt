@@ -1,0 +1,18 @@
+0524134 RM-99 NAM/Western US edge
+0524136 RM-99 LTA/Western US edge
+0534441 RM-99 NdB Brazil
+0541859 RM-99 LTA default CV
+0515290 RM-99 PRC Internet Edition Black
+0515291 RM-99 PRC Internet Edition SB
+0515292 RM-99 PRC Internet Edition RB
+0524133 RM-99 China edge
+0529323 RM-99 CMCC RB
+0529331 RM-99 PRC SB
+0534239 RM-99 PRC RB
+0534263 RM-99 CMCC SB
+
+Operators:
+
+0514783 RM-99 Claro Peru
+0536974 RM-99 Telcel Mexico
+0536975 RM-99 Movistar Mexico

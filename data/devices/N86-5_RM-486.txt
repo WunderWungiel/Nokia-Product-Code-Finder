@@ -1,0 +1,4 @@
+0567756 RM-486 CHINA Indigo
+0580906 RM-486 CHINA White
+0589636 RM-486 PRC Country Variant CN White v1
+0595144 RM-486 PRC Country Variant CN Indigo v2_COLOR

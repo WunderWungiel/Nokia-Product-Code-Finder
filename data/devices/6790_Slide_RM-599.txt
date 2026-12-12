@@ -1,0 +1,10 @@
+0575717 RM-599 LTA Latin Color Black
+0586604 RM-599 LTA Latin Color Red
+0586606 RM-599 LTA Latin Color Ceramic White
+0591051 RM-599 Argentina Latin Color Black
+0593738 RM-599 NAM LATIN COLOR BLACK
+
+Operators:
+
+0595091 RM-599 Country Variant North America US CV
+059B905 RM-599 TRACFONE ATT BLACK

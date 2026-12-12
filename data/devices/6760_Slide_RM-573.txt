@@ -1,0 +1,217 @@
+0583323 RM-573 Light Swap Engine Row
+0586681 RM-573 Russian Black Russian
+0586682 RM-573 Euro7 French Black
+0586683 RM-573 Euro2 German Black
+0586684 RM-573 Hispania Spanish Black
+0586685 RM-573 Euro1 Common English Black
+0586686 RM-573 Russian Red Russian
+0586687 RM-573 Euro7 French Red
+0586688 RM-573 Euro2 German Red
+0586689 RM-573 Hispania Spanish Red
+0586690 RM-573 Euro1 Common English Red
+0586691 RM-573 Russian White Russian
+0586692 RM-573 Euro7 French White
+0586693 RM-573 Euro2 German White
+0586694 RM-573 Hispania Spanish White
+0586695 RM-573 Euro1 Common English White
+0586755 RM-573 MEA-A Arabic-Portuguese Black
+0586756 RM-573 MEA-I South Africa Common English Black
+0587608 RM-573 MEA-A Arabic Black
+0587609 RM-573 MEA-A Arabic Black
+0587610 RM-573 MEA-A UK Plug Arabic Black
+0587611 RM-573 MEA-A2 Arabic-French Black
+0587613 RM-573 MEA-C Arabic-Farsi Black
+0587615 RM-573 LATIN EU_QW Soft Touch Black
+0587616 RM-573 MEA-A3 Common English Black
+0587617 RM-573 MEA-I Southern Africa Common English Black
+0587618 RM-573 MEA-I East Africa UK Common English Black
+0587619 RM-573 MEA-I Nigeria Common English Black
+0587620 RM-573 MEA-I African Portuguese Common English Black
+0587621 RM-573 MEA-I Mozambique Common English Black
+0587622 RM-573 MEA-I2 French Black
+0587623 RM-573 MEA-I African French UK Common English Black
+0587776 RM-573 Scandi1 Finnish-Swedish Black
+0587778 RM-573 Scandi2 Danish-Norwegian Black
+0587779 RM-573 Euro5 Swiss Black
+0587780 RM-573 Euro8 Turkish Black
+0587782 RM-573 Luxemburg Euro2 German Black
+0587783 RM-573 Euro4 Italian Black
+0587784 RM-573 Euro6 Portuguese Black
+0587785 RM-573 Balkans Balkan Black
+0587786 RM-573 Euro10 Balkan Black
+0587788 RM-573 Euro3 Common English Black
+0587790 RM-573 Hungary Euro3 Common English Black
+0587792 RM-573 Russian2 Common English Black
+0587793 RM-573 Baltian2 German Black
+0587794 RM-573 Baltian Common English Black
+0587795 RM-573 Hebrew Hebrew Black
+0587844 RM-573 Ukraine Russian Black
+0587895 RM-573 Moldova Russian Black
+0588770 RM-573 Ukraine Russian Red
+0588771 RM-573 Moldova Russian Red
+0588775 RM-573 MEA-A Arabic-Portuguese Red
+0588777 RM-573 Euro5 Swiss Red
+0588778 RM-573 Euro8 Turkish Red
+0588779 RM-573 Luxemburg Euro2 German Red
+0588780 RM-573 MEA-A EU KSA Arabic Red
+0588781 RM-573 Euro4 Italian Red
+0588782 RM-573 Euro6 Portuguese Red
+0588783 RM-573 MEA-A EU NAVI Arabic Red
+0588784 RM-573 Balkans Balkan Black
+0588785 RM-573 MEA-A UK Plug Arabic Red
+0588786 RM-573 MEA-A2 Arabic-French Red
+0588787 RM-573 MEA-C Arabic-Farsi Red
+0588788 RM-573 LATIN EU_QW Soft Touch Red
+0588791 RM-573 MEA-A3 Common English Red
+0588794 RM-573 Euro10 Balkan Red
+0588795 RM-573 MEA-I South Africa Common English Red
+0588796 RM-573 Euro3 Common English Red
+0588799 RM-573 Hungary Euro3 Common English Red
+0588801 RM-573 MEA-I Southern Africa Common English Red
+0588803 RM-573 MEA-I East Africa UK Common English Red
+0588804 RM-573 Russian2 Common English Red
+0588805 RM-573 MEA-I Nigeria Common English Red
+0588806 RM-573 Baltian2 German Red
+0588807 RM-573 MEA-I African Portuguese Common English Red
+0588808 RM-573 Baltian Common English Red
+0588809 RM-573 Hebrew Hebrew Red
+0588810 RM-573 MEA-I Mozambique Common English Red
+0588812 RM-573 MEA-I2 French Red
+0588813 RM-573 MEA-I African French UK Common English Red
+0588837 RM-573 MEA-A Arabic-Portuguese White
+0588838 RM-573 MEA-A EU KSA Arabic White
+0588839 RM-573 MEA-A EU NAVI Arabic White
+0588840 RM-573 MEA-A UK Plug Arabic White
+0588841 RM-573 MEA-A2 Arabic-French White
+0588842 RM-573 MEA-C Arabic-Farsi White
+0588843 RM-573 Euro5 Swiss White
+0588845 RM-573 Scandi1 Finnish-Swedish White
+0588846 RM-573 Moldova Russian White
+0588847 RM-573 Ukraine Russian White
+0588848 RM-573 LATIN EU_QW Soft Touch White
+0588849 RM-573 Balkans Common English White
+0588850 RM-573 Euro6 Portuguese White
+0588851 RM-573 Euro4 Italian White
+0588852 RM-573 Euro2 Luxemburg German White
+0588853 RM-573 Euro8 Turkish White
+0588854 RM-573 Hungary Euro3 Common English White
+0588856 RM-573 Euro3 Common English White
+0588857 RM-573 Euro10 Balkan White
+0588858 RM-573 Hebrew Hebrew White
+0588859 RM-573 Baltian Common English White
+0588860 RM-573 Russian2 Common English White
+0588862 RM-573 Baltian2 German White
+0588935 RM-573 MEA-A3 Common English White
+0588937 RM-573 MEA-I South Africa Common English White
+0588938 RM-573 MEA-I Southern Africa Common English White
+0588939 RM-573 MEA-I East Africa UK Common English White
+0588940 RM-573 MEA-I Nigeria Common English White
+0588941 RM-573 MEA-I African Portuguese Common English White
+0588942 RM-573 MEA-I Mozambique Common English White
+0588943 RM-573 MEA-I2 French White
+0588944 RM-573 MEA-I African French UK Common English White
+0589570 RM-573 MEA-C2 Farsi Black
+0589571 RM-573 MEA-C2 Farsi Red
+0589572 RM-573 MEA-C2 Farsi White
+0589918 RM-573 French ST Swap Black
+0589919 RM-573 German ST Swap Black
+0589920 RM-573 Spanish ST Swap Black
+0589922 RM-573 ROW Latin ST Swap Black
+0589924 RM-573 South Africa ST Swap Black
+0589926 RM-573 Arabic ST Swap Black
+0589928 RM-573 FIN-SWE ST Swap Black
+0589931 RM-573 DAN-NOR ST Swap Black
+0589933 RM-573 Swiss ST Swap Black
+0589935 RM-573 Turkey ST Swap Black
+0589938 RM-573 Italian ST Swap Black
+0589940 RM-573 Czech ST Swap Black
+0589944 RM-573 Hungarian ST Swap Black
+0589946 RM-573 Hebrew ST Swap Black
+0589948 RM-573 French ST Swap White
+0589949 RM-573 German ST Swap White
+0589950 RM-573 Spanish ST Swap White
+0589951 RM-573 ROW Latin ST Swap White
+0589952 RM-573 Arabic ST Swap White
+0589953 RM-573 Swiss ST Swap White
+0589954 RM-573 DAN-NOR ST Swap White
+0589955 RM-573 FIN-SWE ST Swap White
+0589956 RM-573 Italian ST Swap White
+0589957 RM-573 Turkey ST Swap White
+0589958 RM-573 Hungarian ST Swap White
+0589960 RM-573 Czech ST Swap White
+0589961 RM-573 Hebrew ST Swap White
+0589962 RM-573 South Africa ST Swap White
+0589963 RM-573 French ST Swap Red
+0589964 RM-573 German ST Swap Red
+0589965 RM-573 Spanish ST Swap Red
+0589966 RM-573 ROW Latin ST Swap Red
+0589967 RM-573 FIN-SWE ST Swap Red
+0589968 RM-573 DAN-NOR ST Swap Red
+0589969 RM-573 Swiss ST Swap Red
+0589970 RM-573 Turkey ST Swap Red
+0589971 RM-573 Italian ST Swap Red
+0589972 RM-573 Arabic ST Swap Red
+0589973 RM-573 Czech ST Swap Red
+0589974 RM-573 South Africa ST Swap Red
+0589976 RM-573 Hungarian ST Swap Red
+0589977 RM-573 Hebrew ST Swap Red
+0591985 RM-573 Bulgaria Russian2 Common English Black
+0591986 RM-573 Malta Euro1 Common English Black
+0591987 RM-573 Bulgaria Russian2 Common English Red
+0591988 RM-573 Malta Euro1 Common English Red
+0591989 RM-573 Bulgaria Russian2 Common English White
+0591990 RM-573 Malta Euro1 Common English White
+0592054 RM-573 Euro9 Common English Black
+0592055 RM-573 Euro9 Common English Red
+0592056 RM-573 Euro9 Common English White
+0588696 RM-573 APAC2 Common English Black
+0588697 RM-573 APAC2 New Zealand Common English Black
+0588698 RM-573 APAC2 Philippines Common English Black
+0588700 RM-573 APAC2 Bangladesh Common English Black
+0588701 RM-573 Thailand Thai Black
+0588702 RM-573 APAC1 Indonesia Stroke Black
+0588703 RM-573 APAC2 Sri Lanka, Nepal Common English Black
+0588704 RM-573 APAC1 Brunei Stroke Black
+0588705 RM-573 APAC1 Cambodia Stroke Black
+0588706 RM-573 APAC1 Malaysia Stroke Black
+0588707 RM-573 APAC1 Singapore Stroke Black
+0588708 RM-573 Vietnam Stroke Black
+0588709 RM-573 APAC2 Common English Red
+0588710 RM-573 APAC2 Bangladesh Common English Red
+0588711 RM-573 APAC1 Brunei Stroke Red
+0588712 RM-573 APAC1 Cambodia Stroke Red
+0588713 RM-573 APAC1 Indonesia Stroke Red
+0588714 RM-573 APAC1 Malaysia Stroke RED
+0588716 RM-573 APAC2 Sri Lanka, Nepal Common English Red
+0588717 RM-573 APAC2 New Zealand Common English Red
+0588718 RM-573 APAC2 Philippines Common English Red
+0588719 RM-573 APAC1 Singapore Stroke Red
+0588720 RM-573 Thailand Thai Red
+0588722 RM-573 Vietnam Stroke Red
+0588723 RM-573 APAC2 Australia Common English White
+0588724 RM-573 APAC2 Bangladesh Common English White
+0588725 RM-573 APAC1 Brunei Stroke White
+0588726 RM-573 APAC1 Cambodia Stroke White
+0588727 RM-573 APAC1 Indonesia Stroke White
+0588728 RM-573 APAC1 Malaysia Stroke White
+0588729 RM-573 APAC2 Sri Lanka, Nepal Common English White
+0588730 RM-573 APAC2 New Zealand Common English White
+0588731 RM-573 APAC2 Philippines Common English White
+0588732 RM-573 APAC1 Singapore Stroke White
+0588733 RM-573 Thailand Thai White
+0588735 RM-573 Vietnam Stroke White
+0590174 RM-573 Light Swap Engine SEAP
+0590175 RM-573 Light Swap Engine Philippines
+
+Operators:
+
+0591004 RM-573 TIM IT IT Black
+0591459 RM-573 Si.mobil d.d. SI White GV V1
+0591553 RM-573 Country Variant Croatia HR Black CV V1
+0592345 RM-573 Vodacom ZA Black live lite v1
+0592372 RM-573 Vodafone NL NL GV v1 Black
+0592658 RM-573 Mobilkom Austria AT Black GV
+0592833 RM-573 Country Variant Finland FI BLACK_V1
+0593089 RM-573 Country Variant Finland FI WHITE_V1_COLOR
+0593434 RM-573 Country Variant Netherlands NL CV White v2_COLOR
+0593435 RM-573 Country Variant Netherlands NL CV v2

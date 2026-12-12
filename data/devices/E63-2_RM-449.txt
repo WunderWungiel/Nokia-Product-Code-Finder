@@ -1,0 +1,10 @@
+0568946 E63-2 RM-449 CTR US-V4 LTA Default Ultramarine
+0569614 E63-2 RM-449 CTR US-V4 LTA Default Ruby
+0582494 E63-2 RM-449 CTR US-V4 LTA Default Midnight Black
+
+Operators:
+
+0580095 E63-2 RM-449 Movistar Peru PE Blue v1
+0593431 E63-2 RM-449 Movilnet Venezuela VE Blue_COLOR
+059D100 E63-2 RM-449 Country Variant Costa Rica CR Blue v1
+059D103 E63-2 RM-449 Country Variant Costa Rica CR Red v1_COLOR

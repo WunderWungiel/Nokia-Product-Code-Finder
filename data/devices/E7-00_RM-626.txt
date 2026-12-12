@@ -1,0 +1,486 @@
+0591821 RM-626 euro qw dark grey
+059C4G5 RM-626 euro qw silver white
+059C4G7 RM-626 euro qw green
+059C4G8 RM-626 euro qw orange
+059C4G9 RM-626 euro qw blue
+059C4H0 RM-626 dark grey qwerty spain
+059C4H2 RM-626 dark grey qwerty fi se
+059C4H4 RM-626 blue qwerty fi se
+059C4H5 RM-626 silver white qwerty dk no
+059C4H9 RM-626 german lxb dark grey
+059C4J1 RM-626 german lxb silver white
+059C4J3 RM-626 german lxb orange
+059C4J6 RM-626 dark grey qwerty italian
+059C4J7 RM-626 silver white qwerty italian
+059C4J9 RM-626 dark grey qwerty russia
+059D0N3 RM-626 bulgarian qw silver white
+059D0N4 RM-626 bulgarian qw dark grey
+059D0N6 RM-626 czech qw silver white
+059D0N7 RM-626 czech qw dark grey
+059D0N8 RM-626 slovakia qw silver white
+059D0N9 RM-626 slovakia qw dark grey
+059D0P0 RM-626 poland qw silver white
+059D0P1 RM-626 poland qw dark grey
+059D0P2 RM-626 fi se qw silver white
+059D0P3 RM-626 dk no qw dark grey
+059D0P4 RM-626 austria qw silver white
+059D0P5 RM-626 austria qw dark grey
+059D0P7 RM-626 switzerland qw silver white
+059D0P8 RM-626 switzerland qw dark grey
+059D0P9 RM-626 turkey qw silver white
+059D0Q0 RM-626 turkey qw dark grey
+059D0Q1 RM-626 france qw silver white
+059D0Q2 RM-626 france qw dark grey
+059D0Q3 RM-626 benelux qw silver white
+059D0Q5 RM-626 benelux qw dark grey
+059D0Q6 RM-626 portugal qw silver white
+059D0Q7 RM-626 portugal qw dark grey
+059D0Q8 RM-626 spain qw silver white
+059D0Q9 RM-626 balkans qw silver white
+059D0R0 RM-626 balkans qw dark grey
+059D0R2 RM-626 macedonia qw silver white
+059D0R3 RM-626 macedonia qw dark grey
+059D0R4 RM-626 greece cyprus qw silver white
+059D0R5 RM-626 greece cyprus qw dark grey
+059D0R6 RM-626 hungary qw silver white
+059D0R7 RM-626 hungary qw dark grey
+059D0R8 RM-626 romanian qw dark grey
+059D0R9 RM-626 romanian qw dark grey
+059D0S0 RM-626 russia qw silver white
+059D0S1 RM-626 belarus qw silver white
+059D0S2 RM-626 belarus qw dark grey
+059D0S3 RM-626 cis qw silver white
+059D0S4 RM-626 cis qw dark grey
+059D0S5 RM-626 kazakhstan qw silver white
+059D0S6 RM-626 kazakhstan qw dark grey
+059D0S7 RM-626 ukraina qw silver white
+059D0S8 RM-626 ukraina qw dark grey
+059D0S9 RM-626 moldova qw silver white
+059D0T0 RM-626 moldova qw dark grey
+059D0T1 RM-626 cis south qw silver white
+059D0T2 RM-626 cis south qw dark grey
+059D0T3 RM-626 estonia qw silver white
+059D0T4 RM-626 estonia qw dark grey
+059D0T5 RM-626 baltian qw silver white
+059D0T6 RM-626 baltian qw dark grey
+059D0T7 RM-626 israel qw silver white
+059D0T8 RM-626 israel qw dark grey
+059D117 RM-626 israel pelephone qw dark grey
+059D119 RM-626 israel pelephone qw silver wh
+059D220 RM-626 bulgarian qw green
+059D243 RM-626 czech qw green
+059D248 RM-626 slovakia qw green
+059D249 RM-626 poland qw green
+059D250 RM-626 fi se qw green
+059D251 RM-626 dk no qw green
+059D252 RM-626 german lxb qw green
+059D253 RM-626 austria qw green
+059D255 RM-626 switzerland qw green
+059D256 RM-626 turkey qw green
+059D257 RM-626 france qw green
+059D258 RM-626 benelux qw green
+059D259 RM-626 italy qw green
+059D260 RM-626 portugal qw green
+059D261 RM-626 spain qw green
+059D263 RM-626 balkans qw green
+059D264 RM-626 macedonia qw green
+059D265 RM-626 greece cyprus qw green
+059D266 RM-626 hungary qw green
+059D279 RM-626 romanian qw green
+059D280 RM-626 russia qw green
+059D284 RM-626 belarus qw green
+059D285 RM-626 cis qw2 green
+059D286 RM-626 kazakhstan qw green
+059D287 RM-626 ukraina qw green
+059D288 RM-626 moldova qw green
+059D289 RM-626 cis south qw green
+059D290 RM-626 estonia qw green
+059D291 RM-626 baltian qw green
+059D292 RM-626 israel qw green
+059D293 RM-626 israel pelephone qw green
+059D295 RM-626 bulgarian qw blue
+059D296 RM-626 bulgarian qw orange
+059D298 RM-626 czech qw blue
+059D299 RM-626 czech qw orange
+059D2B4 RM-626 slovakia qw blue
+059D2B5 RM-626 slovakia qw orange
+059D2B8 RM-626 poland qw blue
+059D2B9 RM-626 poland qw orange
+059D2C0 RM-626 fi se qw orange
+059D2C1 RM-626 scandinavia qw dk no blue
+059D2C2 RM-626 scandinavia qw dk no orange
+059D2C3 RM-626 german lxb qw blue
+059D2C4 RM-626 austria qw blue
+059D2C5 RM-626 austria qw orange
+059D2H7 RM-626 switzerland qw blue
+059D2H8 RM-626 switzerland qw orange
+059D2H9 RM-626 turkey qw blue
+059D2J0 RM-626 turkey qw orange
+059D2J1 RM-626 france qw blue
+059D2J2 RM-626 france qw orange
+059D2J3 RM-626 benelux qw blue
+059D2J4 RM-626 benelux qw orange
+059D2J5 RM-626 italy qw blue
+059D2J6 RM-626 italy qw orange
+059D2J7 RM-626 portugal qw blue
+059D2J8 RM-626 portugal qw orange
+059D2K0 RM-626 spain qw blue
+059D2K1 RM-626 spain qw orange
+059D2K2 RM-626 balkans qw blue
+059D2K3 RM-626 balkans qw orange
+059D2W1 RM-626 macedonia qw blue
+059D2W2 RM-626 macedonia qw orange
+059D2W3 RM-626 greece cyprus qw blue
+059D2W4 RM-626 greece cyprus qw orange
+059D2W5 RM-626 hungary qw blue
+059D2W6 RM-626 hungary qw orange
+059D2W7 RM-626 romanian qw blue
+059D2W8 RM-626 romanian qw orange
+059D2W9 RM-626 russia qw blue
+059D2X0 RM-626 russia qw orange
+059D2X1 RM-626 belarus qw blue
+059D2X2 RM-626 belarus qw orange
+059D2X3 RM-626 cis qw2 blue
+059D2X4 RM-626 cis qw2 orange
+059D2X5 RM-626 kazakhstan qw blue
+059D2X6 RM-626 kazakhstan qw orange
+059D2X7 RM-626 ukraina qw blue
+059D2X8 RM-626 ukraina qw orange
+059D2X9 RM-626 moldova qw blue
+059D2Z0 RM-626 moldova qw orange
+059D2Z1 RM-626 cis south qw blue
+059D2Z2 RM-626 cis south qw orange
+059D2Z3 RM-626 estonia qw blue
+059D2Z4 RM-626 estonia qw orange
+059D2Z5 RM-626 baltian qw blue
+059D2Z6 RM-626 baltian qw orange
+059D2Z7 RM-626 israel qw blue
+059D2Z9 RM-626 israel qw orange
+059D300 RM-626 israel pelephone qw blue
+059D301 RM-626 israel pelephone qw orange
+059D6M0 RM-626 serbia qw blue
+059D6M1 RM-626 serbia qw orange
+059D6M2 RM-626 serbia qw silver white
+059D6M3 RM-626 serbia qw dark grey
+059D6M4 RM-626 serbia qw green
+059C4T3 RM-626 SILVER WHITE QWERTY UAE
+059C9G3 RM-626 MEA1 BLUE
+059C9G4 RM-626 MEA1 ORANGE
+059C9G5 RM-626 MEA1 GREEN
+059C9G6 RM-626 MEA1 SILVER WHITE
+059C9G7 RM-626 MEA1 DARK GREY
+059C9G8 RM-626 MEA2 BLUE
+059C9G9 RM-626 MEA2 ORANGE
+059C9H0 RM-626 MEA2 GREEN
+059C9H1 RM-626 MEA2 SILVER WHITE
+059C9H2 RM-626 MEA2 DARK GREY
+059C9H4 RM-626 MEA3 BLUE
+059C9H6 RM-626 MEA3 ORANGE
+059C9H7 RM-626 MEA3 GREEN
+059C9H9 RM-626 MEA3 SILVER WHITE
+059C9J0 RM-626 MEA3 DARK GREY
+059C9J2 RM-626 MEA4 BLUE
+059C9J3 RM-626 MEA4 ORANGE
+059C9J4 RM-626 MEA4 GREEN
+059C9J5 RM-626 MEA4 SILVER WHITE
+059C9J6 RM-626 MEA4 DARK GREY
+059C9J7 RM-626 MEA5 BLUE
+059C9J8 RM-626 MEA5 ORANGE
+059C9J9 RM-626 MEA5 GREEN
+059C9K0 RM-626 MEA5 SILVER WHITE
+059C9K1 RM-626 MEA5 DARK GREY
+059C9K2 RM-626 MEA12 BLUE
+059C9K3 RM-626 MEA12 ORANGE
+059C9K4 RM-626 MEA12 GREEN
+059C9K5 RM-626 MEA12 SILVER WHITE
+059C9K6 RM-626 MEA12 DARK GREY
+059C9K7 RM-626 MEA8 BLUE
+059C9K8 RM-626 MEA8 ORANGE
+059C9K9 RM-626 MEA8 GREEN
+059C9L0 RM-626 MEA8 SILVER WHITE
+059C9L1 RM-626 MEA8 DARK GREY
+059C9L2 RM-626 MEA7 BLUE
+059C9L3 RM-626 MEA7 ORANGE
+059C9L4 RM-626 MEA7 GREEN
+059C9L5 RM-626 MEA7 SILVER WHITE
+059C9L6 RM-626 MEA7 DARK GREY
+059C9L7 RM-626 MEA9 BLUE
+059C9L9 RM-626 MEA9 ORANGE
+059C9M0 RM-626 MEA9 GREEN
+059C9M1 RM-626 MEA9 SILVER WHITE
+059C9M2 RM-626 MEA9 DARK GREY
+059C9M3 RM-626 MEA10 BLUE
+059C9M5 RM-626 MEA10 ORANGE
+059C9M6 RM-626 MEA10 GREEN
+059C9M7 RM-626 MEA10 SILVER WHITE
+059C9M8 RM-626 MEA10 DARK GREY
+059C9M9 RM-626 MEA11 BLUE
+059C9N1 RM-626 MEA11 ORANGE
+059C9N2 RM-626 MEA11 GREEN
+059C9N3 RM-626 MEA11 SILVER WHITE
+059C9N4 RM-626 MEA11 DARK GREY
+059C9N6 RM-626 MEA14 BLUE
+059C9N7 RM-626 MEA14 ORANGE
+059C9N9 RM-626 MEA14 GREEN
+059C9P0 RM-626 MEA14 SILVER WHITE
+059C9P1 RM-626 MEA14 DARK GREY
+059C9P2 RM-626 MEA13 BLUE
+059C9P3 RM-626 MEA13 ORANGE
+059C9P4 RM-626 MEA13 GREEN
+059C9P5 RM-626 MEA13 SILVER WHITE
+059C9P6 RM-626 MEA13 DARK GREY
+059F763 RM-626 MEA1 SUDAN BLUE
+059F764 RM-626 MEA1 SUDAN ORANGE
+059F765 RM-626 MEA1 SUDAN GREEN
+059F766 RM-626 MEA1 SUDAN SILVER WHITE
+059F767 RM-626 MEA1 SUDAN DARK GREY
+059C4Q6 RM-626 dark grey qwerty australia
+059C4Q7 RM-626 silver white qwerty australia
+059C4Q8 RM-626 green qwerty australia
+059C4R0 RM-626 orange qwerty australia
+059C4R1 RM-626 blue qwerty australia
+059C4R3 RM-626 dark grey qwerty thailand
+059C4R4 RM-626 dark grey qwerty singapore
+059C4R5 RM-626 dark grey qwerty china
+059C4S2 RM-626 silver white qwerty taiwan
+059C4S5 RM-626 silver white qwerty hong kong
+059C8G1 RM-626 india blue
+059C8G3 RM-626 india orange
+059C8Q3 RM-626 india green
+059C8Q5 RM-626 india silver white
+059C8Q6 RM-626 india dark grey
+059C9C8 RM-626 taiwan qw blue
+059C9C9 RM-626 taiwan qw orange
+059C9D0 RM-626 taiwan qw green
+059C9D1 RM-626 taiwan qw silver white
+059C9D2 RM-626 taiwan qw dark grey
+059C9D3 RM-626 hong kong qw blue
+059C9D4 RM-626 hong kong qw orange
+059C9D5 RM-626 hong kong qw green
+059C9D6 RM-626 hong kong qw silver white
+059C9D7 RM-626 hong kong qw dark grey
+059C9D8 RM-626 china qw blue
+059C9F0 RM-626 china qw orange
+059C9F1 RM-626 china qw green
+059C9F2 RM-626 china qw silver white
+059C9F3 RM-626 china qw dark grey
+059C9R1 RM-626 singapore qw blue
+059C9R2 RM-626 singapore qw orange
+059C9R3 RM-626 singapore qw green
+059C9R4 RM-626 singapore qw silver white
+059C9R6 RM-626 malaysia qw blue
+059C9R7 RM-626 malaysia qw orange
+059C9R8 RM-626 malaysia qw green
+059C9R9 RM-626 malaysia qw silver white
+059C9S0 RM-626 malaysia qw dark grey
+059C9S1 RM-626 cambodia qw blue
+059C9S2 RM-626 cambodia qw orange
+059C9S3 RM-626 cambodia qw green
+059C9S4 RM-626 cambodia qw silver white
+059C9S5 RM-626 cambodia qw dark grey
+059D0H7 RM-626 indonesia qw blue
+059D0H8 RM-626 indonesia qw orange
+059D0H9 RM-626 indonesia qw green
+059D0J0 RM-626 indonesia qw silver white
+059D0J1 RM-626 indonesia qw dark grey
+059D0J2 RM-626 philippines qw blue
+059D0J3 RM-626 philippines qw orange
+059D0J4 RM-626 philippines qw green
+059D0J5 RM-626 philippines qw silver white
+059D0J6 RM-626 philippines qw dark grey
+059D0J7 RM-626 new zealand qw blue
+059D0J9 RM-626 new zealand qw orange
+059D0K0 RM-626 new zealand qw green
+059D0K1 RM-626 new zealand qw silver white
+059D0K2 RM-626 new zealand qw dark grey
+059D0K3 RM-626 emerging asia qw blue
+059D0K4 RM-626 emerging asia qw orange
+059D0K5 RM-626 emerging asia qw green
+059D0K6 RM-626 emerging asia qw silver white
+059D0K7 RM-626 emerging asia qw dark grey
+059D0K8 RM-626 sri lanka qw blue
+059D0K9 RM-626 sri lanka qw orange
+059D0L0 RM-626 sri lanka qw green
+059D0L1 RM-626 sri lanka qw silver white
+059D0L2 RM-626 sri lanka qw dark grey
+059D0L3 RM-626 nepal qw blue
+059D0L4 RM-626 nepal qw orange
+059D0L5 RM-626 nepal qw green
+059D0L6 RM-626 nepal qw silver white
+059D0L7 RM-626 nepal qw dark grey
+059D0L8 RM-626 bangladesh qw blue
+059D0L9 RM-626 bangladesh qw orange
+059D0M0 RM-626 bangladesh qw green
+059D0M1 RM-626 bangladesh qw silver white
+059D0M2 RM-626 bangladesh qw dark grey
+059D0M3 RM-626 vietnam qw blue
+059D0M4 RM-626 vietnam qw orange
+059D0M5 RM-626 vietnam qw green
+059D0M6 RM-626 vietnam qw silver white
+059D0M7 RM-626 vietnam qw dark grey
+059D0M8 RM-626 thailand qw blue
+059D0M9 RM-626 thailand qw orange
+059D0N0 RM-626 thailand qw green
+059D0N1 RM-626 thailand qw silver white
+059C4R6 RM-626 DARK GREY QWERTY LTA
+059C4R8 RM-626 SILVER WHITE QWERTY LTA
+059C996 RM-626 NAM QW BLUE
+059C997 RM-626 NAM QW ORANGE
+059C998 RM-626 NAM QW GREEN
+059C999 RM-626 NAM QW SILVER WHITE
+059C9B0 RM-626 NAM QW DARK GREY
+059C9B1 RM-626 LTA BLUE
+059C9B2 RM-626 LTA ORANGE
+059C9B3 RM-626 LTA GREEN
+059C9C3 RM-626 BRAZIL BLUE
+059C9C4 RM-626 BRAZIL ORANGE
+059C9C5 RM-626 BRAZIL GREEN
+059C9C6 RM-626 BRAZIL SILVER WHITE
+059C9C7 RM-626 BRAZIL DARK GREY
+059F718 RM-626 COSTA RICA BLUE
+059F719 RM-626 COSTA RICA ORANGE
+059F720 RM-626 COSTA RICA GREEN
+059F721 RM-626 COSTA RICA SILVER WHITE
+059F722 RM-626 COSTA RICA DARK GREY
+
+Operators:
+
+059D9B2: RM-626 Country Variant Switzerland CH LIFETIME_MSG Dark Grey V1_COLOR
+059F025: RM-626 Country Variant Switzerland CH LIFETIME_MSG Silver White V1_COLOR
+059F128: RM-626 Vodafone_D2_Germany_DE_dark_grey_v1
+059F190: RM-626 Swisscom_CH_LIFETIME_MSG_DG_V1
+059F1V8: RM-626 Orange_FR_SW_V1_GV
+059F2C7: RM-626 PTK_Centertel_PL_Dark_Grey_V1
+059F2G5: RM-626 Mobilkom_AT_DG_V1
+059F2N8: RM-626 CV_Austria_DG_V1
+059F3B4 RM-626 Country Variant Italy IT Dark Grey
+059F3H8: RM-626 VDF_GR_Dark_Grey_V1
+059F3S6: RM-626 VF_PT_Dark_Grey_V1
+059F3V7: RM-626 Vodafone_IE_Silver_V1
+059F3W6: RM-626 Vodafone_NL_DG_V1
+059F3Z2: RM-626 Vodafone_Spain_ES_Sw
+059F477: RM-626 VF_UK_GB_DG_V1
+059F478: RM-626 CV_Indonesia_OMU_Silver_v1_COLOR
+059F479: RM-626 CV_Indonesia_OMU_Grey_v1
+059F4B1: RM-626 O2_Germany_DE_DarkGrey_Postpaid_V1
+059F5P0: RM-626 CV_AT_SW_V1_C
+059F6L7: RM-626 CV_NAM_US_Silver_V2
+059F6L8: RM-626 CV_North_America_US_Blue
+059F6M0: RM-626 CV_HK_DG_C
+059F6M1: RM-626 CV_HK_SW
+059F6M4: RM-626 CV_Germany Dark_Grey_V1
+059F6M5: RM-626 CV Germany SW_V1_C
+059F6W8: RM-626 3_AT_AT_DG_V1
+059F6X1: RM-626 CV_Indonesia_OMU_Blue_v1_COLOR
+059F6X2: RM-626 CV_Indonesia_OMU_Orange_v1_COLOR
+059F835: RM-626 T-Mobile_Germany_DE_Dark_Grey_V1
+059F852: RM-626 CV DE DK Grey
+059F854: RM-626 TeliaSonera_SE_DG
+059F888: RM-626 T-Mobile_NL_v1_DG
+059F897: RM-626 T-Mobile_Austria_AT_SW_V1
+059F8F5: RM-626 T-Mobile_CZ_CZ_Dark_Grey_V1
+059F8F6: RM-626 T-Mobile_Croatia_HR_DG_v1
+059F8G9: RM-626 E_Plus_DE_Dark_Grey_V1
+059F8H1: RM-626 Vodacom_ZA_Dark_Grey_V1
+059F8H6: RM-626 Telenor_Mobil_NO_Dark_Grey
+059F8H7: RM-626 CV_TW_SW_V1_C
+059F8H8: RM-626 CV_TW_DG_V1
+059F8L0: RM-626 Cosmote_GR_Dark_Grey_V1
+059F8L1: RM-626 CV_Latvia_DG_v1
+059F8L2: RM-626 CV_Estonia_DG_v1
+059F8L3: RM-626 CV_Lithuania_LT_DG_v1
+059F8L4: RM-626 SingTel_SG_Dark_Grey_V1
+059F8L5: RM-626 StarHub_SG_DG_V1
+059F8N3: RM-626 CV_Estonia_SW_v1_COLOR
+059F8N4: RM-626 CV_Latvia_SW_v1_COLOR
+059F8N5: RM-626 CV_Lithuania_SW_v1_COLOR
+059F8N6: RM-626 CV_Sweden_Dark_Grey_V1
+059F8N7: RM-626 CV_Norway_Dark_Grey_V1
+059F8S7: RM-626 CV_Finland_Dark_Grey_V1
+059G023: RM-626 Country_Variant_Saudi_Arabia_SA_dark_grey_v1
+059G0B9: RM-626 CV_SE_SW_V1_C
+059G0D9: RM-626 CV_NO_SW_V1_C
+059G0G5: RM-626 Country_Variant_Saudi_Arabia_SA_white_silver_v1
+059G0J0: RM-626 3 HK HK Dark_Grey
+059G0J1: RM-626 3 HK HK Silver_White_COLOR
+059G0M1: RM-626 PRC_China_Unicom_CN_Taika_Silver_white
+059G135: RM-626 Country_Variant_United_Arab_Emirates_AE_v1
+059G135: RM-626 CV_AE_Dark_Grey_v2
+059G136: RM-626 Country_Variant_United_Arab_Emirates_AE_silver_v1
+059G136: RM-626 CV AE White Silver v2
+059G138: RM-626 TIM IT IT Silver White
+059G140: RM-626 Vodafone Australia AU Dark Grey V1
+059G1B7: RM-626 3 ROI IE Grey
+059G1L9: RM-626 CV FI SW V1 C
+059G2J4: RM-626 Optus_AU_Dark_grey_V1
+059G3P6: RM-626 Country Variant Australia AU Dark Grey V1
+059G417: RM-626 O2 UK GB v1 DG
+059G437 RM-626 Country Variant Italy IT Silver White_COLOR
+059G438: RM-626 Telenor_Mobil_NO_NO_Silver_White_COLOR
+059G4D5: RM-626 Smart Communications PH D G Sim Lock V1
+059G4Q6: RM-626 3 UK GB v1 DG
+059G4S1: RM-626 Telefonia Cyfrowa Era PL Silver White v1
+059G4S5: RM-626 Vodafone IT DG V1
+059G512: RM-626 3 IT IT DARK GREY
+059G7N1: RM-626 SingTel SG Orange V1 COLOR
+059G7N3: RM-626 SingTel SG Blue V1 COLOR
+059G7N5: RM-626 SingTel SG Silver White V1 COLOR
+059G7N7: RM-626 CV DK WS C
+059G7Z6: RM-626 StarHub SG Blue V1 COLOR
+059G7Z7: RM-626 StarHub SG SW V1 COLOR
+059G800: RM-626 StarHub SG Orange V1 COLOR
+059G875: RM-626 Proximus BE v1 DG
+059G881: RM-626 Vodafone Australia AU Silver White V1 COLOR
+059G892: RM-626 CV BE v1 DG Care TP
+059G894: RM-626 CV NL v1 DG Care TP
+059G8B3: RM-626 3 DK DG
+059G8G0: RM-626 Claro Brasil DG V1
+059G8H1: RM-626 MTN ZA Dark Grey V1
+059G8Q2: RM-626 CV BE v1 SW Care TP COLOR
+059G8Q3: RM-626 CV NL v1 Sw Care TP COLOR
+059G8Q4: RM-626 Wind IT Dark Grey
+059G8X0: RM-626 Telcel MX Silver V1
+059G8X1: RM-626 CV AU SW V1 COLOR
+059G8Z7: RM-626 Swisscom_CH_LIFETIME_MSG_SW_V1
+059G9D6: RM-626 Country Variant Italy IT Blue
+059G9H3: RM-626 CV SE Blue
+059G9N0: RM-626 CV AU Blue V1 COLOR
+059H058: RM-626 CV NO Blue
+059H070: RM-626 Vodafone CZ Dark Grey V1
+059H0B7: RM-626 Simobil SI Dark Grey
+059H0B8: RM-626 Vipnet HR Dark Grey v1
+059H0C0: RM-626 Polkomtel SA PL SW v1
+059H0C9: RM-626 BH Telecom BA Silver White v1
+059H0N9: RM-626 Orange AT DG V1
+059H0Q4: RM-626 Orange CH Silver White V1
+059H0X7: RM-626 Simobil SI SilverWhite
+059H157: RM-626 CV Switzerland CH Blue V1
+059H1K4: RM-626 CV FI Blue V1 COLOR
+059H1Z2: RM-626 CV Croatia HR DG v1
+059H2J3: RM-626 PTK_Centertel_PL_Silver_White_V1
+059H2P4: RM-626 CV_HK_Blue_COLOR
+059H2P5: RM-626 CV_HK_Green_COLOR
+059H2Z3: RM-626 VF_UK_GB_Silver_V1
+059H329: RM-626 CV_HK_Orange_COLOR
+059H330: RM-626 3HK_HK_Blue_COLOR
+059H332: RM-626 3HK_HK_Orange_COLOR
+059H338: RM-626 3HK HK Green_COLOR
+059H341: RM-626 Mobitel_telekomunikacijske_storitve_SI_DG_v1
+059H379: RM-626 Mobitel_telekomunikacijske_storitve_SI_SW_v1
+059H3M6: RM-626 Telefonia_Cyfrowa_Era_PL_darkgrey_v1
+059H402: RM-626 Vodafone HU WHITE SILVER V1
+059H4F5: RM-626 T-Mobile HU DG V1
+059H4K5: RM-626 CV Croatia HR Silver White v1
+059H6D6: RM-626 Vodafone_Romania_RO_DARK_GREY_S3_1_V2
+059H8P3: RM-626 Claro Chile CL Silver White_S3.1_v2
+059J0F2: RM-626 Claro Peru PE Silver White_S3.1_v2
+059J188: RM-626 Telenor_Serbia_RS_Dark_grey_S3.1_V2
+059J215: RM-626 Wind IT Silver White S3 1 V2 COLOR
+059J644: RM-626 Telefonica_O2_CZ_CZ_Silver_White_S3.1_V2_COLOR
+059J645: RM-626 Telefonica_O2_CZ_CZ_Dark_Grey_S3.1_V2
+059J710: RM-626 Polska_Telefonia_Cyfrowa_Era_TMO_PL_silver whit
+059J839: RM-626 Comcel Colombia CO Silver White_ v1
+059J928: RM-626 Polska_Telefonia_Cyfrowa_Era_PL_TMO_PL_(dark_grey)
+059L537: RM-626 PRC Country Variant CN Dark Grey V1_COLOR
+059L539: RM-626 PRC Country Variant CN Blue V1_COLOR
+059L551: RM-626 PRC Country Variant CN Orange V1_COLOR

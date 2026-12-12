@@ -1,0 +1,52 @@
+0559682: 5800 RM-428 LTA BLACK
+0561618: 5800 RM-428 LTA BLACK
+0561619: 5800 RM-428 Brazil BLACK
+0574994: 5800 RM-428 NAM BLACK
+0577454: 5800 RM-428 NAM Region US Black - MR
+0591387: 5800 RM-428 LTA Region HN Argentina V1
+0591814: 5800 RM-428 NAM Region US Sangalo Black Navi
+0592207: 5800 RM-428 NAM Region US Black Free Navi V2
+0581746: 5800 RM-428 Thailand Black
+0581747: 5800 RM-428 APAC2-AU Black
+0581748: 5800 RM-428 Israel Black
+
+Operators:
+
+0575552: 5800 RM-428 Claro Brasil BR Black Free Navi V3
+0577218: 5800 RM-428 Movistar Venezuela VE Black V3 - MR
+0577305: 5800 RM-428 TIM Brasil BR Silver Black V4 Free Navi Color
+0580641: 5800 RM-428 Telecom Personal AR Black Free Navi v4
+0580704: 5800 RM-428 Movistar Argentina AR Black Free Navi v3
+0580945: 5800 RM-428 Telcel MX MX Black CWM V3 - MR
+0581339: 5800 RM-428 Comcel Colombia CO Black V2 - MR
+0581495: 5800 RM-428 Movistar Ecuador EC Black V2 - MR
+0581638: 5800 RM-428 Tigo Colombia CO Black V2 - MR
+0581704: 5800 RM-428 Conecel Ecuador EC Black V3 - MR
+0581779: 5800 RM-428 Rogers Wireless CA Rogers CA BK V2
+0581837: 5800 RM-428 Cincinnati Bell Wireless (CBW) US Cincinnatti Bell Wireles Black
+0581855: 5800 RM-428 Claro CA SV Black V1-1 - MR
+0581908: 5800 RM-428 Claro Argentina AR Black_Free Navi v3
+0582163: 5800 RM-428 Movistar Chile CL Black_v2 - MR
+0582176: 5800 RM-428 Claro Chile CL BLACK V2 - MR
+0582677: 5800 RM-428 Entel PCS Chile CL Black_v1 - MR
+0582701: 5800 RM-428 Claro Caribe DO Black V2 - MR
+0583690: 5800 RM-428 Claro Peru PE Black_v2 - MR
+0583707: 5800 RM-428 Tigo CA GT Black V2 - MR
+0584573: 5800 RM-428 Orange Dominican Republic DO Black V2 - MR
+0586891: 5800 RM-428 Movilnet Venezuela VE Black V2 - MR
+0587624: 5800 RM-428 TIM Brasil BR Silver Black Free Navi v5_COLOR
+0591414: 5800 RM-428 Claro Argentina AR Black Free Navi V2
+0591416: 5800 RM-428 Claro Chile CL BLACK V1
+0591417: 5800 RM-428 Movistar Chile CL Black_v1
+0591455: 5800 RM-428 Movistar Argentina AR Black Free Navi V3
+0591548: 5800 RM-428 Entel PCS Chile CL Black_v1
+0591559: 5800 RM-428 Telecom Personal AR Black_Free Navi v2
+0591630: 5800 RM-428 Claro CA SV Black V1
+0591645: 5800 RM-428 Telcel MX MX Black CWM V1
+0591659: 5800 RM-428 Tigo CA GT Black V1
+0591660: 5800 RM-428 Movistar Ecuador EC Black V1
+0591661: 5800 RM-428 Claro Caribe DO Black V1
+0591662: 5800 RM-428 Tigo Colombia CO Black V1
+0591663: 5800 RM-428 Claro Peru PE Black_v1
+0591730: 5800 RM-428 Movistar Colombia CO Black V1
+0593026: 5800 RM-428 Cincinnati Bell Wireless (CBW) US 5800 CBW Maps 3.0

@@ -1,0 +1,12 @@
+059P5C8: Nokia 610 RM-849 NDT EU EURO1 MAGENTA
+059P6C3: Nokia 610 RM-849 Orange France FR Black V1 GV
+059P6C5: Nokia 610 RM-849 Orange Spain ES Black V1 GV
+059P6C6: Nokia 610 RM-849 PTK Centertel (Orange PL) PL Black V1 GV
+059P962: Nokia 610 RM-849 Orange SK SK White V1 GV
+059Q036: Nokia 610 RM-849 Orange Romania RO Black V1 GV
+059Q349: Nokia 610 RM-849 PTK Centertel (Orange PL) PL White V1 GV
+059Q375: Nokia 610 RM-849 Orange Romania RO White V1 GV
+059Q384: Nokia 610 RM-849 Orange Spain ES White V1 GV
+059Q3B1: Nokia 610 RM-849 Mobistar BE black v1
+059Q3V7: Nokia 610 RM-849 PTK Centertel (Orange PL) PL Black V2 non-SL GV
+059Q3V8: Nokia 610 RM-849 PTK Centertel (Orange PL) PL White V2 non-SL GV
