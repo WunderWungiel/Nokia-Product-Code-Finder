@@ -1,0 +1,2 @@
+These are small hand-written fixtures for the catalog tests.
+Not a device file, so the loader must skip it.
