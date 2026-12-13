@@ -28,13 +28,26 @@ a:active {
 }
 
 #form {
-    padding: 10px 15px;
+    padding: 10px;
     border: 1px solid #818181;
     border-radius: 8px;
+    text-align: center;
+}
+
+#form form {
+    display: flex;
+    gap: 8px;
 }
 
 #form input[type="text"] {
-    width: 70%;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 4px 8px;
+}
+
+#form button {
+    flex: 0 0 auto;
+    padding: 4px 10px;
 }
 
 button,
@@ -72,10 +85,6 @@ td.code {
 #header h1 a:hover {
     text-decoration: none;
     color: #fff;
-}
-
-#form {
-    text-align: center;
 }
 
 .center {
